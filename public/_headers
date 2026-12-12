@@ -1,0 +1,14 @@
+/*
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self'; frame-src https://tally.so; form-action 'self' mailto: https://tally.so; base-uri 'self'; frame-ancestors 'none'
+  Cache-Control: public, max-age=300
+
+/jobs.json
+  Cache-Control: public, max-age=300, must-revalidate
+
+/platforms.json
+  Cache-Control: public, max-age=300, must-revalidate
