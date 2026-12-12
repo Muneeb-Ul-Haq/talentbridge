@@ -1,0 +1,368 @@
+{
+  "generated_at": "2026-12-12T17:48:50.400602+00:00",
+  "count": 21,
+  "platforms": [
+    {
+      "platform_name": "Mercor",
+      "slug": "mercor",
+      "careers_url": "https://www.mercor.com/jobs",
+      "referral_link": "",
+      "apply_url": "https://www.mercor.com/jobs",
+      "go_url": "/go/mercor",
+      "pay_range": "",
+      "categories": [
+        "Coding",
+        "STEM",
+        "Medical",
+        "Legal",
+        "Finance",
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 3
+    },
+    {
+      "platform_name": "Scale AI",
+      "slug": "scale-ai",
+      "careers_url": "https://scale.com/careers",
+      "referral_link": "",
+      "apply_url": "https://scale.com/careers",
+      "go_url": "/go/scale-ai",
+      "pay_range": "",
+      "categories": [
+        "Coding",
+        "STEM",
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1
+    },
+    {
+      "platform_name": "Turing",
+      "slug": "turing",
+      "careers_url": "https://www.turing.com/jobs",
+      "referral_link": "",
+      "apply_url": "https://www.turing.com/jobs",
+      "go_url": "/go/turing",
+      "pay_range": "",
+      "categories": [
+        "Coding",
+        "STEM"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 0
+    },
+    {
+      "platform_name": "Surge AI",
+      "slug": "surge-ai",
+      "careers_url": "https://surgehq.ai/careers",
+      "referral_link": "",
+      "apply_url": "https://surgehq.ai/careers",
+      "go_url": "/go/surge-ai",
+      "pay_range": "",
+      "categories": [
+        "Coding",
+        "STEM",
+        "Writing",
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 2
+    },
+    {
+      "platform_name": "Handshake",
+      "slug": "handshake",
+      "careers_url": "https://joinhandshake.com/careers",
+      "referral_link": "",
+      "apply_url": "https://joinhandshake.com/careers",
+      "go_url": "/go/handshake",
+      "pay_range": "",
+      "categories": [
+        "STEM",
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 4
+    },
+    {
+      "platform_name": "Invisible Technologies",
+      "slug": "invisible-technologies",
+      "careers_url": "https://www.invisible.co/careers",
+      "referral_link": "",
+      "apply_url": "https://www.invisible.co/careers",
+      "go_url": "/go/invisible-technologies",
+      "pay_range": "",
+      "categories": [
+        "Generalist",
+        "STEM"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1
+    },
+    {
+      "platform_name": "Labelbox",
+      "slug": "labelbox",
+      "careers_url": "https://labelbox.com/company/careers",
+      "referral_link": "",
+      "apply_url": "https://labelbox.com/company/careers",
+      "go_url": "/go/labelbox",
+      "pay_range": "",
+      "categories": [
+        "Coding",
+        "STEM",
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1
+    },
+    {
+      "platform_name": "Appen",
+      "slug": "appen",
+      "careers_url": "https://appen.com/careers",
+      "referral_link": "",
+      "apply_url": "https://appen.com/careers",
+      "go_url": "/go/appen",
+      "pay_range": "",
+      "categories": [
+        "Language",
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 2
+    },
+    {
+      "platform_name": "AfterQuery",
+      "slug": "afterquery",
+      "careers_url": "https://www.afterquery.com/careers",
+      "referral_link": "",
+      "apply_url": "https://www.afterquery.com/careers",
+      "go_url": "/go/afterquery",
+      "pay_range": "",
+      "categories": [
+        "Coding",
+        "STEM",
+        "Medical",
+        "Legal",
+        "Finance"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1
+    },
+    {
+      "platform_name": "Toloka",
+      "slug": "toloka",
+      "careers_url": "https://toloka.ai/careers",
+      "referral_link": "",
+      "apply_url": "https://toloka.ai/careers",
+      "go_url": "/go/toloka",
+      "pay_range": "",
+      "categories": [
+        "Language",
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 8
+    },
+    {
+      "platform_name": "Snorkel AI",
+      "slug": "snorkel-ai",
+      "careers_url": "https://snorkel.ai/careers",
+      "referral_link": "",
+      "apply_url": "https://snorkel.ai/careers",
+      "go_url": "/go/snorkel-ai",
+      "pay_range": "",
+      "categories": [
+        "Coding",
+        "STEM"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 2
+    },
+    {
+      "platform_name": "Encord",
+      "slug": "encord",
+      "careers_url": "https://encord.com/careers",
+      "referral_link": "",
+      "apply_url": "https://encord.com/careers",
+      "go_url": "/go/encord",
+      "pay_range": "",
+      "categories": [
+        "Coding",
+        "STEM"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 0
+    },
+    {
+      "platform_name": "Prolific",
+      "slug": "prolific",
+      "careers_url": "https://www.prolific.com/careers",
+      "referral_link": "",
+      "apply_url": "https://www.prolific.com/careers",
+      "go_url": "/go/prolific",
+      "pay_range": "",
+      "categories": [
+        "Generalist",
+        "STEM"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 6
+    },
+    {
+      "platform_name": "Terac",
+      "slug": "terac",
+      "careers_url": "https://www.terac.com/careers",
+      "referral_link": "",
+      "apply_url": "https://www.terac.com/careers",
+      "go_url": "/go/terac",
+      "pay_range": "",
+      "categories": [
+        "Coding",
+        "STEM",
+        "Finance",
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 7
+    },
+    {
+      "platform_name": "Sapien",
+      "slug": "sapien",
+      "careers_url": "https://www.sapien.io/careers",
+      "referral_link": "",
+      "apply_url": "https://www.sapien.io/careers",
+      "go_url": "/go/sapien",
+      "pay_range": "",
+      "categories": [
+        "Generalist",
+        "STEM"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1
+    },
+    {
+      "platform_name": "Karya",
+      "slug": "karya",
+      "careers_url": "https://karya.in/careers",
+      "referral_link": "",
+      "apply_url": "https://karya.in/careers",
+      "go_url": "/go/karya",
+      "pay_range": "",
+      "categories": [
+        "Language",
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 2
+    },
+    {
+      "platform_name": "micro1",
+      "slug": "micro1",
+      "careers_url": "https://www.micro1.ai",
+      "referral_link": "",
+      "apply_url": "https://www.micro1.ai",
+      "go_url": "/go/micro1",
+      "pay_range": "",
+      "categories": [
+        "Coding",
+        "STEM",
+        "Medical",
+        "Legal",
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "append_param",
+      "active_job_count": 1
+    },
+    {
+      "platform_name": "Outlier",
+      "slug": "outlier",
+      "careers_url": "https://outlier.ai",
+      "referral_link": "",
+      "apply_url": "https://outlier.ai",
+      "go_url": "/go/outlier",
+      "pay_range": "",
+      "categories": [
+        "Coding",
+        "Math",
+        "STEM",
+        "Writing",
+        "Language"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1
+    },
+    {
+      "platform_name": "DataAnnotation",
+      "slug": "dataannotation",
+      "careers_url": "https://www.dataannotation.tech",
+      "referral_link": "",
+      "apply_url": "https://www.dataannotation.tech",
+      "go_url": "/go/dataannotation",
+      "pay_range": "",
+      "categories": [
+        "Coding",
+        "STEM",
+        "Writing",
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1
+    },
+    {
+      "platform_name": "Alignerr",
+      "slug": "alignerr",
+      "careers_url": "https://www.alignerr.com",
+      "referral_link": "",
+      "apply_url": "https://www.alignerr.com",
+      "go_url": "/go/alignerr",
+      "pay_range": "",
+      "categories": [
+        "Coding",
+        "STEM",
+        "Medical",
+        "Legal",
+        "Language"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1
+    },
+    {
+      "platform_name": "Mindrift",
+      "slug": "mindrift",
+      "careers_url": "https://mindrift.ai",
+      "referral_link": "",
+      "apply_url": "https://mindrift.ai",
+      "go_url": "/go/mindrift",
+      "pay_range": "",
+      "categories": [
+        "Coding",
+        "STEM",
+        "Writing",
+        "Language"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1
+    }
+  ]
+}

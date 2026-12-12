@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# TODO owner: replace with your real domain after Cloudflare Pages deploy
+Sitemap: https://talentbridge.pages.dev/sitemap.xml
