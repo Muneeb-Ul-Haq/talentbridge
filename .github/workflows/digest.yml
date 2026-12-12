@@ -1,0 +1,29 @@
+name: Weekly Top-10 Digest
+
+on:
+  schedule:
+    - cron: "0 14 * * 0"
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build digest from public/jobs.json
+        env:
+          SITE_URL: ${{ vars.SITE_URL }}
+        run: python3 scripts/autopilot.py --digest > digest.md && cat digest.md
+      - name: Post digest as issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create --title "Weekly digest $(date -u +%F)" --body-file digest.md --label digest || gh issue create --title "Weekly digest $(date -u +%F)" --body-file digest.md
