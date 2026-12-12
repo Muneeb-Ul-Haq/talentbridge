@@ -1,0 +1,22 @@
+# /go/<company-slug> -> referral or careers URL (302)
+/go/mercor  https://www.mercor.com/jobs  302
+/go/scale-ai  https://scale.com/careers  302
+/go/turing  https://www.turing.com/jobs  302
+/go/surge-ai  https://surgehq.ai/careers  302
+/go/handshake  https://joinhandshake.com/careers  302
+/go/invisible-technologies  https://www.invisible.co/careers  302
+/go/labelbox  https://labelbox.com/company/careers  302
+/go/appen  https://appen.com/careers  302
+/go/afterquery  https://www.afterquery.com/careers  302
+/go/toloka  https://toloka.ai/careers  302
+/go/snorkel-ai  https://snorkel.ai/careers  302
+/go/encord  https://encord.com/careers  302
+/go/prolific  https://www.prolific.com/careers  302
+/go/terac  https://www.terac.com/careers  302
+/go/sapien  https://www.sapien.io/careers  302
+/go/karya  https://karya.in/careers  302
+/go/micro1  https://www.micro1.ai  302
+/go/outlier  https://outlier.ai  302
+/go/dataannotation  https://www.dataannotation.tech  302
+/go/alignerr  https://www.alignerr.com  302
+/go/mindrift  https://mindrift.ai  302
