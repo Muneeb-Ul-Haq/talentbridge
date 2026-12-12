@@ -367,7 +367,7 @@ def collect(platforms):
         else:
             stats[name] = {"feed": 0, "kept": 0}
         # Evergreen platform listing: core inventory, always present when active.
-        if name in PLATFORM_LISTINGS or not (fetcher and slug):
+        if name in PLATFORM_LISTINGS or not (fetcher and slug) or not kept:
             kept.append(platform_listing(platform))
             stats[name]["kept"] = len(kept)
         print(f"{name}: feed={stats[name]['feed']} kept={len(kept)}")
