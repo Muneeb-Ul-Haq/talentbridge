@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T06:02:34.567547+00:00",
+  "generated_at": "2026-12-13T08:19:12.011174+00:00",
   "count": 521,
   "jobs": [
     {
@@ -28,7 +28,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:19.424371+00:00",
+      "updated_at": "2026-12-13T08:19:10.284541+00:00",
       "badge": "New"
     },
     {
@@ -57,7 +57,7 @@
       "platform_tier": 1,
       "is_platform_listing": true,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:19.424491+00:00",
+      "updated_at": "2026-12-13T08:19:10.284608+00:00",
       "badge": "New"
     },
     {
@@ -86,7 +86,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:19.423440+00:00",
+      "updated_at": "2026-12-13T08:19:10.283967+00:00",
       "badge": "New"
     },
     {
@@ -115,7 +115,7 @@
       "platform_tier": 1,
       "is_platform_listing": true,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:19.424589+00:00",
+      "updated_at": "2026-12-13T08:19:10.284673+00:00",
       "badge": "New"
     },
     {
@@ -144,7 +144,7 @@
       "platform_tier": 1,
       "is_platform_listing": true,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:19.424772+00:00",
+      "updated_at": "2026-12-13T08:19:10.284787+00:00",
       "badge": "New"
     },
     {
@@ -173,7 +173,7 @@
       "platform_tier": 1,
       "is_platform_listing": true,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:19.424854+00:00",
+      "updated_at": "2026-12-13T08:19:10.284837+00:00",
       "badge": "New"
     },
     {
@@ -202,7 +202,7 @@
       "platform_tier": 1,
       "is_platform_listing": true,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:20.402351+00:00",
+      "updated_at": "2026-12-13T08:19:10.357478+00:00",
       "badge": "New"
     },
     {
@@ -231,7 +231,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:20.401842+00:00",
+      "updated_at": "2026-12-13T08:19:10.357106+00:00",
       "badge": "New"
     },
     {
@@ -260,7 +260,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:20.401352+00:00",
+      "updated_at": "2026-12-13T08:19:10.356798+00:00",
       "badge": "New"
     },
     {
@@ -289,7 +289,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:20.400411+00:00",
+      "updated_at": "2026-12-13T08:19:10.356229+00:00",
       "badge": "New"
     },
     {
@@ -318,7 +318,7 @@
       "platform_tier": 1,
       "is_platform_listing": true,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:21.307114+00:00",
+      "updated_at": "2026-12-13T08:19:10.484967+00:00",
       "badge": "New"
     },
     {
@@ -347,7 +347,7 @@
       "platform_tier": 1,
       "is_platform_listing": true,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:21.307266+00:00",
+      "updated_at": "2026-12-13T08:19:10.485053+00:00",
       "badge": "New"
     },
     {
@@ -376,7 +376,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:22.856710+00:00",
+      "updated_at": "2026-12-13T08:19:10.658078+00:00",
       "badge": "New"
     },
     {
@@ -405,7 +405,7 @@
       "platform_tier": 1,
       "is_platform_listing": true,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:23.260114+00:00",
+      "updated_at": "2026-12-13T08:19:10.705012+00:00",
       "badge": "New"
     },
     {
@@ -434,7 +434,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:23.259736+00:00",
+      "updated_at": "2026-12-13T08:19:10.704770+00:00",
       "badge": "New"
     },
     {
@@ -463,7 +463,7 @@
       "platform_tier": 1,
       "is_platform_listing": true,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:23.805686+00:00",
+      "updated_at": "2026-12-13T08:19:10.784141+00:00",
       "badge": "New"
     },
     {
@@ -492,7 +492,7 @@
       "platform_tier": 1,
       "is_platform_listing": true,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:23.805877+00:00",
+      "updated_at": "2026-12-13T08:19:10.784263+00:00",
       "badge": "New"
     },
     {
@@ -521,7 +521,7 @@
       "platform_tier": 1,
       "is_platform_listing": true,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:24.408075+00:00",
+      "updated_at": "2026-12-13T08:19:10.847407+00:00",
       "badge": "New"
     },
     {
@@ -550,7 +550,7 @@
       "platform_tier": 1,
       "is_platform_listing": true,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:24.408304+00:00",
+      "updated_at": "2026-12-13T08:19:10.847533+00:00",
       "badge": "New"
     },
     {
@@ -579,7 +579,7 @@
       "platform_tier": 1,
       "is_platform_listing": true,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:25.057859+00:00",
+      "updated_at": "2026-12-13T08:19:10.921826+00:00",
       "badge": "New"
     },
     {
@@ -608,7 +608,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:25.057528+00:00",
+      "updated_at": "2026-12-13T08:19:10.921599+00:00",
       "badge": "New"
     },
     {
@@ -637,7 +637,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.671797+00:00",
+      "updated_at": "2026-12-13T08:19:10.989404+00:00",
       "badge": "New"
     },
     {
@@ -666,7 +666,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.672484+00:00",
+      "updated_at": "2026-12-13T08:19:10.989853+00:00",
       "badge": "New"
     },
     {
@@ -695,7 +695,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.673111+00:00",
+      "updated_at": "2026-12-13T08:19:10.990282+00:00",
       "badge": "New"
     },
     {
@@ -724,7 +724,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.673755+00:00",
+      "updated_at": "2026-12-13T08:19:10.990717+00:00",
       "badge": "New"
     },
     {
@@ -753,7 +753,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.674398+00:00",
+      "updated_at": "2026-12-13T08:19:10.991145+00:00",
       "badge": "New"
     },
     {
@@ -782,7 +782,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.675015+00:00",
+      "updated_at": "2026-12-13T08:19:10.991579+00:00",
       "badge": "New"
     },
     {
@@ -811,7 +811,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.675789+00:00",
+      "updated_at": "2026-12-13T08:19:10.991995+00:00",
       "badge": "New"
     },
     {
@@ -840,7 +840,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.676473+00:00",
+      "updated_at": "2026-12-13T08:19:10.992424+00:00",
       "badge": "New"
     },
     {
@@ -869,7 +869,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.677079+00:00",
+      "updated_at": "2026-12-13T08:19:10.992859+00:00",
       "badge": "New"
     },
     {
@@ -898,7 +898,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.677715+00:00",
+      "updated_at": "2026-12-13T08:19:10.993306+00:00",
       "badge": "New"
     },
     {
@@ -927,7 +927,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.678357+00:00",
+      "updated_at": "2026-12-13T08:19:10.993780+00:00",
       "badge": "New"
     },
     {
@@ -956,7 +956,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.679012+00:00",
+      "updated_at": "2026-12-13T08:19:10.994398+00:00",
       "badge": "New"
     },
     {
@@ -985,7 +985,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.679679+00:00",
+      "updated_at": "2026-12-13T08:19:10.995095+00:00",
       "badge": "New"
     },
     {
@@ -1014,7 +1014,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.680119+00:00",
+      "updated_at": "2026-12-13T08:19:10.995594+00:00",
       "badge": "New"
     },
     {
@@ -1043,7 +1043,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.680292+00:00",
+      "updated_at": "2026-12-13T08:19:10.995751+00:00",
       "badge": "New"
     },
     {
@@ -1072,7 +1072,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.680447+00:00",
+      "updated_at": "2026-12-13T08:19:10.995882+00:00",
       "badge": "New"
     },
     {
@@ -1101,7 +1101,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.680602+00:00",
+      "updated_at": "2026-12-13T08:19:10.996010+00:00",
       "badge": "New"
     },
     {
@@ -1130,7 +1130,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.680754+00:00",
+      "updated_at": "2026-12-13T08:19:10.996152+00:00",
       "badge": "New"
     },
     {
@@ -1159,7 +1159,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.680902+00:00",
+      "updated_at": "2026-12-13T08:19:10.996296+00:00",
       "badge": "New"
     },
     {
@@ -1188,7 +1188,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.681051+00:00",
+      "updated_at": "2026-12-13T08:19:10.996416+00:00",
       "badge": "New"
     },
     {
@@ -1217,7 +1217,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.681222+00:00",
+      "updated_at": "2026-12-13T08:19:10.996523+00:00",
       "badge": "New"
     },
     {
@@ -1246,7 +1246,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.681306+00:00",
+      "updated_at": "2026-12-13T08:19:10.996569+00:00",
       "badge": "New"
     },
     {
@@ -1275,7 +1275,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.681382+00:00",
+      "updated_at": "2026-12-13T08:19:10.996613+00:00",
       "badge": "New"
     },
     {
@@ -1304,7 +1304,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.681657+00:00",
+      "updated_at": "2026-12-13T08:19:10.996776+00:00",
       "badge": "New"
     },
     {
@@ -1333,7 +1333,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.682241+00:00",
+      "updated_at": "2026-12-13T08:19:10.997174+00:00",
       "badge": "New"
     },
     {
@@ -1362,7 +1362,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.682834+00:00",
+      "updated_at": "2026-12-13T08:19:10.997581+00:00",
       "badge": "New"
     },
     {
@@ -1391,7 +1391,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.683427+00:00",
+      "updated_at": "2026-12-13T08:19:10.997985+00:00",
       "badge": "New"
     },
     {
@@ -1420,7 +1420,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.684030+00:00",
+      "updated_at": "2026-12-13T08:19:10.998413+00:00",
       "badge": "New"
     },
     {
@@ -1449,7 +1449,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.684678+00:00",
+      "updated_at": "2026-12-13T08:19:10.998842+00:00",
       "badge": "New"
     },
     {
@@ -1478,7 +1478,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.685244+00:00",
+      "updated_at": "2026-12-13T08:19:10.999230+00:00",
       "badge": "New"
     },
     {
@@ -1507,7 +1507,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.685865+00:00",
+      "updated_at": "2026-12-13T08:19:10.999633+00:00",
       "badge": "New"
     },
     {
@@ -1536,7 +1536,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.686509+00:00",
+      "updated_at": "2026-12-13T08:19:11.000034+00:00",
       "badge": "New"
     },
     {
@@ -1565,7 +1565,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.686635+00:00",
+      "updated_at": "2026-12-13T08:19:11.000113+00:00",
       "badge": "New"
     },
     {
@@ -1594,7 +1594,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.686844+00:00",
+      "updated_at": "2026-12-13T08:19:11.000236+00:00",
       "badge": "New"
     },
     {
@@ -1623,7 +1623,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.687430+00:00",
+      "updated_at": "2026-12-13T08:19:11.000652+00:00",
       "badge": "New"
     },
     {
@@ -1652,7 +1652,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.687993+00:00",
+      "updated_at": "2026-12-13T08:19:11.001031+00:00",
       "badge": "New"
     },
     {
@@ -1681,7 +1681,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.688599+00:00",
+      "updated_at": "2026-12-13T08:19:11.001464+00:00",
       "badge": "New"
     },
     {
@@ -1710,7 +1710,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.688845+00:00",
+      "updated_at": "2026-12-13T08:19:11.001633+00:00",
       "badge": "New"
     },
     {
@@ -1739,7 +1739,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.688975+00:00",
+      "updated_at": "2026-12-13T08:19:11.001707+00:00",
       "badge": "New"
     },
     {
@@ -1768,7 +1768,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.689078+00:00",
+      "updated_at": "2026-12-13T08:19:11.001773+00:00",
       "badge": "New"
     },
     {
@@ -1797,7 +1797,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.689191+00:00",
+      "updated_at": "2026-12-13T08:19:11.001836+00:00",
       "badge": "New"
     },
     {
@@ -1826,7 +1826,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.689302+00:00",
+      "updated_at": "2026-12-13T08:19:11.001899+00:00",
       "badge": "New"
     },
     {
@@ -1855,7 +1855,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.689928+00:00",
+      "updated_at": "2026-12-13T08:19:11.002344+00:00",
       "badge": "New"
     },
     {
@@ -1884,7 +1884,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.690571+00:00",
+      "updated_at": "2026-12-13T08:19:11.002775+00:00",
       "badge": "New"
     },
     {
@@ -1913,7 +1913,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.691225+00:00",
+      "updated_at": "2026-12-13T08:19:11.003217+00:00",
       "badge": "New"
     },
     {
@@ -1942,7 +1942,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.691862+00:00",
+      "updated_at": "2026-12-13T08:19:11.003655+00:00",
       "badge": "New"
     },
     {
@@ -1971,7 +1971,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.692527+00:00",
+      "updated_at": "2026-12-13T08:19:11.004084+00:00",
       "badge": "New"
     },
     {
@@ -2000,7 +2000,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.693172+00:00",
+      "updated_at": "2026-12-13T08:19:11.004518+00:00",
       "badge": "New"
     },
     {
@@ -2029,7 +2029,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.693797+00:00",
+      "updated_at": "2026-12-13T08:19:11.004933+00:00",
       "badge": "New"
     },
     {
@@ -2058,7 +2058,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.694446+00:00",
+      "updated_at": "2026-12-13T08:19:11.005375+00:00",
       "badge": "New"
     },
     {
@@ -2087,7 +2087,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.695063+00:00",
+      "updated_at": "2026-12-13T08:19:11.005805+00:00",
       "badge": "New"
     },
     {
@@ -2116,7 +2116,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.695728+00:00",
+      "updated_at": "2026-12-13T08:19:11.006233+00:00",
       "badge": "New"
     },
     {
@@ -2145,7 +2145,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.696475+00:00",
+      "updated_at": "2026-12-13T08:19:11.006668+00:00",
       "badge": "New"
     },
     {
@@ -2174,7 +2174,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.697096+00:00",
+      "updated_at": "2026-12-13T08:19:11.007095+00:00",
       "badge": "New"
     },
     {
@@ -2203,7 +2203,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.697738+00:00",
+      "updated_at": "2026-12-13T08:19:11.007535+00:00",
       "badge": "New"
     },
     {
@@ -2232,7 +2232,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.698465+00:00",
+      "updated_at": "2026-12-13T08:19:11.007957+00:00",
       "badge": "New"
     },
     {
@@ -2261,7 +2261,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.698613+00:00",
+      "updated_at": "2026-12-13T08:19:11.008048+00:00",
       "badge": "New"
     },
     {
@@ -2290,7 +2290,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.698761+00:00",
+      "updated_at": "2026-12-13T08:19:11.008143+00:00",
       "badge": "New"
     },
     {
@@ -2319,7 +2319,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.698907+00:00",
+      "updated_at": "2026-12-13T08:19:11.008229+00:00",
       "badge": "New"
     },
     {
@@ -2348,7 +2348,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.699056+00:00",
+      "updated_at": "2026-12-13T08:19:11.008329+00:00",
       "badge": "New"
     },
     {
@@ -2377,7 +2377,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.699210+00:00",
+      "updated_at": "2026-12-13T08:19:11.008419+00:00",
       "badge": "New"
     },
     {
@@ -2406,7 +2406,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.699368+00:00",
+      "updated_at": "2026-12-13T08:19:11.008511+00:00",
       "badge": "New"
     },
     {
@@ -2435,7 +2435,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.699515+00:00",
+      "updated_at": "2026-12-13T08:19:11.008601+00:00",
       "badge": "New"
     },
     {
@@ -2464,7 +2464,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.700124+00:00",
+      "updated_at": "2026-12-13T08:19:11.009017+00:00",
       "badge": "New"
     },
     {
@@ -2493,7 +2493,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.700752+00:00",
+      "updated_at": "2026-12-13T08:19:11.009456+00:00",
       "badge": "New"
     },
     {
@@ -2522,7 +2522,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.700893+00:00",
+      "updated_at": "2026-12-13T08:19:11.009545+00:00",
       "badge": "New"
     },
     {
@@ -2551,7 +2551,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.701525+00:00",
+      "updated_at": "2026-12-13T08:19:11.009974+00:00",
       "badge": "New"
     },
     {
@@ -2580,7 +2580,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.702139+00:00",
+      "updated_at": "2026-12-13T08:19:11.010412+00:00",
       "badge": "New"
     },
     {
@@ -2609,7 +2609,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.702773+00:00",
+      "updated_at": "2026-12-13T08:19:11.010843+00:00",
       "badge": "New"
     },
     {
@@ -2638,7 +2638,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.703418+00:00",
+      "updated_at": "2026-12-13T08:19:11.011274+00:00",
       "badge": "New"
     },
     {
@@ -2667,7 +2667,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.704023+00:00",
+      "updated_at": "2026-12-13T08:19:11.011702+00:00",
       "badge": "New"
     },
     {
@@ -2696,7 +2696,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.704671+00:00",
+      "updated_at": "2026-12-13T08:19:11.012131+00:00",
       "badge": "New"
     },
     {
@@ -2725,7 +2725,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.705373+00:00",
+      "updated_at": "2026-12-13T08:19:11.012567+00:00",
       "badge": "New"
     },
     {
@@ -2754,7 +2754,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.705983+00:00",
+      "updated_at": "2026-12-13T08:19:11.012994+00:00",
       "badge": "New"
     },
     {
@@ -2783,7 +2783,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.706609+00:00",
+      "updated_at": "2026-12-13T08:19:11.013428+00:00",
       "badge": "New"
     },
     {
@@ -2812,7 +2812,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.707227+00:00",
+      "updated_at": "2026-12-13T08:19:11.013840+00:00",
       "badge": "New"
     },
     {
@@ -2841,7 +2841,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.707862+00:00",
+      "updated_at": "2026-12-13T08:19:11.014256+00:00",
       "badge": "New"
     },
     {
@@ -2870,7 +2870,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.708011+00:00",
+      "updated_at": "2026-12-13T08:19:11.014359+00:00",
       "badge": "New"
     },
     {
@@ -2899,7 +2899,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.708167+00:00",
+      "updated_at": "2026-12-13T08:19:11.014447+00:00",
       "badge": "New"
     },
     {
@@ -2928,7 +2928,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.708325+00:00",
+      "updated_at": "2026-12-13T08:19:11.014534+00:00",
       "badge": "New"
     },
     {
@@ -2957,7 +2957,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.708472+00:00",
+      "updated_at": "2026-12-13T08:19:11.014624+00:00",
       "badge": "New"
     },
     {
@@ -2986,7 +2986,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.709086+00:00",
+      "updated_at": "2026-12-13T08:19:11.015033+00:00",
       "badge": "New"
     },
     {
@@ -3015,7 +3015,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.709713+00:00",
+      "updated_at": "2026-12-13T08:19:11.015456+00:00",
       "badge": "New"
     },
     {
@@ -3044,7 +3044,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.710351+00:00",
+      "updated_at": "2026-12-13T08:19:11.015872+00:00",
       "badge": "New"
     },
     {
@@ -3073,7 +3073,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.710959+00:00",
+      "updated_at": "2026-12-13T08:19:11.016285+00:00",
       "badge": "New"
     },
     {
@@ -3102,7 +3102,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.711591+00:00",
+      "updated_at": "2026-12-13T08:19:11.016714+00:00",
       "badge": "New"
     },
     {
@@ -3131,7 +3131,7 @@
       "platform_tier": 1,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:26.712483+00:00",
+      "updated_at": "2026-12-13T08:19:11.017141+00:00",
       "badge": "New"
     },
     {
@@ -3160,7 +3160,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:33.422392+00:00",
+      "updated_at": "2026-12-13T08:19:11.852178+00:00",
       "badge": "Highest Pay"
     },
     {
@@ -3189,7 +3189,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:33.421450+00:00",
+      "updated_at": "2026-12-13T08:19:11.851664+00:00",
       "badge": "Highest Pay"
     },
     {
@@ -3218,7 +3218,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:33.421719+00:00",
+      "updated_at": "2026-12-13T08:19:11.851826+00:00",
       "badge": "Highest Pay"
     },
     {
@@ -3247,7 +3247,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:33.420568+00:00",
+      "updated_at": "2026-12-13T08:19:11.851121+00:00",
       "badge": "Highest Pay"
     },
     {
@@ -3276,7 +3276,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.359793+00:00",
+      "updated_at": "2026-12-13T08:19:11.507760+00:00",
       "badge": "New"
     },
     {
@@ -3305,7 +3305,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.359970+00:00",
+      "updated_at": "2026-12-13T08:19:11.507865+00:00",
       "badge": "New"
     },
     {
@@ -3334,7 +3334,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.360691+00:00",
+      "updated_at": "2026-12-13T08:19:11.508306+00:00",
       "badge": "New"
     },
     {
@@ -3363,7 +3363,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.361431+00:00",
+      "updated_at": "2026-12-13T08:19:11.508779+00:00",
       "badge": "New"
     },
     {
@@ -3392,7 +3392,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.361610+00:00",
+      "updated_at": "2026-12-13T08:19:11.508893+00:00",
       "badge": "New"
     },
     {
@@ -3421,7 +3421,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.362334+00:00",
+      "updated_at": "2026-12-13T08:19:11.509358+00:00",
       "badge": "New"
     },
     {
@@ -3450,7 +3450,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.351436+00:00",
+      "updated_at": "2026-12-13T08:19:11.502751+00:00",
       "badge": "New"
     },
     {
@@ -3479,7 +3479,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.355394+00:00",
+      "updated_at": "2026-12-13T08:19:11.505067+00:00",
       "badge": "New"
     },
     {
@@ -3508,7 +3508,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.355586+00:00",
+      "updated_at": "2026-12-13T08:19:11.505192+00:00",
       "badge": "New"
     },
     {
@@ -3537,7 +3537,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.356319+00:00",
+      "updated_at": "2026-12-13T08:19:11.505643+00:00",
       "badge": "New"
     },
     {
@@ -3566,7 +3566,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.357025+00:00",
+      "updated_at": "2026-12-13T08:19:11.506079+00:00",
       "badge": "New"
     },
     {
@@ -3595,7 +3595,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.357756+00:00",
+      "updated_at": "2026-12-13T08:19:11.506525+00:00",
       "badge": "New"
     },
     {
@@ -3624,7 +3624,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.358493+00:00",
+      "updated_at": "2026-12-13T08:19:11.506968+00:00",
       "badge": "New"
     },
     {
@@ -3653,7 +3653,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.359236+00:00",
+      "updated_at": "2026-12-13T08:19:11.507422+00:00",
       "badge": "New"
     },
     {
@@ -3682,7 +3682,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.359611+00:00",
+      "updated_at": "2026-12-13T08:19:11.507650+00:00",
       "badge": "New"
     },
     {
@@ -3711,7 +3711,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.250571+00:00",
+      "updated_at": "2026-12-13T08:19:11.440769+00:00",
       "badge": "New"
     },
     {
@@ -3740,7 +3740,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.367444+00:00",
+      "updated_at": "2026-12-13T08:19:11.512363+00:00",
       "badge": "New"
     },
     {
@@ -3769,7 +3769,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.254796+00:00",
+      "updated_at": "2026-12-13T08:19:11.443348+00:00",
       "badge": "New"
     },
     {
@@ -3798,7 +3798,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:34.077827+00:00",
+      "updated_at": "2026-12-13T08:19:11.918359+00:00",
       "badge": "New"
     },
     {
@@ -3827,7 +3827,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.246432+00:00",
+      "updated_at": "2026-12-13T08:19:11.438235+00:00",
       "badge": "New"
     },
     {
@@ -3856,7 +3856,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.313010+00:00",
+      "updated_at": "2026-12-13T08:19:11.479085+00:00",
       "badge": "New"
     },
     {
@@ -3885,7 +3885,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.246836+00:00",
+      "updated_at": "2026-12-13T08:19:11.438499+00:00",
       "badge": "New"
     },
     {
@@ -3914,7 +3914,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.244699+00:00",
+      "updated_at": "2026-12-13T08:19:11.437191+00:00",
       "badge": "New"
     },
     {
@@ -3943,7 +3943,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.252047+00:00",
+      "updated_at": "2026-12-13T08:19:11.441631+00:00",
       "badge": "New"
     },
     {
@@ -3972,7 +3972,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.319978+00:00",
+      "updated_at": "2026-12-13T08:19:11.483182+00:00",
       "badge": "New"
     },
     {
@@ -4001,7 +4001,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.314819+00:00",
+      "updated_at": "2026-12-13T08:19:11.480175+00:00",
       "badge": "New"
     },
     {
@@ -4030,7 +4030,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.326514+00:00",
+      "updated_at": "2026-12-13T08:19:11.486993+00:00",
       "badge": "New"
     },
     {
@@ -4059,7 +4059,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.327017+00:00",
+      "updated_at": "2026-12-13T08:19:11.487303+00:00",
       "badge": "New"
     },
     {
@@ -4088,7 +4088,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.327534+00:00",
+      "updated_at": "2026-12-13T08:19:11.487623+00:00",
       "badge": "New"
     },
     {
@@ -4117,7 +4117,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.328028+00:00",
+      "updated_at": "2026-12-13T08:19:11.487935+00:00",
       "badge": "New"
     },
     {
@@ -4146,7 +4146,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.328578+00:00",
+      "updated_at": "2026-12-13T08:19:11.488239+00:00",
       "badge": "New"
     },
     {
@@ -4175,7 +4175,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.329063+00:00",
+      "updated_at": "2026-12-13T08:19:11.488545+00:00",
       "badge": "New"
     },
     {
@@ -4204,7 +4204,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.245569+00:00",
+      "updated_at": "2026-12-13T08:19:11.437725+00:00",
       "badge": "New"
     },
     {
@@ -4233,7 +4233,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.254382+00:00",
+      "updated_at": "2026-12-13T08:19:11.443080+00:00",
       "badge": "New"
     },
     {
@@ -4262,7 +4262,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.245978+00:00",
+      "updated_at": "2026-12-13T08:19:11.437983+00:00",
       "badge": "New"
     },
     {
@@ -4291,7 +4291,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.250141+00:00",
+      "updated_at": "2026-12-13T08:19:11.440518+00:00",
       "badge": "New"
     },
     {
@@ -4320,7 +4320,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.255205+00:00",
+      "updated_at": "2026-12-13T08:19:11.443606+00:00",
       "badge": "New"
     },
     {
@@ -4349,7 +4349,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.316638+00:00",
+      "updated_at": "2026-12-13T08:19:11.481236+00:00",
       "badge": "New"
     },
     {
@@ -4378,7 +4378,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.244272+00:00",
+      "updated_at": "2026-12-13T08:19:11.436913+00:00",
       "badge": "New"
     },
     {
@@ -4407,7 +4407,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.249109+00:00",
+      "updated_at": "2026-12-13T08:19:11.439905+00:00",
       "badge": "New"
     },
     {
@@ -4436,7 +4436,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.253951+00:00",
+      "updated_at": "2026-12-13T08:19:11.442827+00:00",
       "badge": "New"
     },
     {
@@ -4465,7 +4465,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.313145+00:00",
+      "updated_at": "2026-12-13T08:19:11.479166+00:00",
       "badge": "New"
     },
     {
@@ -4494,7 +4494,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.316896+00:00",
+      "updated_at": "2026-12-13T08:19:11.481407+00:00",
       "badge": "New"
     },
     {
@@ -4523,7 +4523,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.257198+00:00",
+      "updated_at": "2026-12-13T08:19:11.444886+00:00",
       "badge": "New"
     },
     {
@@ -4552,7 +4552,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.314354+00:00",
+      "updated_at": "2026-12-13T08:19:11.479892+00:00",
       "badge": "New"
     },
     {
@@ -4581,7 +4581,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.316071+00:00",
+      "updated_at": "2026-12-13T08:19:11.480906+00:00",
       "badge": "New"
     },
     {
@@ -4610,7 +4610,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.247863+00:00",
+      "updated_at": "2026-12-13T08:19:11.439144+00:00",
       "badge": "New"
     },
     {
@@ -4639,7 +4639,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.257776+00:00",
+      "updated_at": "2026-12-13T08:19:11.445236+00:00",
       "badge": "New"
     },
     {
@@ -4668,7 +4668,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.312860+00:00",
+      "updated_at": "2026-12-13T08:19:11.478994+00:00",
       "badge": "New"
     },
     {
@@ -4697,7 +4697,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.315800+00:00",
+      "updated_at": "2026-12-13T08:19:11.480746+00:00",
       "badge": "New"
     },
     {
@@ -4726,7 +4726,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.316767+00:00",
+      "updated_at": "2026-12-13T08:19:11.481323+00:00",
       "badge": "New"
     },
     {
@@ -4755,7 +4755,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.248300+00:00",
+      "updated_at": "2026-12-13T08:19:11.439414+00:00",
       "badge": "New"
     },
     {
@@ -4784,7 +4784,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.255788+00:00",
+      "updated_at": "2026-12-13T08:19:11.443956+00:00",
       "badge": "New"
     },
     {
@@ -4813,7 +4813,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.315945+00:00",
+      "updated_at": "2026-12-13T08:19:11.480832+00:00",
       "badge": "New"
     },
     {
@@ -4842,7 +4842,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.317168+00:00",
+      "updated_at": "2026-12-13T08:19:11.481569+00:00",
       "badge": "New"
     },
     {
@@ -4871,7 +4871,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.256364+00:00",
+      "updated_at": "2026-12-13T08:19:11.444391+00:00",
       "badge": "New"
     },
     {
@@ -4900,7 +4900,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.258763+00:00",
+      "updated_at": "2026-12-13T08:19:11.445847+00:00",
       "badge": "New"
     },
     {
@@ -4929,7 +4929,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.259312+00:00",
+      "updated_at": "2026-12-13T08:19:11.446173+00:00",
       "badge": "New"
     },
     {
@@ -4958,7 +4958,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.259819+00:00",
+      "updated_at": "2026-12-13T08:19:11.446500+00:00",
       "badge": "New"
     },
     {
@@ -4987,7 +4987,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.260339+00:00",
+      "updated_at": "2026-12-13T08:19:11.446813+00:00",
       "badge": "New"
     },
     {
@@ -5016,7 +5016,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.260841+00:00",
+      "updated_at": "2026-12-13T08:19:11.447126+00:00",
       "badge": "New"
     },
     {
@@ -5045,7 +5045,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.261359+00:00",
+      "updated_at": "2026-12-13T08:19:11.447449+00:00",
       "badge": "New"
     },
     {
@@ -5074,7 +5074,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.261715+00:00",
+      "updated_at": "2026-12-13T08:19:11.447665+00:00",
       "badge": "New"
     },
     {
@@ -5103,7 +5103,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.262237+00:00",
+      "updated_at": "2026-12-13T08:19:11.447969+00:00",
       "badge": "New"
     },
     {
@@ -5132,7 +5132,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.262731+00:00",
+      "updated_at": "2026-12-13T08:19:11.448267+00:00",
       "badge": "New"
     },
     {
@@ -5161,7 +5161,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.263248+00:00",
+      "updated_at": "2026-12-13T08:19:11.448585+00:00",
       "badge": "New"
     },
     {
@@ -5190,7 +5190,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.263746+00:00",
+      "updated_at": "2026-12-13T08:19:11.448888+00:00",
       "badge": "New"
     },
     {
@@ -5219,7 +5219,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.264260+00:00",
+      "updated_at": "2026-12-13T08:19:11.449199+00:00",
       "badge": "New"
     },
     {
@@ -5248,7 +5248,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.264757+00:00",
+      "updated_at": "2026-12-13T08:19:11.449525+00:00",
       "badge": "New"
     },
     {
@@ -5277,7 +5277,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.265319+00:00",
+      "updated_at": "2026-12-13T08:19:11.449831+00:00",
       "badge": "New"
     },
     {
@@ -5306,7 +5306,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.265496+00:00",
+      "updated_at": "2026-12-13T08:19:11.449938+00:00",
       "badge": "New"
     },
     {
@@ -5335,7 +5335,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.265991+00:00",
+      "updated_at": "2026-12-13T08:19:11.450333+00:00",
       "badge": "New"
     },
     {
@@ -5364,7 +5364,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.266511+00:00",
+      "updated_at": "2026-12-13T08:19:11.450641+00:00",
       "badge": "New"
     },
     {
@@ -5393,7 +5393,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.267006+00:00",
+      "updated_at": "2026-12-13T08:19:11.450954+00:00",
       "badge": "New"
     },
     {
@@ -5422,7 +5422,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.267527+00:00",
+      "updated_at": "2026-12-13T08:19:11.451363+00:00",
       "badge": "New"
     },
     {
@@ -5451,7 +5451,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.268038+00:00",
+      "updated_at": "2026-12-13T08:19:11.451686+00:00",
       "badge": "New"
     },
     {
@@ -5480,7 +5480,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.268638+00:00",
+      "updated_at": "2026-12-13T08:19:11.451986+00:00",
       "badge": "New"
     },
     {
@@ -5509,7 +5509,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.269137+00:00",
+      "updated_at": "2026-12-13T08:19:11.452289+00:00",
       "badge": "New"
     },
     {
@@ -5538,7 +5538,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.269671+00:00",
+      "updated_at": "2026-12-13T08:19:11.452619+00:00",
       "badge": "New"
     },
     {
@@ -5567,7 +5567,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.270181+00:00",
+      "updated_at": "2026-12-13T08:19:11.452930+00:00",
       "badge": "New"
     },
     {
@@ -5596,7 +5596,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.270704+00:00",
+      "updated_at": "2026-12-13T08:19:11.453261+00:00",
       "badge": "New"
     },
     {
@@ -5625,7 +5625,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.271281+00:00",
+      "updated_at": "2026-12-13T08:19:11.453584+00:00",
       "badge": "New"
     },
     {
@@ -5654,7 +5654,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.271787+00:00",
+      "updated_at": "2026-12-13T08:19:11.453896+00:00",
       "badge": "New"
     },
     {
@@ -5683,7 +5683,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.272324+00:00",
+      "updated_at": "2026-12-13T08:19:11.454210+00:00",
       "badge": "New"
     },
     {
@@ -5712,7 +5712,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.272841+00:00",
+      "updated_at": "2026-12-13T08:19:11.454536+00:00",
       "badge": "New"
     },
     {
@@ -5741,7 +5741,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.273407+00:00",
+      "updated_at": "2026-12-13T08:19:11.454864+00:00",
       "badge": "New"
     },
     {
@@ -5770,7 +5770,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.273924+00:00",
+      "updated_at": "2026-12-13T08:19:11.455178+00:00",
       "badge": "New"
     },
     {
@@ -5799,7 +5799,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.274453+00:00",
+      "updated_at": "2026-12-13T08:19:11.455499+00:00",
       "badge": "New"
     },
     {
@@ -5828,7 +5828,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.274950+00:00",
+      "updated_at": "2026-12-13T08:19:11.455802+00:00",
       "badge": "New"
     },
     {
@@ -5857,7 +5857,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.275487+00:00",
+      "updated_at": "2026-12-13T08:19:11.456107+00:00",
       "badge": "New"
     },
     {
@@ -5886,7 +5886,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.275982+00:00",
+      "updated_at": "2026-12-13T08:19:11.456424+00:00",
       "badge": "New"
     },
     {
@@ -5915,7 +5915,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.276152+00:00",
+      "updated_at": "2026-12-13T08:19:11.456527+00:00",
       "badge": "New"
     },
     {
@@ -5944,7 +5944,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.276666+00:00",
+      "updated_at": "2026-12-13T08:19:11.456838+00:00",
       "badge": "New"
     },
     {
@@ -5973,7 +5973,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.277175+00:00",
+      "updated_at": "2026-12-13T08:19:11.457152+00:00",
       "badge": "New"
     },
     {
@@ -6002,7 +6002,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.277354+00:00",
+      "updated_at": "2026-12-13T08:19:11.457258+00:00",
       "badge": "New"
     },
     {
@@ -6031,7 +6031,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.277845+00:00",
+      "updated_at": "2026-12-13T08:19:11.457570+00:00",
       "badge": "New"
     },
     {
@@ -6060,7 +6060,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.278358+00:00",
+      "updated_at": "2026-12-13T08:19:11.457875+00:00",
       "badge": "New"
     },
     {
@@ -6089,7 +6089,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.278856+00:00",
+      "updated_at": "2026-12-13T08:19:11.458175+00:00",
       "badge": "New"
     },
     {
@@ -6118,7 +6118,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.279371+00:00",
+      "updated_at": "2026-12-13T08:19:11.458488+00:00",
       "badge": "New"
     },
     {
@@ -6147,7 +6147,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.279818+00:00",
+      "updated_at": "2026-12-13T08:19:11.458757+00:00",
       "badge": "New"
     },
     {
@@ -6176,7 +6176,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.279986+00:00",
+      "updated_at": "2026-12-13T08:19:11.458857+00:00",
       "badge": "New"
     },
     {
@@ -6205,7 +6205,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.280505+00:00",
+      "updated_at": "2026-12-13T08:19:11.459160+00:00",
       "badge": "New"
     },
     {
@@ -6234,7 +6234,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.280994+00:00",
+      "updated_at": "2026-12-13T08:19:11.459471+00:00",
       "badge": "New"
     },
     {
@@ -6263,7 +6263,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.281502+00:00",
+      "updated_at": "2026-12-13T08:19:11.459773+00:00",
       "badge": "New"
     },
     {
@@ -6292,7 +6292,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.282005+00:00",
+      "updated_at": "2026-12-13T08:19:11.460076+00:00",
       "badge": "New"
     },
     {
@@ -6321,7 +6321,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.282511+00:00",
+      "updated_at": "2026-12-13T08:19:11.460385+00:00",
       "badge": "New"
     },
     {
@@ -6350,7 +6350,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.283009+00:00",
+      "updated_at": "2026-12-13T08:19:11.460693+00:00",
       "badge": "New"
     },
     {
@@ -6379,7 +6379,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.283659+00:00",
+      "updated_at": "2026-12-13T08:19:11.461080+00:00",
       "badge": "New"
     },
     {
@@ -6408,7 +6408,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.284155+00:00",
+      "updated_at": "2026-12-13T08:19:11.461400+00:00",
       "badge": "New"
     },
     {
@@ -6437,7 +6437,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.284664+00:00",
+      "updated_at": "2026-12-13T08:19:11.461704+00:00",
       "badge": "New"
     },
     {
@@ -6466,7 +6466,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.285153+00:00",
+      "updated_at": "2026-12-13T08:19:11.462004+00:00",
       "badge": "New"
     },
     {
@@ -6495,7 +6495,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.285712+00:00",
+      "updated_at": "2026-12-13T08:19:11.462308+00:00",
       "badge": "New"
     },
     {
@@ -6524,7 +6524,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.286233+00:00",
+      "updated_at": "2026-12-13T08:19:11.462627+00:00",
       "badge": "New"
     },
     {
@@ -6553,7 +6553,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.286849+00:00",
+      "updated_at": "2026-12-13T08:19:11.463002+00:00",
       "badge": "New"
     },
     {
@@ -6582,7 +6582,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.287573+00:00",
+      "updated_at": "2026-12-13T08:19:11.463444+00:00",
       "badge": "New"
     },
     {
@@ -6611,7 +6611,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.288062+00:00",
+      "updated_at": "2026-12-13T08:19:11.463757+00:00",
       "badge": "New"
     },
     {
@@ -6640,7 +6640,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.288572+00:00",
+      "updated_at": "2026-12-13T08:19:11.464070+00:00",
       "badge": "New"
     },
     {
@@ -6669,7 +6669,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.289055+00:00",
+      "updated_at": "2026-12-13T08:19:11.464389+00:00",
       "badge": "New"
     },
     {
@@ -6698,7 +6698,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.289569+00:00",
+      "updated_at": "2026-12-13T08:19:11.464698+00:00",
       "badge": "New"
     },
     {
@@ -6727,7 +6727,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.290071+00:00",
+      "updated_at": "2026-12-13T08:19:11.465003+00:00",
       "badge": "New"
     },
     {
@@ -6756,7 +6756,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.290590+00:00",
+      "updated_at": "2026-12-13T08:19:11.465334+00:00",
       "badge": "New"
     },
     {
@@ -6785,7 +6785,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.291084+00:00",
+      "updated_at": "2026-12-13T08:19:11.465646+00:00",
       "badge": "New"
     },
     {
@@ -6814,7 +6814,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.291595+00:00",
+      "updated_at": "2026-12-13T08:19:11.465957+00:00",
       "badge": "New"
     },
     {
@@ -6843,7 +6843,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.292083+00:00",
+      "updated_at": "2026-12-13T08:19:11.466263+00:00",
       "badge": "New"
     },
     {
@@ -6872,7 +6872,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.292585+00:00",
+      "updated_at": "2026-12-13T08:19:11.466578+00:00",
       "badge": "New"
     },
     {
@@ -6901,7 +6901,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.293072+00:00",
+      "updated_at": "2026-12-13T08:19:11.466887+00:00",
       "badge": "New"
     },
     {
@@ -6930,7 +6930,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.293586+00:00",
+      "updated_at": "2026-12-13T08:19:11.467198+00:00",
       "badge": "New"
     },
     {
@@ -6959,7 +6959,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.294078+00:00",
+      "updated_at": "2026-12-13T08:19:11.467519+00:00",
       "badge": "New"
     },
     {
@@ -6988,7 +6988,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.294601+00:00",
+      "updated_at": "2026-12-13T08:19:11.467826+00:00",
       "badge": "New"
     },
     {
@@ -7017,7 +7017,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.295091+00:00",
+      "updated_at": "2026-12-13T08:19:11.468120+00:00",
       "badge": "New"
     },
     {
@@ -7046,7 +7046,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.295612+00:00",
+      "updated_at": "2026-12-13T08:19:11.468432+00:00",
       "badge": "New"
     },
     {
@@ -7075,7 +7075,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.296099+00:00",
+      "updated_at": "2026-12-13T08:19:11.468736+00:00",
       "badge": "New"
     },
     {
@@ -7104,7 +7104,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.296609+00:00",
+      "updated_at": "2026-12-13T08:19:11.469041+00:00",
       "badge": "New"
     },
     {
@@ -7133,7 +7133,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.297097+00:00",
+      "updated_at": "2026-12-13T08:19:11.469366+00:00",
       "badge": "New"
     },
     {
@@ -7162,7 +7162,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.297612+00:00",
+      "updated_at": "2026-12-13T08:19:11.469676+00:00",
       "badge": "New"
     },
     {
@@ -7191,7 +7191,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.298110+00:00",
+      "updated_at": "2026-12-13T08:19:11.469987+00:00",
       "badge": "New"
     },
     {
@@ -7220,7 +7220,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.298618+00:00",
+      "updated_at": "2026-12-13T08:19:11.470293+00:00",
       "badge": "New"
     },
     {
@@ -7249,7 +7249,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.299116+00:00",
+      "updated_at": "2026-12-13T08:19:11.470619+00:00",
       "badge": "New"
     },
     {
@@ -7278,7 +7278,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.299626+00:00",
+      "updated_at": "2026-12-13T08:19:11.470927+00:00",
       "badge": "New"
     },
     {
@@ -7307,7 +7307,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.300123+00:00",
+      "updated_at": "2026-12-13T08:19:11.471234+00:00",
       "badge": "New"
     },
     {
@@ -7336,7 +7336,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.300632+00:00",
+      "updated_at": "2026-12-13T08:19:11.471548+00:00",
       "badge": "New"
     },
     {
@@ -7365,7 +7365,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.301127+00:00",
+      "updated_at": "2026-12-13T08:19:11.471850+00:00",
       "badge": "New"
     },
     {
@@ -7394,7 +7394,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.301683+00:00",
+      "updated_at": "2026-12-13T08:19:11.472152+00:00",
       "badge": "New"
     },
     {
@@ -7423,7 +7423,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.302260+00:00",
+      "updated_at": "2026-12-13T08:19:11.472500+00:00",
       "badge": "New"
     },
     {
@@ -7452,7 +7452,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.302432+00:00",
+      "updated_at": "2026-12-13T08:19:11.472607+00:00",
       "badge": "New"
     },
     {
@@ -7481,7 +7481,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.302928+00:00",
+      "updated_at": "2026-12-13T08:19:11.472910+00:00",
       "badge": "New"
     },
     {
@@ -7510,7 +7510,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.303444+00:00",
+      "updated_at": "2026-12-13T08:19:11.473224+00:00",
       "badge": "New"
     },
     {
@@ -7539,7 +7539,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.303960+00:00",
+      "updated_at": "2026-12-13T08:19:11.473549+00:00",
       "badge": "New"
     },
     {
@@ -7568,7 +7568,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.304476+00:00",
+      "updated_at": "2026-12-13T08:19:11.473854+00:00",
       "badge": "New"
     },
     {
@@ -7597,7 +7597,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.304965+00:00",
+      "updated_at": "2026-12-13T08:19:11.474182+00:00",
       "badge": "New"
     },
     {
@@ -7626,7 +7626,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.305497+00:00",
+      "updated_at": "2026-12-13T08:19:11.474493+00:00",
       "badge": "New"
     },
     {
@@ -7655,7 +7655,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.305989+00:00",
+      "updated_at": "2026-12-13T08:19:11.474800+00:00",
       "badge": "New"
     },
     {
@@ -7684,7 +7684,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.306504+00:00",
+      "updated_at": "2026-12-13T08:19:11.475099+00:00",
       "badge": "New"
     },
     {
@@ -7713,7 +7713,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.307047+00:00",
+      "updated_at": "2026-12-13T08:19:11.475522+00:00",
       "badge": "New"
     },
     {
@@ -7742,7 +7742,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.307565+00:00",
+      "updated_at": "2026-12-13T08:19:11.475832+00:00",
       "badge": "New"
     },
     {
@@ -7771,7 +7771,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.308054+00:00",
+      "updated_at": "2026-12-13T08:19:11.476131+00:00",
       "badge": "New"
     },
     {
@@ -7800,7 +7800,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.308616+00:00",
+      "updated_at": "2026-12-13T08:19:11.476444+00:00",
       "badge": "New"
     },
     {
@@ -7829,7 +7829,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.308787+00:00",
+      "updated_at": "2026-12-13T08:19:11.476545+00:00",
       "badge": "New"
     },
     {
@@ -7858,7 +7858,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.309300+00:00",
+      "updated_at": "2026-12-13T08:19:11.476845+00:00",
       "badge": "New"
     },
     {
@@ -7887,7 +7887,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.309802+00:00",
+      "updated_at": "2026-12-13T08:19:11.477154+00:00",
       "badge": "New"
     },
     {
@@ -7916,7 +7916,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.310310+00:00",
+      "updated_at": "2026-12-13T08:19:11.477470+00:00",
       "badge": "New"
     },
     {
@@ -7945,7 +7945,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.310800+00:00",
+      "updated_at": "2026-12-13T08:19:11.477769+00:00",
       "badge": "New"
     },
     {
@@ -7974,7 +7974,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.311302+00:00",
+      "updated_at": "2026-12-13T08:19:11.478063+00:00",
       "badge": "New"
     },
     {
@@ -8003,7 +8003,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.243783+00:00",
+      "updated_at": "2026-12-13T08:19:11.436614+00:00",
       "badge": "New"
     },
     {
@@ -8032,7 +8032,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.245115+00:00",
+      "updated_at": "2026-12-13T08:19:11.437461+00:00",
       "badge": "New"
     },
     {
@@ -8061,7 +8061,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.247454+00:00",
+      "updated_at": "2026-12-13T08:19:11.438894+00:00",
       "badge": "New"
     },
     {
@@ -8090,7 +8090,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.248958+00:00",
+      "updated_at": "2026-12-13T08:19:11.439816+00:00",
       "badge": "New"
     },
     {
@@ -8119,7 +8119,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.249727+00:00",
+      "updated_at": "2026-12-13T08:19:11.440257+00:00",
       "badge": "New"
     },
     {
@@ -8148,7 +8148,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.250985+00:00",
+      "updated_at": "2026-12-13T08:19:11.441018+00:00",
       "badge": "New"
     },
     {
@@ -8177,7 +8177,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.251489+00:00",
+      "updated_at": "2026-12-13T08:19:11.441276+00:00",
       "badge": "New"
     },
     {
@@ -8206,7 +8206,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.251641+00:00",
+      "updated_at": "2026-12-13T08:19:11.441379+00:00",
       "badge": "New"
     },
     {
@@ -8235,7 +8235,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.252681+00:00",
+      "updated_at": "2026-12-13T08:19:11.442026+00:00",
       "badge": "New"
     },
     {
@@ -8264,7 +8264,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.253110+00:00",
+      "updated_at": "2026-12-13T08:19:11.442291+00:00",
       "badge": "New"
     },
     {
@@ -8293,7 +8293,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.253545+00:00",
+      "updated_at": "2026-12-13T08:19:11.442570+00:00",
       "badge": "New"
     },
     {
@@ -8322,7 +8322,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.255633+00:00",
+      "updated_at": "2026-12-13T08:19:11.443862+00:00",
       "badge": "New"
     },
     {
@@ -8351,7 +8351,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.255932+00:00",
+      "updated_at": "2026-12-13T08:19:11.444042+00:00",
       "badge": "New"
     },
     {
@@ -8380,7 +8380,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.256777+00:00",
+      "updated_at": "2026-12-13T08:19:11.444638+00:00",
       "badge": "New"
     },
     {
@@ -8409,7 +8409,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.257356+00:00",
+      "updated_at": "2026-12-13T08:19:11.444976+00:00",
       "badge": "New"
     },
     {
@@ -8438,7 +8438,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.257934+00:00",
+      "updated_at": "2026-12-13T08:19:11.445342+00:00",
       "badge": "New"
     },
     {
@@ -8467,7 +8467,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.258634+00:00",
+      "updated_at": "2026-12-13T08:19:11.445771+00:00",
       "badge": "New"
     },
     {
@@ -8496,7 +8496,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.311451+00:00",
+      "updated_at": "2026-12-13T08:19:11.478152+00:00",
       "badge": "New"
     },
     {
@@ -8525,7 +8525,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.311576+00:00",
+      "updated_at": "2026-12-13T08:19:11.478226+00:00",
       "badge": "New"
     },
     {
@@ -8554,7 +8554,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.311733+00:00",
+      "updated_at": "2026-12-13T08:19:11.478333+00:00",
       "badge": "New"
     },
     {
@@ -8583,7 +8583,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.311885+00:00",
+      "updated_at": "2026-12-13T08:19:11.478429+00:00",
       "badge": "New"
     },
     {
@@ -8612,7 +8612,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.312030+00:00",
+      "updated_at": "2026-12-13T08:19:11.478516+00:00",
       "badge": "New"
     },
     {
@@ -8641,7 +8641,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.312191+00:00",
+      "updated_at": "2026-12-13T08:19:11.478605+00:00",
       "badge": "New"
     },
     {
@@ -8670,7 +8670,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.312354+00:00",
+      "updated_at": "2026-12-13T08:19:11.478697+00:00",
       "badge": "New"
     },
     {
@@ -8699,7 +8699,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.312477+00:00",
+      "updated_at": "2026-12-13T08:19:11.478770+00:00",
       "badge": "New"
     },
     {
@@ -8728,7 +8728,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.312595+00:00",
+      "updated_at": "2026-12-13T08:19:11.478841+00:00",
       "badge": "New"
     },
     {
@@ -8757,7 +8757,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.312700+00:00",
+      "updated_at": "2026-12-13T08:19:11.478904+00:00",
       "badge": "New"
     },
     {
@@ -8786,7 +8786,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.313721+00:00",
+      "updated_at": "2026-12-13T08:19:11.479514+00:00",
       "badge": "New"
     },
     {
@@ -8815,7 +8815,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.314202+00:00",
+      "updated_at": "2026-12-13T08:19:11.479806+00:00",
       "badge": "New"
     },
     {
@@ -8844,7 +8844,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.315348+00:00",
+      "updated_at": "2026-12-13T08:19:11.480483+00:00",
       "badge": "New"
     },
     {
@@ -8873,7 +8873,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.315582+00:00",
+      "updated_at": "2026-12-13T08:19:11.480614+00:00",
       "badge": "New"
     },
     {
@@ -8902,7 +8902,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.316234+00:00",
+      "updated_at": "2026-12-13T08:19:11.480987+00:00",
       "badge": "New"
     },
     {
@@ -8931,7 +8931,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.316361+00:00",
+      "updated_at": "2026-12-13T08:19:11.481059+00:00",
       "badge": "New"
     },
     {
@@ -8960,7 +8960,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.316489+00:00",
+      "updated_at": "2026-12-13T08:19:11.481142+00:00",
       "badge": "New"
     },
     {
@@ -8989,7 +8989,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.317023+00:00",
+      "updated_at": "2026-12-13T08:19:11.481483+00:00",
       "badge": "New"
     },
     {
@@ -9018,7 +9018,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.317360+00:00",
+      "updated_at": "2026-12-13T08:19:11.481673+00:00",
       "badge": "New"
     },
     {
@@ -9047,7 +9047,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.317750+00:00",
+      "updated_at": "2026-12-13T08:19:11.481890+00:00",
       "badge": "New"
     },
     {
@@ -9076,7 +9076,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.317969+00:00",
+      "updated_at": "2026-12-13T08:19:11.482019+00:00",
       "badge": "New"
     },
     {
@@ -9105,7 +9105,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.318343+00:00",
+      "updated_at": "2026-12-13T08:19:11.482198+00:00",
       "badge": "New"
     },
     {
@@ -9134,7 +9134,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.318570+00:00",
+      "updated_at": "2026-12-13T08:19:11.482338+00:00",
       "badge": "New"
     },
     {
@@ -9163,7 +9163,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.318879+00:00",
+      "updated_at": "2026-12-13T08:19:11.482525+00:00",
       "badge": "New"
     },
     {
@@ -9192,7 +9192,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.318980+00:00",
+      "updated_at": "2026-12-13T08:19:11.482586+00:00",
       "badge": "New"
     },
     {
@@ -9221,7 +9221,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.319081+00:00",
+      "updated_at": "2026-12-13T08:19:11.482646+00:00",
       "badge": "New"
     },
     {
@@ -9250,7 +9250,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.319351+00:00",
+      "updated_at": "2026-12-13T08:19:11.482799+00:00",
       "badge": "New"
     },
     {
@@ -9279,7 +9279,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.320581+00:00",
+      "updated_at": "2026-12-13T08:19:11.483554+00:00",
       "badge": "New"
     },
     {
@@ -9308,7 +9308,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.321171+00:00",
+      "updated_at": "2026-12-13T08:19:11.483920+00:00",
       "badge": "New"
     },
     {
@@ -9337,7 +9337,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.321768+00:00",
+      "updated_at": "2026-12-13T08:19:11.484275+00:00",
       "badge": "New"
     },
     {
@@ -9366,7 +9366,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.322079+00:00",
+      "updated_at": "2026-12-13T08:19:11.484460+00:00",
       "badge": "New"
     },
     {
@@ -9395,7 +9395,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.322275+00:00",
+      "updated_at": "2026-12-13T08:19:11.484561+00:00",
       "badge": "New"
     },
     {
@@ -9424,7 +9424,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.322549+00:00",
+      "updated_at": "2026-12-13T08:19:11.484713+00:00",
       "badge": "New"
     },
     {
@@ -9453,7 +9453,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.322707+00:00",
+      "updated_at": "2026-12-13T08:19:11.484801+00:00",
       "badge": "New"
     },
     {
@@ -9482,7 +9482,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.323035+00:00",
+      "updated_at": "2026-12-13T08:19:11.484994+00:00",
       "badge": "New"
     },
     {
@@ -9511,7 +9511,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.323301+00:00",
+      "updated_at": "2026-12-13T08:19:11.485145+00:00",
       "badge": "New"
     },
     {
@@ -9540,7 +9540,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.323427+00:00",
+      "updated_at": "2026-12-13T08:19:11.485221+00:00",
       "badge": "New"
     },
     {
@@ -9569,7 +9569,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.323711+00:00",
+      "updated_at": "2026-12-13T08:19:11.485395+00:00",
       "badge": "New"
     },
     {
@@ -9598,7 +9598,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.323952+00:00",
+      "updated_at": "2026-12-13T08:19:11.485538+00:00",
       "badge": "New"
     },
     {
@@ -9627,7 +9627,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.324083+00:00",
+      "updated_at": "2026-12-13T08:19:11.485615+00:00",
       "badge": "New"
     },
     {
@@ -9656,7 +9656,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.324228+00:00",
+      "updated_at": "2026-12-13T08:19:11.485690+00:00",
       "badge": "New"
     },
     {
@@ -9685,7 +9685,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.324356+00:00",
+      "updated_at": "2026-12-13T08:19:11.485769+00:00",
       "badge": "New"
     },
     {
@@ -9714,7 +9714,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.324661+00:00",
+      "updated_at": "2026-12-13T08:19:11.485943+00:00",
       "badge": "New"
     },
     {
@@ -9743,7 +9743,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.324899+00:00",
+      "updated_at": "2026-12-13T08:19:11.486082+00:00",
       "badge": "New"
     },
     {
@@ -9772,7 +9772,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.325041+00:00",
+      "updated_at": "2026-12-13T08:19:11.486167+00:00",
       "badge": "New"
     },
     {
@@ -9801,7 +9801,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.325200+00:00",
+      "updated_at": "2026-12-13T08:19:11.486256+00:00",
       "badge": "New"
     },
     {
@@ -9830,7 +9830,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.325451+00:00",
+      "updated_at": "2026-12-13T08:19:11.486404+00:00",
       "badge": "New"
     },
     {
@@ -9859,7 +9859,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.325718+00:00",
+      "updated_at": "2026-12-13T08:19:11.486560+00:00",
       "badge": "New"
     },
     {
@@ -9888,7 +9888,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.325869+00:00",
+      "updated_at": "2026-12-13T08:19:11.486651+00:00",
       "badge": "New"
     },
     {
@@ -9917,7 +9917,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.329288+00:00",
+      "updated_at": "2026-12-13T08:19:11.488668+00:00",
       "badge": "New"
     },
     {
@@ -9946,7 +9946,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.329761+00:00",
+      "updated_at": "2026-12-13T08:19:11.488943+00:00",
       "badge": "New"
     },
     {
@@ -9975,7 +9975,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.329895+00:00",
+      "updated_at": "2026-12-13T08:19:11.489020+00:00",
       "badge": "New"
     },
     {
@@ -10004,7 +10004,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.330023+00:00",
+      "updated_at": "2026-12-13T08:19:11.489092+00:00",
       "badge": "New"
     },
     {
@@ -10033,7 +10033,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.330151+00:00",
+      "updated_at": "2026-12-13T08:19:11.489174+00:00",
       "badge": "New"
     },
     {
@@ -10062,7 +10062,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.330305+00:00",
+      "updated_at": "2026-12-13T08:19:11.489253+00:00",
       "badge": "New"
     },
     {
@@ -10091,7 +10091,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.330441+00:00",
+      "updated_at": "2026-12-13T08:19:11.489346+00:00",
       "badge": "New"
     },
     {
@@ -10120,7 +10120,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.330571+00:00",
+      "updated_at": "2026-12-13T08:19:11.489426+00:00",
       "badge": "New"
     },
     {
@@ -10149,7 +10149,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.330697+00:00",
+      "updated_at": "2026-12-13T08:19:11.489504+00:00",
       "badge": "New"
     },
     {
@@ -10178,7 +10178,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.330792+00:00",
+      "updated_at": "2026-12-13T08:19:11.489563+00:00",
       "badge": "New"
     },
     {
@@ -10207,7 +10207,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.329551+00:00",
+      "updated_at": "2026-12-13T08:19:11.488824+00:00",
       "badge": "New"
     },
     {
@@ -10236,7 +10236,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.330918+00:00",
+      "updated_at": "2026-12-13T08:19:11.489635+00:00",
       "badge": "New"
     },
     {
@@ -10265,7 +10265,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.331130+00:00",
+      "updated_at": "2026-12-13T08:19:11.489755+00:00",
       "badge": "New"
     },
     {
@@ -10294,7 +10294,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.331357+00:00",
+      "updated_at": "2026-12-13T08:19:11.489871+00:00",
       "badge": "New"
     },
     {
@@ -10323,7 +10323,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.331507+00:00",
+      "updated_at": "2026-12-13T08:19:11.489962+00:00",
       "badge": "New"
     },
     {
@@ -10352,7 +10352,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.331640+00:00",
+      "updated_at": "2026-12-13T08:19:11.490038+00:00",
       "badge": "New"
     },
     {
@@ -10381,7 +10381,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.331764+00:00",
+      "updated_at": "2026-12-13T08:19:11.490112+00:00",
       "badge": "New"
     },
     {
@@ -10410,7 +10410,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.331964+00:00",
+      "updated_at": "2026-12-13T08:19:11.490226+00:00",
       "badge": "New"
     },
     {
@@ -10439,7 +10439,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.332105+00:00",
+      "updated_at": "2026-12-13T08:19:11.490310+00:00",
       "badge": "New"
     },
     {
@@ -10468,7 +10468,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.332300+00:00",
+      "updated_at": "2026-12-13T08:19:11.490433+00:00",
       "badge": "New"
     },
     {
@@ -10497,7 +10497,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.332388+00:00",
+      "updated_at": "2026-12-13T08:19:11.490488+00:00",
       "badge": "New"
     },
     {
@@ -10526,7 +10526,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.332555+00:00",
+      "updated_at": "2026-12-13T08:19:11.490583+00:00",
       "badge": "New"
     },
     {
@@ -10555,7 +10555,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.333662+00:00",
+      "updated_at": "2026-12-13T08:19:11.491249+00:00",
       "badge": "New"
     },
     {
@@ -10584,7 +10584,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.334435+00:00",
+      "updated_at": "2026-12-13T08:19:11.491731+00:00",
       "badge": "New"
     },
     {
@@ -10613,7 +10613,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.335288+00:00",
+      "updated_at": "2026-12-13T08:19:11.492245+00:00",
       "badge": "New"
     },
     {
@@ -10642,7 +10642,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.336060+00:00",
+      "updated_at": "2026-12-13T08:19:11.492738+00:00",
       "badge": "New"
     },
     {
@@ -10671,7 +10671,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.336681+00:00",
+      "updated_at": "2026-12-13T08:19:11.493131+00:00",
       "badge": "New"
     },
     {
@@ -10700,7 +10700,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.336795+00:00",
+      "updated_at": "2026-12-13T08:19:11.493203+00:00",
       "badge": "New"
     },
     {
@@ -10729,7 +10729,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.336904+00:00",
+      "updated_at": "2026-12-13T08:19:11.493270+00:00",
       "badge": "New"
     },
     {
@@ -10758,7 +10758,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.337015+00:00",
+      "updated_at": "2026-12-13T08:19:11.493350+00:00",
       "badge": "New"
     },
     {
@@ -10787,7 +10787,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.337240+00:00",
+      "updated_at": "2026-12-13T08:19:11.493477+00:00",
       "badge": "New"
     },
     {
@@ -10816,7 +10816,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.337373+00:00",
+      "updated_at": "2026-12-13T08:19:11.493555+00:00",
       "badge": "New"
     },
     {
@@ -10845,7 +10845,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.337482+00:00",
+      "updated_at": "2026-12-13T08:19:11.493621+00:00",
       "badge": "New"
     },
     {
@@ -10874,7 +10874,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.337589+00:00",
+      "updated_at": "2026-12-13T08:19:11.493686+00:00",
       "badge": "New"
     },
     {
@@ -10903,7 +10903,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.337724+00:00",
+      "updated_at": "2026-12-13T08:19:11.493767+00:00",
       "badge": "New"
     },
     {
@@ -10932,7 +10932,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.337974+00:00",
+      "updated_at": "2026-12-13T08:19:11.493911+00:00",
       "badge": "New"
     },
     {
@@ -10961,7 +10961,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.338124+00:00",
+      "updated_at": "2026-12-13T08:19:11.494000+00:00",
       "badge": "New"
     },
     {
@@ -10990,7 +10990,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.338317+00:00",
+      "updated_at": "2026-12-13T08:19:11.494102+00:00",
       "badge": "New"
     },
     {
@@ -11019,7 +11019,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.338464+00:00",
+      "updated_at": "2026-12-13T08:19:11.494194+00:00",
       "badge": "New"
     },
     {
@@ -11048,7 +11048,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.338898+00:00",
+      "updated_at": "2026-12-13T08:19:11.494473+00:00",
       "badge": "New"
     },
     {
@@ -11077,7 +11077,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.339056+00:00",
+      "updated_at": "2026-12-13T08:19:11.494571+00:00",
       "badge": "New"
     },
     {
@@ -11106,7 +11106,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.339208+00:00",
+      "updated_at": "2026-12-13T08:19:11.494653+00:00",
       "badge": "New"
     },
     {
@@ -11135,7 +11135,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.339335+00:00",
+      "updated_at": "2026-12-13T08:19:11.494721+00:00",
       "badge": "New"
     },
     {
@@ -11164,7 +11164,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.339450+00:00",
+      "updated_at": "2026-12-13T08:19:11.494790+00:00",
       "badge": "New"
     },
     {
@@ -11193,7 +11193,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.339565+00:00",
+      "updated_at": "2026-12-13T08:19:11.494858+00:00",
       "badge": "New"
     },
     {
@@ -11222,7 +11222,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.339680+00:00",
+      "updated_at": "2026-12-13T08:19:11.494925+00:00",
       "badge": "New"
     },
     {
@@ -11251,7 +11251,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.339774+00:00",
+      "updated_at": "2026-12-13T08:19:11.494981+00:00",
       "badge": "New"
     },
     {
@@ -11280,7 +11280,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.339879+00:00",
+      "updated_at": "2026-12-13T08:19:11.495042+00:00",
       "badge": "New"
     },
     {
@@ -11309,7 +11309,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.340043+00:00",
+      "updated_at": "2026-12-13T08:19:11.495139+00:00",
       "badge": "New"
     },
     {
@@ -11338,7 +11338,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.340143+00:00",
+      "updated_at": "2026-12-13T08:19:11.495206+00:00",
       "badge": "New"
     },
     {
@@ -11367,7 +11367,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.348498+00:00",
+      "updated_at": "2026-12-13T08:19:11.500965+00:00",
       "badge": "New"
     },
     {
@@ -11396,7 +11396,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.348929+00:00",
+      "updated_at": "2026-12-13T08:19:11.501235+00:00",
       "badge": "New"
     },
     {
@@ -11425,7 +11425,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.349116+00:00",
+      "updated_at": "2026-12-13T08:19:11.501364+00:00",
       "badge": "New"
     },
     {
@@ -11454,7 +11454,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.349290+00:00",
+      "updated_at": "2026-12-13T08:19:11.501460+00:00",
       "badge": "New"
     },
     {
@@ -11483,7 +11483,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.349456+00:00",
+      "updated_at": "2026-12-13T08:19:11.501563+00:00",
       "badge": "New"
     },
     {
@@ -11512,7 +11512,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.349853+00:00",
+      "updated_at": "2026-12-13T08:19:11.501805+00:00",
       "badge": "New"
     },
     {
@@ -11541,7 +11541,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.350261+00:00",
+      "updated_at": "2026-12-13T08:19:11.502043+00:00",
       "badge": "New"
     },
     {
@@ -11570,7 +11570,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.350676+00:00",
+      "updated_at": "2026-12-13T08:19:11.502297+00:00",
       "badge": "New"
     },
     {
@@ -11599,7 +11599,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.350850+00:00",
+      "updated_at": "2026-12-13T08:19:11.502412+00:00",
       "badge": "New"
     },
     {
@@ -11628,7 +11628,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.351021+00:00",
+      "updated_at": "2026-12-13T08:19:11.502519+00:00",
       "badge": "New"
     },
     {
@@ -11657,7 +11657,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.340327+00:00",
+      "updated_at": "2026-12-13T08:19:11.495333+00:00",
       "badge": "New"
     },
     {
@@ -11686,7 +11686,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.340474+00:00",
+      "updated_at": "2026-12-13T08:19:11.495426+00:00",
       "badge": "New"
     },
     {
@@ -11715,7 +11715,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.340927+00:00",
+      "updated_at": "2026-12-13T08:19:11.495699+00:00",
       "badge": "New"
     },
     {
@@ -11744,7 +11744,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.341334+00:00",
+      "updated_at": "2026-12-13T08:19:11.495971+00:00",
       "badge": "New"
     },
     {
@@ -11773,7 +11773,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.341761+00:00",
+      "updated_at": "2026-12-13T08:19:11.496274+00:00",
       "badge": "New"
     },
     {
@@ -11802,7 +11802,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.342127+00:00",
+      "updated_at": "2026-12-13T08:19:11.496551+00:00",
       "badge": "New"
     },
     {
@@ -11831,7 +11831,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.342501+00:00",
+      "updated_at": "2026-12-13T08:19:11.496813+00:00",
       "badge": "New"
     },
     {
@@ -11860,7 +11860,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.342909+00:00",
+      "updated_at": "2026-12-13T08:19:11.497127+00:00",
       "badge": "New"
     },
     {
@@ -11889,7 +11889,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.343330+00:00",
+      "updated_at": "2026-12-13T08:19:11.497450+00:00",
       "badge": "New"
     },
     {
@@ -11918,7 +11918,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.343683+00:00",
+      "updated_at": "2026-12-13T08:19:11.497714+00:00",
       "badge": "New"
     },
     {
@@ -11947,7 +11947,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.344099+00:00",
+      "updated_at": "2026-12-13T08:19:11.497970+00:00",
       "badge": "New"
     },
     {
@@ -11976,7 +11976,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.344255+00:00",
+      "updated_at": "2026-12-13T08:19:11.498055+00:00",
       "badge": "New"
     },
     {
@@ -12005,7 +12005,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.344403+00:00",
+      "updated_at": "2026-12-13T08:19:11.498142+00:00",
       "badge": "New"
     },
     {
@@ -12034,7 +12034,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.344551+00:00",
+      "updated_at": "2026-12-13T08:19:11.498230+00:00",
       "badge": "New"
     },
     {
@@ -12063,7 +12063,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.344972+00:00",
+      "updated_at": "2026-12-13T08:19:11.498557+00:00",
       "badge": "New"
     },
     {
@@ -12092,7 +12092,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.345358+00:00",
+      "updated_at": "2026-12-13T08:19:11.498822+00:00",
       "badge": "New"
     },
     {
@@ -12121,7 +12121,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.345774+00:00",
+      "updated_at": "2026-12-13T08:19:11.499129+00:00",
       "badge": "New"
     },
     {
@@ -12150,7 +12150,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.346194+00:00",
+      "updated_at": "2026-12-13T08:19:11.499460+00:00",
       "badge": "New"
     },
     {
@@ -12179,7 +12179,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.346609+00:00",
+      "updated_at": "2026-12-13T08:19:11.499765+00:00",
       "badge": "New"
     },
     {
@@ -12208,7 +12208,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.347020+00:00",
+      "updated_at": "2026-12-13T08:19:11.500081+00:00",
       "badge": "New"
     },
     {
@@ -12237,7 +12237,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.347445+00:00",
+      "updated_at": "2026-12-13T08:19:11.500332+00:00",
       "badge": "New"
     },
     {
@@ -12266,7 +12266,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.347832+00:00",
+      "updated_at": "2026-12-13T08:19:11.500603+00:00",
       "badge": "New"
     },
     {
@@ -12295,7 +12295,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.348014+00:00",
+      "updated_at": "2026-12-13T08:19:11.500709+00:00",
       "badge": "New"
     },
     {
@@ -12324,7 +12324,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.351297+00:00",
+      "updated_at": "2026-12-13T08:19:11.502669+00:00",
       "badge": "New"
     },
     {
@@ -12353,7 +12353,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.351606+00:00",
+      "updated_at": "2026-12-13T08:19:11.502854+00:00",
       "badge": "New"
     },
     {
@@ -12382,7 +12382,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.352283+00:00",
+      "updated_at": "2026-12-13T08:19:11.503263+00:00",
       "badge": "New"
     },
     {
@@ -12411,7 +12411,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.352674+00:00",
+      "updated_at": "2026-12-13T08:19:11.503521+00:00",
       "badge": "New"
     },
     {
@@ -12440,7 +12440,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.352789+00:00",
+      "updated_at": "2026-12-13T08:19:11.503595+00:00",
       "badge": "New"
     },
     {
@@ -12469,7 +12469,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.353111+00:00",
+      "updated_at": "2026-12-13T08:19:11.503801+00:00",
       "badge": "New"
     },
     {
@@ -12498,7 +12498,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.353450+00:00",
+      "updated_at": "2026-12-13T08:19:11.504002+00:00",
       "badge": "New"
     },
     {
@@ -12527,7 +12527,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.353779+00:00",
+      "updated_at": "2026-12-13T08:19:11.504207+00:00",
       "badge": "New"
     },
     {
@@ -12556,7 +12556,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.354104+00:00",
+      "updated_at": "2026-12-13T08:19:11.504416+00:00",
       "badge": "New"
     },
     {
@@ -12585,7 +12585,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.354552+00:00",
+      "updated_at": "2026-12-13T08:19:11.504674+00:00",
       "badge": "New"
     },
     {
@@ -12614,7 +12614,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.355131+00:00",
+      "updated_at": "2026-12-13T08:19:11.504929+00:00",
       "badge": "New"
     },
     {
@@ -12643,7 +12643,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.359425+00:00",
+      "updated_at": "2026-12-13T08:19:11.507537+00:00",
       "badge": "New"
     },
     {
@@ -12672,7 +12672,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.363353+00:00",
+      "updated_at": "2026-12-13T08:19:11.509969+00:00",
       "badge": "New"
     },
     {
@@ -12701,7 +12701,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.363532+00:00",
+      "updated_at": "2026-12-13T08:19:11.510078+00:00",
       "badge": "New"
     },
     {
@@ -12730,7 +12730,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.363695+00:00",
+      "updated_at": "2026-12-13T08:19:11.510180+00:00",
       "badge": "New"
     },
     {
@@ -12759,7 +12759,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.363859+00:00",
+      "updated_at": "2026-12-13T08:19:11.510278+00:00",
       "badge": "New"
     },
     {
@@ -12788,7 +12788,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.364111+00:00",
+      "updated_at": "2026-12-13T08:19:11.510435+00:00",
       "badge": "New"
     },
     {
@@ -12817,7 +12817,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.364258+00:00",
+      "updated_at": "2026-12-13T08:19:11.510516+00:00",
       "badge": "New"
     },
     {
@@ -12846,7 +12846,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.364506+00:00",
+      "updated_at": "2026-12-13T08:19:11.510658+00:00",
       "badge": "New"
     },
     {
@@ -12875,7 +12875,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.364760+00:00",
+      "updated_at": "2026-12-13T08:19:11.510807+00:00",
       "badge": "New"
     },
     {
@@ -12904,7 +12904,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.364982+00:00",
+      "updated_at": "2026-12-13T08:19:11.510938+00:00",
       "badge": "New"
     },
     {
@@ -12933,7 +12933,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.365193+00:00",
+      "updated_at": "2026-12-13T08:19:11.511059+00:00",
       "badge": "New"
     },
     {
@@ -12962,7 +12962,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.365415+00:00",
+      "updated_at": "2026-12-13T08:19:11.511167+00:00",
       "badge": "New"
     },
     {
@@ -12991,7 +12991,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.365554+00:00",
+      "updated_at": "2026-12-13T08:19:11.511248+00:00",
       "badge": "New"
     },
     {
@@ -13020,7 +13020,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.365656+00:00",
+      "updated_at": "2026-12-13T08:19:11.511307+00:00",
       "badge": "New"
     },
     {
@@ -13049,7 +13049,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.365762+00:00",
+      "updated_at": "2026-12-13T08:19:11.511383+00:00",
       "badge": "New"
     },
     {
@@ -13078,7 +13078,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.365868+00:00",
+      "updated_at": "2026-12-13T08:19:11.511448+00:00",
       "badge": "New"
     },
     {
@@ -13107,7 +13107,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.365967+00:00",
+      "updated_at": "2026-12-13T08:19:11.511506+00:00",
       "badge": "New"
     },
     {
@@ -13136,7 +13136,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.366065+00:00",
+      "updated_at": "2026-12-13T08:19:11.511565+00:00",
       "badge": "New"
     },
     {
@@ -13165,7 +13165,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.366167+00:00",
+      "updated_at": "2026-12-13T08:19:11.511620+00:00",
       "badge": "New"
     },
     {
@@ -13194,7 +13194,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.366270+00:00",
+      "updated_at": "2026-12-13T08:19:11.511678+00:00",
       "badge": "New"
     },
     {
@@ -13223,7 +13223,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.366387+00:00",
+      "updated_at": "2026-12-13T08:19:11.511735+00:00",
       "badge": "New"
     },
     {
@@ -13252,7 +13252,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.366481+00:00",
+      "updated_at": "2026-12-13T08:19:11.511792+00:00",
       "badge": "New"
     },
     {
@@ -13281,7 +13281,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.366629+00:00",
+      "updated_at": "2026-12-13T08:19:11.511883+00:00",
       "badge": "New"
     },
     {
@@ -13310,7 +13310,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.366816+00:00",
+      "updated_at": "2026-12-13T08:19:11.511997+00:00",
       "badge": "New"
     },
     {
@@ -13339,7 +13339,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.366943+00:00",
+      "updated_at": "2026-12-13T08:19:11.512071+00:00",
       "badge": "New"
     },
     {
@@ -13368,7 +13368,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.367072+00:00",
+      "updated_at": "2026-12-13T08:19:11.512146+00:00",
       "badge": "New"
     },
     {
@@ -13397,7 +13397,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.367284+00:00",
+      "updated_at": "2026-12-13T08:19:11.512256+00:00",
       "badge": "New"
     },
     {
@@ -13426,7 +13426,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.367608+00:00",
+      "updated_at": "2026-12-13T08:19:11.512461+00:00",
       "badge": "New"
     },
     {
@@ -13455,7 +13455,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.367795+00:00",
+      "updated_at": "2026-12-13T08:19:11.512573+00:00",
       "badge": "New"
     },
     {
@@ -13484,7 +13484,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.367950+00:00",
+      "updated_at": "2026-12-13T08:19:11.512665+00:00",
       "badge": "New"
     },
     {
@@ -13513,7 +13513,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.368036+00:00",
+      "updated_at": "2026-12-13T08:19:11.512715+00:00",
       "badge": "New"
     },
     {
@@ -13542,7 +13542,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.368231+00:00",
+      "updated_at": "2026-12-13T08:19:11.512816+00:00",
       "badge": "New"
     },
     {
@@ -13571,7 +13571,7 @@
       "platform_tier": 2,
       "is_platform_listing": true,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.368536+00:00",
+      "updated_at": "2026-12-13T08:19:11.512951+00:00",
       "badge": "New"
     },
     {
@@ -13600,7 +13600,7 @@
       "platform_tier": 2,
       "is_platform_listing": true,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:30.368701+00:00",
+      "updated_at": "2026-12-13T08:19:11.513051+00:00",
       "badge": "New"
     },
     {
@@ -13629,7 +13629,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:31.431092+00:00",
+      "updated_at": "2026-12-13T08:19:11.636039+00:00",
       "badge": "New"
     },
     {
@@ -13658,7 +13658,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:31.431852+00:00",
+      "updated_at": "2026-12-13T08:19:11.636507+00:00",
       "badge": "New"
     },
     {
@@ -13687,7 +13687,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:31.432533+00:00",
+      "updated_at": "2026-12-13T08:19:11.636905+00:00",
       "badge": "New"
     },
     {
@@ -13716,7 +13716,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:31.433128+00:00",
+      "updated_at": "2026-12-13T08:19:11.637301+00:00",
       "badge": "New"
     },
     {
@@ -13745,7 +13745,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:31.433404+00:00",
+      "updated_at": "2026-12-13T08:19:11.637466+00:00",
       "badge": "New"
     },
     {
@@ -13774,7 +13774,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:31.433681+00:00",
+      "updated_at": "2026-12-13T08:19:11.637626+00:00",
       "badge": "New"
     },
     {
@@ -13803,7 +13803,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:31.434371+00:00",
+      "updated_at": "2026-12-13T08:19:11.638044+00:00",
       "badge": "New"
     },
     {
@@ -13832,7 +13832,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:31.435003+00:00",
+      "updated_at": "2026-12-13T08:19:11.638455+00:00",
       "badge": "New"
     },
     {
@@ -13861,7 +13861,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:31.436622+00:00",
+      "updated_at": "2026-12-13T08:19:11.639467+00:00",
       "badge": "New"
     },
     {
@@ -13890,7 +13890,7 @@
       "platform_tier": 2,
       "is_platform_listing": true,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:31.436850+00:00",
+      "updated_at": "2026-12-13T08:19:11.639617+00:00",
       "badge": "New"
     },
     {
@@ -13919,7 +13919,7 @@
       "platform_tier": 2,
       "is_platform_listing": true,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:31.437033+00:00",
+      "updated_at": "2026-12-13T08:19:11.639735+00:00",
       "badge": "New"
     },
     {
@@ -13948,7 +13948,7 @@
       "platform_tier": 2,
       "is_platform_listing": true,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:31.437243+00:00",
+      "updated_at": "2026-12-13T08:19:11.639860+00:00",
       "badge": "New"
     },
     {
@@ -13977,7 +13977,7 @@
       "platform_tier": 2,
       "is_platform_listing": true,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:31.923609+00:00",
+      "updated_at": "2026-12-13T08:19:11.693396+00:00",
       "badge": "New"
     },
     {
@@ -14006,7 +14006,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:32.677584+00:00",
+      "updated_at": "2026-12-13T08:19:11.793973+00:00",
       "badge": "New"
     },
     {
@@ -14035,7 +14035,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:32.678114+00:00",
+      "updated_at": "2026-12-13T08:19:11.794286+00:00",
       "badge": "New"
     },
     {
@@ -14064,7 +14064,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:33.420074+00:00",
+      "updated_at": "2026-12-13T08:19:11.850856+00:00",
       "badge": "New"
     },
     {
@@ -14093,7 +14093,7 @@
       "platform_tier": 2,
       "is_platform_listing": true,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:33.422942+00:00",
+      "updated_at": "2026-12-13T08:19:11.852537+00:00",
       "badge": "New"
     },
     {
@@ -14122,7 +14122,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:33.420352+00:00",
+      "updated_at": "2026-12-13T08:19:11.850998+00:00",
       "badge": "New"
     },
     {
@@ -14151,7 +14151,7 @@
       "platform_tier": 2,
       "is_platform_listing": true,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:33.423123+00:00",
+      "updated_at": "2026-12-13T08:19:11.852649+00:00",
       "badge": "New"
     },
     {
@@ -14180,7 +14180,7 @@
       "platform_tier": 2,
       "is_platform_listing": true,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:33.423309+00:00",
+      "updated_at": "2026-12-13T08:19:11.852752+00:00",
       "badge": "New"
     },
     {
@@ -14209,7 +14209,7 @@
       "platform_tier": 2,
       "is_platform_listing": true,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:33.423512+00:00",
+      "updated_at": "2026-12-13T08:19:11.852873+00:00",
       "badge": "New"
     },
     {
@@ -14238,7 +14238,7 @@
       "platform_tier": 2,
       "is_platform_listing": true,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:33.423705+00:00",
+      "updated_at": "2026-12-13T08:19:11.852992+00:00",
       "badge": "New"
     },
     {
@@ -14267,7 +14267,7 @@
       "platform_tier": 2,
       "is_platform_listing": true,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:33.423863+00:00",
+      "updated_at": "2026-12-13T08:19:11.853085+00:00",
       "badge": "New"
     },
     {
@@ -14296,7 +14296,7 @@
       "platform_tier": 2,
       "is_platform_listing": true,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:33.424011+00:00",
+      "updated_at": "2026-12-13T08:19:11.853186+00:00",
       "badge": "New"
     },
     {
@@ -14325,7 +14325,7 @@
       "platform_tier": 2,
       "is_platform_listing": true,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:33.424174+00:00",
+      "updated_at": "2026-12-13T08:19:11.853280+00:00",
       "badge": "New"
     },
     {
@@ -14354,7 +14354,7 @@
       "platform_tier": 2,
       "is_platform_listing": true,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:33.424341+00:00",
+      "updated_at": "2026-12-13T08:19:11.853381+00:00",
       "badge": "New"
     },
     {
@@ -14383,7 +14383,7 @@
       "platform_tier": 2,
       "is_platform_listing": true,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:33.424534+00:00",
+      "updated_at": "2026-12-13T08:19:11.853504+00:00",
       "badge": "New"
     },
     {
@@ -14412,7 +14412,7 @@
       "platform_tier": 2,
       "is_platform_listing": true,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:33.424724+00:00",
+      "updated_at": "2026-12-13T08:19:11.853621+00:00",
       "badge": "New"
     },
     {
@@ -14441,7 +14441,7 @@
       "platform_tier": 2,
       "is_platform_listing": true,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:33.424906+00:00",
+      "updated_at": "2026-12-13T08:19:11.853734+00:00",
       "badge": "New"
     },
     {
@@ -14470,7 +14470,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:34.077043+00:00",
+      "updated_at": "2026-12-13T08:19:11.917872+00:00",
       "badge": "New"
     },
     {
@@ -14499,7 +14499,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:34.078568+00:00",
+      "updated_at": "2026-12-13T08:19:11.918804+00:00",
       "badge": "New"
     },
     {
@@ -14528,7 +14528,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:34.079298+00:00",
+      "updated_at": "2026-12-13T08:19:11.919241+00:00",
       "badge": "New"
     },
     {
@@ -14557,7 +14557,7 @@
       "platform_tier": 2,
       "is_platform_listing": true,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:34.563887+00:00",
+      "updated_at": "2026-12-13T08:19:12.008805+00:00",
       "badge": "New"
     },
     {
@@ -14586,7 +14586,7 @@
       "platform_tier": 2,
       "is_platform_listing": false,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:34.563673+00:00",
+      "updated_at": "2026-12-13T08:19:12.008658+00:00",
       "badge": "New"
     },
     {
@@ -14615,7 +14615,7 @@
       "platform_tier": 2,
       "is_platform_listing": true,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:34.564050+00:00",
+      "updated_at": "2026-12-13T08:19:12.008911+00:00",
       "badge": "New"
     },
     {
@@ -14644,7 +14644,7 @@
       "platform_tier": 2,
       "is_platform_listing": true,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:34.564151+00:00",
+      "updated_at": "2026-12-13T08:19:12.008976+00:00",
       "badge": "New"
     },
     {
@@ -14673,7 +14673,7 @@
       "platform_tier": 3,
       "is_platform_listing": true,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:34.564257+00:00",
+      "updated_at": "2026-12-13T08:19:12.009031+00:00",
       "badge": "New"
     },
     {
@@ -14702,7 +14702,7 @@
       "platform_tier": 3,
       "is_platform_listing": true,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:34.564399+00:00",
+      "updated_at": "2026-12-13T08:19:12.009134+00:00",
       "badge": "New"
     },
     {
@@ -14731,7 +14731,7 @@
       "platform_tier": 3,
       "is_platform_listing": true,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:34.564536+00:00",
+      "updated_at": "2026-12-13T08:19:12.009229+00:00",
       "badge": "New"
     },
     {
@@ -14760,7 +14760,7 @@
       "platform_tier": 3,
       "is_platform_listing": true,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:34.564715+00:00",
+      "updated_at": "2026-12-13T08:19:12.009360+00:00",
       "badge": "New"
     },
     {
@@ -14789,7 +14789,7 @@
       "platform_tier": 3,
       "is_platform_listing": true,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:34.564853+00:00",
+      "updated_at": "2026-12-13T08:19:12.009455+00:00",
       "badge": "New"
     },
     {
@@ -14818,7 +14818,7 @@
       "platform_tier": 3,
       "is_platform_listing": true,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:34.565035+00:00",
+      "updated_at": "2026-12-13T08:19:12.009553+00:00",
       "badge": "New"
     },
     {
@@ -14847,7 +14847,7 @@
       "platform_tier": 3,
       "is_platform_listing": true,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:34.565192+00:00",
+      "updated_at": "2026-12-13T08:19:12.009648+00:00",
       "badge": "New"
     },
     {
@@ -14876,7 +14876,7 @@
       "platform_tier": 3,
       "is_platform_listing": true,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:34.565368+00:00",
+      "updated_at": "2026-12-13T08:19:12.009775+00:00",
       "badge": "New"
     },
     {
@@ -14905,7 +14905,7 @@
       "platform_tier": 3,
       "is_platform_listing": true,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:34.565546+00:00",
+      "updated_at": "2026-12-13T08:19:12.009900+00:00",
       "badge": "New"
     },
     {
@@ -14934,7 +14934,7 @@
       "platform_tier": 3,
       "is_platform_listing": true,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:34.565683+00:00",
+      "updated_at": "2026-12-13T08:19:12.009991+00:00",
       "badge": "New"
     },
     {
@@ -14963,7 +14963,7 @@
       "platform_tier": 3,
       "is_platform_listing": true,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:34.565873+00:00",
+      "updated_at": "2026-12-13T08:19:12.010125+00:00",
       "badge": "New"
     },
     {
@@ -14992,7 +14992,7 @@
       "platform_tier": 3,
       "is_platform_listing": true,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:34.566066+00:00",
+      "updated_at": "2026-12-13T08:19:12.010259+00:00",
       "badge": "New"
     },
     {
@@ -15021,7 +15021,7 @@
       "platform_tier": 3,
       "is_platform_listing": true,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:34.566259+00:00",
+      "updated_at": "2026-12-13T08:19:12.010393+00:00",
       "badge": "New"
     },
     {
@@ -15050,7 +15050,7 @@
       "platform_tier": 3,
       "is_platform_listing": true,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:34.566399+00:00",
+      "updated_at": "2026-12-13T08:19:12.010488+00:00",
       "badge": "New"
     },
     {
@@ -15079,7 +15079,7 @@
       "platform_tier": 3,
       "is_platform_listing": true,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:34.566572+00:00",
+      "updated_at": "2026-12-13T08:19:12.010604+00:00",
       "badge": "New"
     },
     {
@@ -15108,7 +15108,7 @@
       "platform_tier": 3,
       "is_platform_listing": true,
       "is_active": true,
-      "updated_at": "2026-12-13T06:02:34.566750+00:00",
+      "updated_at": "2026-12-13T08:19:12.010728+00:00",
       "badge": "New"
     }
   ]
