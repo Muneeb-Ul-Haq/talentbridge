@@ -47,6 +47,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 REFERRALS_PATH = ROOT / "data" / "referrals.json"
+JOB_REFERRALS_PATH = ROOT / "data" / "job_referrals.json"
 PUBLIC = ROOT / "public"
 UA = {"User-Agent": "JobReferralAutopilot/1.0 (public ATS feed reader)"}
 TIMEOUT = 30
@@ -192,7 +193,26 @@ def referral_param(referral_link):
     return qs  # may be '' if the referral is path-based
 
 
+_job_referrals = None
+def job_referral_override(job):
+    """Per-job referral link (many platforms issue one link per job).
+    data/job_referrals.json maps external_job_id OR original apply_url
+    to the owner's per-job referral URL. Wins over platform-level rules."""
+    global _job_referrals
+    if _job_referrals is None:
+        try:
+            _job_referrals = json.loads(JOB_REFERRALS_PATH.read_text())
+        except Exception:
+            _job_referrals = {}
+    for key in (job.get("external_job_id"), job.get("apply_url")):
+        if key and _job_referrals.get(str(key)):
+            return str(_job_referrals[str(key)]).strip()
+    return ""
+
 def route_apply_url(platform, job, is_platform_listing=False):
+    override = job_referral_override(job)
+    if override:
+        return override
     mode = (platform.get("link_mode") or "direct_ats").strip()
     referral = (platform.get("referral_link") or "").strip()
     careers = (platform.get("careers_url") or "").strip()
