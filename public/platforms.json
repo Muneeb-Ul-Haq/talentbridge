@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T05:57:57.101683+00:00",
-  "count": 71,
+  "generated_at": "2026-12-13T06:02:34.567547+00:00",
+  "count": 56,
   "platforms": [
     {
       "platform_name": "Mercor",
@@ -224,46 +224,6 @@
       "tier": 1
     },
     {
-      "platform_name": "Crossing Hurdles",
-      "slug": "crossing-hurdles",
-      "careers_url": "https://crossinghurdles.com/",
-      "referral_link": "",
-      "apply_url": "https://crossinghurdles.com/",
-      "go_url": "/go/crossing-hurdles",
-      "pay_range": "",
-      "categories": [
-        "STEM",
-        "Coding",
-        "Medical",
-        "Legal",
-        "Finance",
-        "Language"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 1,
-      "priority": 12,
-      "tier": 1
-    },
-    {
-      "platform_name": "OpenTrain AI",
-      "slug": "opentrain-ai",
-      "careers_url": "https://opentrain.ai/",
-      "referral_link": "",
-      "apply_url": "https://opentrain.ai/",
-      "go_url": "/go/opentrain-ai",
-      "pay_range": "",
-      "categories": [
-        "Generalist",
-        "STEM"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 1,
-      "priority": 13,
-      "tier": 1
-    },
-    {
       "platform_name": "Remotasks",
       "slug": "remotasks",
       "careers_url": "https://remotasks.com/careers",
@@ -278,7 +238,7 @@
       "status": "Active",
       "link_mode": "direct_ats",
       "active_job_count": 1,
-      "priority": 14,
+      "priority": 12,
       "tier": 1
     },
     {
@@ -296,7 +256,7 @@
       "status": "Active",
       "link_mode": "direct_ats",
       "active_job_count": 1,
-      "priority": 15,
+      "priority": 13,
       "tier": 1
     },
     {
@@ -314,8 +274,8 @@
       "status": "Active",
       "link_mode": "direct_ats",
       "active_job_count": 2,
-      "priority": 16,
-      "tier": 2
+      "priority": 14,
+      "tier": 1
     },
     {
       "platform_name": "RWS TrainAI",
@@ -332,8 +292,8 @@
       "status": "Active",
       "link_mode": "direct_ats",
       "active_job_count": 87,
-      "priority": 17,
-      "tier": 2
+      "priority": 15,
+      "tier": 1
     },
     {
       "platform_name": "Welo Data",
@@ -350,43 +310,7 @@
       "status": "Active",
       "link_mode": "direct_ats",
       "active_job_count": 354,
-      "priority": 18,
-      "tier": 2
-    },
-    {
-      "platform_name": "Toloka",
-      "slug": "toloka",
-      "careers_url": "https://toloka.ai/careers",
-      "referral_link": "",
-      "apply_url": "https://toloka.ai/careers",
-      "go_url": "/go/toloka",
-      "pay_range": "",
-      "categories": [
-        "Language",
-        "Generalist"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 8,
-      "priority": 19,
-      "tier": 2
-    },
-    {
-      "platform_name": "Prolific",
-      "slug": "prolific",
-      "careers_url": "https://www.prolific.com/careers",
-      "referral_link": "",
-      "apply_url": "https://www.prolific.com/careers",
-      "go_url": "/go/prolific",
-      "pay_range": "",
-      "categories": [
-        "Generalist",
-        "STEM"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 6,
-      "priority": 20,
+      "priority": 16,
       "tier": 2
     },
     {
@@ -404,7 +328,7 @@
       "status": "Active",
       "link_mode": "direct_ats",
       "active_job_count": 1,
-      "priority": 21,
+      "priority": 17,
       "tier": 2
     },
     {
@@ -422,7 +346,7 @@
       "status": "Active",
       "link_mode": "direct_ats",
       "active_job_count": 1,
-      "priority": 22,
+      "priority": 18,
       "tier": 2
     },
     {
@@ -441,7 +365,7 @@
       "status": "Active",
       "link_mode": "direct_ats",
       "active_job_count": 9,
-      "priority": 23,
+      "priority": 19,
       "tier": 2
     },
     {
@@ -459,7 +383,7 @@
       "status": "Active",
       "link_mode": "direct_ats",
       "active_job_count": 1,
-      "priority": 24,
+      "priority": 20,
       "tier": 2
     },
     {
@@ -476,7 +400,7 @@
       "status": "Active",
       "link_mode": "direct_ats",
       "active_job_count": 1,
-      "priority": 25,
+      "priority": 21,
       "tier": 2
     },
     {
@@ -493,26 +417,7 @@
       "status": "Active",
       "link_mode": "direct_ats",
       "active_job_count": 1,
-      "priority": 26,
-      "tier": 2
-    },
-    {
-      "platform_name": "Labelbox",
-      "slug": "labelbox",
-      "careers_url": "https://labelbox.com/company/careers",
-      "referral_link": "",
-      "apply_url": "https://labelbox.com/company/careers",
-      "go_url": "/go/labelbox",
-      "pay_range": "",
-      "categories": [
-        "Coding",
-        "STEM",
-        "Generalist"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 1,
-      "priority": 27,
+      "priority": 22,
       "tier": 2
     },
     {
@@ -530,7 +435,7 @@
       "status": "Active",
       "link_mode": "direct_ats",
       "active_job_count": 1,
-      "priority": 28,
+      "priority": 23,
       "tier": 2
     },
     {
@@ -548,7 +453,7 @@
       "status": "Active",
       "link_mode": "direct_ats",
       "active_job_count": 2,
-      "priority": 29,
+      "priority": 24,
       "tier": 2
     },
     {
@@ -568,7 +473,7 @@
       "status": "Active",
       "link_mode": "direct_ats",
       "active_job_count": 7,
-      "priority": 30,
+      "priority": 25,
       "tier": 2
     },
     {
@@ -585,7 +490,7 @@
       "status": "Active",
       "link_mode": "direct_ats",
       "active_job_count": 1,
-      "priority": 31,
+      "priority": 26,
       "tier": 2
     },
     {
@@ -604,26 +509,7 @@
       "status": "Active",
       "link_mode": "direct_ats",
       "active_job_count": 1,
-      "priority": 32,
-      "tier": 2
-    },
-    {
-      "platform_name": "Soul AI",
-      "slug": "soul-ai",
-      "careers_url": "https://www.soulhq.ai/",
-      "referral_link": "",
-      "apply_url": "https://www.soulhq.ai/",
-      "go_url": "/go/soul-ai",
-      "pay_range": "",
-      "categories": [
-        "STEM",
-        "Coding",
-        "Generalist"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 1,
-      "priority": 33,
+      "priority": 27,
       "tier": 2
     },
     {
@@ -641,7 +527,7 @@
       "status": "Active",
       "link_mode": "direct_ats",
       "active_job_count": 1,
-      "priority": 34,
+      "priority": 28,
       "tier": 2
     },
     {
@@ -659,25 +545,7 @@
       "status": "Active",
       "link_mode": "direct_ats",
       "active_job_count": 1,
-      "priority": 35,
-      "tier": 2
-    },
-    {
-      "platform_name": "LXT",
-      "slug": "lxt",
-      "careers_url": "https://lxt.ai/careers",
-      "referral_link": "",
-      "apply_url": "https://lxt.ai/careers",
-      "go_url": "/go/lxt",
-      "pay_range": "",
-      "categories": [
-        "Language",
-        "Generalist"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 1,
-      "priority": 36,
+      "priority": 29,
       "tier": 2
     },
     {
@@ -695,7 +563,7 @@
       "status": "Active",
       "link_mode": "direct_ats",
       "active_job_count": 1,
-      "priority": 37,
+      "priority": 30,
       "tier": 2
     },
     {
@@ -713,7 +581,7 @@
       "status": "Active",
       "link_mode": "direct_ats",
       "active_job_count": 1,
-      "priority": 38,
+      "priority": 31,
       "tier": 2
     },
     {
@@ -731,7 +599,7 @@
       "status": "Active",
       "link_mode": "direct_ats",
       "active_job_count": 1,
-      "priority": 39,
+      "priority": 32,
       "tier": 2
     },
     {
@@ -749,7 +617,7 @@
       "status": "Active",
       "link_mode": "direct_ats",
       "active_job_count": 1,
-      "priority": 40,
+      "priority": 33,
       "tier": 2
     },
     {
@@ -767,7 +635,7 @@
       "status": "Active",
       "link_mode": "direct_ats",
       "active_job_count": 1,
-      "priority": 41,
+      "priority": 34,
       "tier": 2
     },
     {
@@ -785,7 +653,7 @@
       "status": "Active",
       "link_mode": "direct_ats",
       "active_job_count": 1,
-      "priority": 42,
+      "priority": 35,
       "tier": 2
     },
     {
@@ -803,26 +671,8 @@
       "status": "Active",
       "link_mode": "direct_ats",
       "active_job_count": 1,
-      "priority": 43,
+      "priority": 36,
       "tier": 2
-    },
-    {
-      "platform_name": "Encord",
-      "slug": "encord",
-      "careers_url": "https://encord.com/careers",
-      "referral_link": "",
-      "apply_url": "https://encord.com/careers",
-      "go_url": "/go/encord",
-      "pay_range": "",
-      "categories": [
-        "Coding",
-        "STEM"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 1,
-      "priority": 44,
-      "tier": 3
     },
     {
       "platform_name": "HumanSignal",
@@ -839,26 +689,8 @@
       "status": "Active",
       "link_mode": "direct_ats",
       "active_job_count": 4,
-      "priority": 45,
-      "tier": 3
-    },
-    {
-      "platform_name": "Sapien",
-      "slug": "sapien",
-      "careers_url": "https://www.sapien.io/careers",
-      "referral_link": "",
-      "apply_url": "https://www.sapien.io/careers",
-      "go_url": "/go/sapien",
-      "pay_range": "",
-      "categories": [
-        "Generalist",
-        "STEM"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 1,
-      "priority": 46,
-      "tier": 3
+      "priority": 37,
+      "tier": 2
     },
     {
       "platform_name": "Karya",
@@ -875,8 +707,8 @@
       "status": "Active",
       "link_mode": "direct_ats",
       "active_job_count": 2,
-      "priority": 47,
-      "tier": 3
+      "priority": 38,
+      "tier": 2
     },
     {
       "platform_name": "Macgence",
@@ -893,26 +725,8 @@
       "status": "Active",
       "link_mode": "direct_ats",
       "active_job_count": 1,
-      "priority": 48,
-      "tier": 3
-    },
-    {
-      "platform_name": "Gray Swan AI",
-      "slug": "gray-swan-ai",
-      "careers_url": "https://grayswan.ai/",
-      "referral_link": "",
-      "apply_url": "https://grayswan.ai/",
-      "go_url": "/go/gray-swan-ai",
-      "pay_range": "",
-      "categories": [
-        "STEM",
-        "Generalist"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 1,
-      "priority": 49,
-      "tier": 3
+      "priority": 39,
+      "tier": 2
     },
     {
       "platform_name": "Halluminate",
@@ -930,26 +744,8 @@
       "status": "Active",
       "link_mode": "direct_ats",
       "active_job_count": 1,
-      "priority": 50,
-      "tier": 3
-    },
-    {
-      "platform_name": "Protege",
-      "slug": "protege",
-      "careers_url": "https://withprotege.ai/",
-      "referral_link": "",
-      "apply_url": "https://withprotege.ai/",
-      "go_url": "/go/protege",
-      "pay_range": "",
-      "categories": [
-        "Medical",
-        "Generalist"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 1,
-      "priority": 51,
-      "tier": 3
+      "priority": 40,
+      "tier": 2
     },
     {
       "platform_name": "Centaur Labs",
@@ -965,7 +761,7 @@
       "status": "Active",
       "link_mode": "direct_ats",
       "active_job_count": 1,
-      "priority": 52,
+      "priority": 41,
       "tier": 3
     },
     {
@@ -983,25 +779,7 @@
       "status": "Active",
       "link_mode": "direct_ats",
       "active_job_count": 1,
-      "priority": 53,
-      "tier": 3
-    },
-    {
-      "platform_name": "SmartCrowd",
-      "slug": "smartcrowd",
-      "careers_url": "https://thesmartcrowd.lionbridge.com/",
-      "referral_link": "",
-      "apply_url": "https://thesmartcrowd.lionbridge.com/",
-      "go_url": "/go/smartcrowd",
-      "pay_range": "",
-      "categories": [
-        "Language",
-        "Generalist"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 1,
-      "priority": 54,
+      "priority": 42,
       "tier": 3
     },
     {
@@ -1019,7 +797,7 @@
       "status": "Active",
       "link_mode": "direct_ats",
       "active_job_count": 1,
-      "priority": 55,
+      "priority": 43,
       "tier": 3
     },
     {
@@ -1036,24 +814,7 @@
       "status": "Active",
       "link_mode": "direct_ats",
       "active_job_count": 1,
-      "priority": 56,
-      "tier": 3
-    },
-    {
-      "platform_name": "Playment",
-      "slug": "playment",
-      "careers_url": "https://playment.io/careers",
-      "referral_link": "",
-      "apply_url": "https://playment.io/careers",
-      "go_url": "/go/playment",
-      "pay_range": "",
-      "categories": [
-        "Generalist"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 1,
-      "priority": 57,
+      "priority": 44,
       "tier": 3
     },
     {
@@ -1071,7 +832,7 @@
       "status": "Active",
       "link_mode": "direct_ats",
       "active_job_count": 1,
-      "priority": 58,
+      "priority": 45,
       "tier": 3
     },
     {
@@ -1089,7 +850,7 @@
       "status": "Active",
       "link_mode": "direct_ats",
       "active_job_count": 1,
-      "priority": 59,
+      "priority": 46,
       "tier": 3
     },
     {
@@ -1107,7 +868,7 @@
       "status": "Active",
       "link_mode": "direct_ats",
       "active_job_count": 1,
-      "priority": 60,
+      "priority": 47,
       "tier": 3
     },
     {
@@ -1124,7 +885,7 @@
       "status": "Active",
       "link_mode": "direct_ats",
       "active_job_count": 1,
-      "priority": 61,
+      "priority": 48,
       "tier": 3
     },
     {
@@ -1142,7 +903,7 @@
       "status": "Active",
       "link_mode": "direct_ats",
       "active_job_count": 1,
-      "priority": 62,
+      "priority": 49,
       "tier": 3
     },
     {
@@ -1160,7 +921,7 @@
       "status": "Active",
       "link_mode": "direct_ats",
       "active_job_count": 1,
-      "priority": 63,
+      "priority": 50,
       "tier": 3
     },
     {
@@ -1177,7 +938,7 @@
       "status": "Active",
       "link_mode": "direct_ats",
       "active_job_count": 1,
-      "priority": 64,
+      "priority": 51,
       "tier": 3
     },
     {
@@ -1194,7 +955,7 @@
       "status": "Active",
       "link_mode": "direct_ats",
       "active_job_count": 1,
-      "priority": 65,
+      "priority": 52,
       "tier": 3
     },
     {
@@ -1211,7 +972,7 @@
       "status": "Active",
       "link_mode": "direct_ats",
       "active_job_count": 1,
-      "priority": 66,
+      "priority": 53,
       "tier": 3
     },
     {
@@ -1229,7 +990,7 @@
       "status": "Active",
       "link_mode": "direct_ats",
       "active_job_count": 1,
-      "priority": 67,
+      "priority": 54,
       "tier": 3
     },
     {
@@ -1246,7 +1007,7 @@
       "status": "Active",
       "link_mode": "direct_ats",
       "active_job_count": 1,
-      "priority": 68,
+      "priority": 55,
       "tier": 3
     },
     {
@@ -1264,41 +1025,7 @@
       "status": "Active",
       "link_mode": "direct_ats",
       "active_job_count": 1,
-      "priority": 69,
-      "tier": 3
-    },
-    {
-      "platform_name": "Serpclix",
-      "slug": "serpclix",
-      "careers_url": "https://serpclix.com/",
-      "referral_link": "",
-      "apply_url": "https://serpclix.com/",
-      "go_url": "/go/serpclix",
-      "pay_range": "",
-      "categories": [
-        "Generalist"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 1,
-      "priority": 70,
-      "tier": 3
-    },
-    {
-      "platform_name": "24-MAG",
-      "slug": "24-mag",
-      "careers_url": "https://24-mag.com/",
-      "referral_link": "",
-      "apply_url": "https://24-mag.com/",
-      "go_url": "/go/24-mag",
-      "pay_range": "",
-      "categories": [
-        "Generalist"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 1,
-      "priority": 71,
+      "priority": 56,
       "tier": 3
     }
   ]
