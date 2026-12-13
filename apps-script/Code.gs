@@ -208,10 +208,10 @@ function checkNewCandidates() {
   var cEmail = findCol(['email'], 2);
   var cSkill = findCol(['primary skill', 'skill'], 3);
   var cCountry = findCol(['country'], 4);
-  var cLink = findCol(['linkedin/resume url', 'linkedin/github url', 'resume url', 'linkedin'], 5);
-  var cScore = findCol(['score', 'vetting score'], 6);
-  var cSkills = findCol(['top skills'], 7);
-  var cWelcome = findCol(['welcome sent'], 8);
+  var cLink = findCol(['linkedin or resume url','linkedin/resume url', 'linkedin/github url', 'resume url', 'linkedin'], 7);
+  var cScore = findCol(['vetting_score','score', 'vetting score'], 11);
+  var cSkills = findCol(['top_skills','top skills'], 12);
+  var cWelcome = findCol(['welcome_email_sent','welcome sent'], 9);
   // Make sure output columns exist.
   var headersToAdd = [[cScore, 'Score'], [cSkills, 'Top Skills'], [cWelcome, 'Welcome Sent']];
   headersToAdd.forEach(function (pair) {
@@ -263,8 +263,8 @@ function installTriggers() {
     if (t.getHandlerFunction() === 'checkNewCandidates') ScriptApp.deleteTrigger(t);
   });
   ScriptApp.newTrigger('checkNewCandidates')
-    .timeBased().everyHours(4).create();
+    .timeBased().everyHours(1).create();
   SpreadsheetApp.getActive().toast(
-    'Autopilot trigger installed: candidates checked every 4 hours.',
+    'Autopilot trigger installed: candidates checked every hour.',
     '⚡ Autopilot', 8);
 }
