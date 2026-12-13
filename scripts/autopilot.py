@@ -277,7 +277,7 @@ def gemini_enrich(job):
         f"Title: {job['title']}\nDescription: {job.get('description', '')[:6000]}"
     )
     url = ("https://generativelanguage.googleapis.com/v1beta/models/"
-           f"gemini-2.5-flash:generateContent?key={key}")
+           f"gemini-3.5-flash-lite:generateContent?key={key}")
     try:
         d = http_json(url, headers={"Content-Type": "application/json"},
                       data=json.dumps({"contents": [{"parts": [{"text": prompt}]}],

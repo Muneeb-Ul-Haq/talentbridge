@@ -26,7 +26,7 @@
  */
 
 var DAILY_EMAIL_CAP = 50;      // safety cap, well under Brevo 300/day + Gmail quota
-var GEMINI_MODEL = 'gemini-2.5-flash';
+var GEMINI_MODEL = 'gemini-3.5-flash-lite';
 
 // ---------------------------------------------------------------- menu
 function onOpen() {
