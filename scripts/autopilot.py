@@ -51,7 +51,7 @@ JOB_REFERRALS_PATH = ROOT / "data" / "job_referrals.json"
 PUBLIC = ROOT / "public"
 UA = {"User-Agent": "JobReferralAutopilot/1.0 (public ATS feed reader)"}
 TIMEOUT = 30
-SITE_URL = os.environ.get("SITE_URL", "https://your-site.pages.dev").rstrip("/")
+SITE_URL = os.environ.get("SITE_URL", "https://talentbridge-r0w.pages.dev").rstrip("/")
 FTC_DISCLOSURE = (
     "Disclosure: This is an independent job aggregator, not affiliated with "
     "the companies listed. Some Apply links are referral links — if you sign "
