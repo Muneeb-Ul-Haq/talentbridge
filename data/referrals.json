@@ -99,10 +99,10 @@
    "Coding",
    "STEM"
   ],
-  "link_mode": "general_redirect",
+  "link_mode": "direct_ats",
   "pay_range": "",
   "platform_name": "Turing",
-  "referral_link": "https://work.turing.com/dashboard/job_referral",
+  "referral_link": "",
   "status": "Active",
   "priority": 6,
   "tier": 1
