@@ -339,6 +339,8 @@ def make_job(platform, raw, is_platform_listing=False):
         "final_apply_url": route_apply_url(platform, raw, is_platform_listing),
         "go_url": f"/go/{slugify(name)}",
         "link_mode": platform.get("link_mode") or "direct_ats",
+        "platform_priority": platform.get("priority") or 999,
+        "platform_tier": platform.get("tier") or 3,
         "is_platform_listing": is_platform_listing,
         "is_active": True,
         "updated_at": datetime.now(timezone.utc).isoformat(),
@@ -398,7 +400,7 @@ def collect(platforms):
         if j["slug"] not in seen:
             seen.add(j["slug"])
             jobs.append(j)
-    jobs.sort(key=lambda j: (-(j["hourly_pay_estimate"] or 0), j["company"], j["title"]))
+    jobs.sort(key=lambda j: (j.get("platform_tier") or 3, -(j["hourly_pay_estimate"] or 0), j.get("platform_priority") or 999, j["title"]))
     return jobs, stats
 
 
@@ -467,7 +469,7 @@ def write_outputs(platforms, jobs, stats):
     for j in jobs:
         counts[j["company"]] = counts.get(j["company"], 0) + 1
     platforms_out = []
-    for p in platforms:
+    for p in sorted(platforms, key=lambda x: x.get("priority") or 999):
         if str(p.get("status", "Active")).strip().lower() != "active":
             continue
         platforms_out.append({
@@ -482,6 +484,8 @@ def write_outputs(platforms, jobs, stats):
             "status": p.get("status") or "Active",
             "link_mode": p.get("link_mode") or "direct_ats",
             "active_job_count": counts.get(p["platform_name"], 0),
+            "priority": p.get("priority") or 999,
+            "tier": p.get("tier") or 3,
         })
     (PUBLIC / "platforms.json").write_text(json.dumps(
         {"generated_at": now, "count": len(platforms_out),

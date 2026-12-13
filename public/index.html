@@ -102,7 +102,7 @@ select option{background:var(--bg2);color:var(--text)}
 .btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 32px rgba(109,124,255,.5)}
 .btn-ghost{background:var(--card);color:var(--text);border:1px solid var(--border)}
 .btn-ghost:hover{background:var(--card2)}
-.empty{text-align:center;color:var(--muted);padding:56px 20px}
+.section-head{grid-column:1/-1;font-size:1.15rem;font-weight:800;letter-spacing:-.01em;margin:10px 0 -4px}.section-head small{display:block;font-size:.85rem;font-weight:500;color:var(--muted);margin-top:2px}.card.featured{border:1px solid rgba(255,196,0,.55);box-shadow:0 12px 34px rgba(255,170,0,.14)}.empty{text-align:center;color:var(--muted);padding:56px 20px}
 /* talent */
 .talent{padding:34px}
 .talent h2{font-size:1.6rem;letter-spacing:-.02em;margin-bottom:10px}
@@ -288,17 +288,28 @@ function renderPills(){
 }
 
 function renderPlatforms(){
-  $("#platformMeta").textContent=`${PLATFORMS.length} platforms hiring AI trainers & experts · sign up via referral for fast-track consideration`;
-  $("#platformGrid").innerHTML=PLATFORMS.map(p=>{
+  const sorted=[...PLATFORMS].sort((a,b)=>(a.priority||999)-(b.priority||999));
+  $("#platformMeta").textContent=`${PLATFORMS.length} platforms hiring AI trainers & experts, ranked best first · sign up via referral for fast-track consideration`;
+  let html="", lastTier=0;
+  for(const p of sorted){
+    const tier=p.tier||3;
+    if(tier!==lastTier){
+      html+= tier===1
+        ? `<div class="section-head">⭐ Featured Platforms<small>The biggest, best-paying AI training platforms — start here.</small></div>`
+        : `<div class="section-head">${tier===2?"More Great Platforms":"More Platforms"}<small>${tier===2?"Solid, established platforms with regular roles.":"Smaller and niche platforms — worth joining for extra options."}</small></div>`;
+      lastTier=tier;
+    }
     const url=p.referral_link||p.careers_url||"#";
     const tags=(p.categories||[]).map(c=>`<span class="chip">${esc(c)}</span>`).join("");
-    return `<article class="card glass">
-      <div class="card-top"><span class="company" style="font-size:1.1rem">${esc(p.name)}</span>
-      ${p.pay_range?`<span class="badge">${esc(p.pay_range)}</span>`:""}</div>
+    html+=`<article class="card glass${tier===1?" featured":""}">
+      <div class="card-top"><span class="company" style="font-size:1.1rem">${esc(p.platform_name||p.name)}</span>
+      ${tier===1?`<span class="badge">⭐ Featured</span>`:p.pay_range?`<span class="badge">${esc(p.pay_range)}</span>`:""}</div>
       <p class="summary">${p.active_job_count} active role${p.active_job_count===1?"":"s"} on this board right now.</p>
       <div class="meta">${tags}</div>
       <div class="actions"><a class="btn btn-primary" href="${esc(url)}" target="_blank" rel="sponsored nofollow noopener">Sign Up via Referral →</a></div>
-    </article>`;}).join("");
+    </article>`;
+  }
+  $("#platformGrid").innerHTML=html;
 }
 
 function injectSchema(){

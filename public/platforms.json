@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T19:27:21.961620+00:00",
+  "generated_at": "2026-12-13T05:57:57.101683+00:00",
   "count": 71,
   "platforms": [
     {
@@ -20,275 +20,9 @@
       ],
       "status": "Active",
       "link_mode": "direct_ats",
-      "active_job_count": 3
-    },
-    {
-      "platform_name": "Scale AI",
-      "slug": "scale-ai",
-      "careers_url": "https://scale.com/careers",
-      "referral_link": "",
-      "apply_url": "https://scale.com/careers",
-      "go_url": "/go/scale-ai",
-      "pay_range": "",
-      "categories": [
-        "Coding",
-        "STEM",
-        "Generalist"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 1
-    },
-    {
-      "platform_name": "Turing",
-      "slug": "turing",
-      "careers_url": "https://www.turing.com/jobs",
-      "referral_link": "",
-      "apply_url": "https://www.turing.com/jobs",
-      "go_url": "/go/turing",
-      "pay_range": "",
-      "categories": [
-        "Coding",
-        "STEM"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 1
-    },
-    {
-      "platform_name": "Surge AI",
-      "slug": "surge-ai",
-      "careers_url": "https://surgehq.ai/careers",
-      "referral_link": "",
-      "apply_url": "https://surgehq.ai/careers",
-      "go_url": "/go/surge-ai",
-      "pay_range": "",
-      "categories": [
-        "Coding",
-        "STEM",
-        "Writing",
-        "Generalist"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 2
-    },
-    {
-      "platform_name": "Handshake",
-      "slug": "handshake",
-      "careers_url": "https://joinhandshake.com/careers",
-      "referral_link": "",
-      "apply_url": "https://joinhandshake.com/careers",
-      "go_url": "/go/handshake",
-      "pay_range": "",
-      "categories": [
-        "STEM",
-        "Generalist"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 4
-    },
-    {
-      "platform_name": "Invisible Technologies",
-      "slug": "invisible-technologies",
-      "careers_url": "https://www.invisible.co/careers",
-      "referral_link": "",
-      "apply_url": "https://www.invisible.co/careers",
-      "go_url": "/go/invisible-technologies",
-      "pay_range": "",
-      "categories": [
-        "Generalist",
-        "STEM"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 1
-    },
-    {
-      "platform_name": "Labelbox",
-      "slug": "labelbox",
-      "careers_url": "https://labelbox.com/company/careers",
-      "referral_link": "",
-      "apply_url": "https://labelbox.com/company/careers",
-      "go_url": "/go/labelbox",
-      "pay_range": "",
-      "categories": [
-        "Coding",
-        "STEM",
-        "Generalist"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 1
-    },
-    {
-      "platform_name": "Appen",
-      "slug": "appen",
-      "careers_url": "https://appen.com/careers",
-      "referral_link": "",
-      "apply_url": "https://appen.com/careers",
-      "go_url": "/go/appen",
-      "pay_range": "",
-      "categories": [
-        "Language",
-        "Generalist"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 2
-    },
-    {
-      "platform_name": "AfterQuery",
-      "slug": "afterquery",
-      "careers_url": "https://www.afterquery.com/careers",
-      "referral_link": "",
-      "apply_url": "https://www.afterquery.com/careers",
-      "go_url": "/go/afterquery",
-      "pay_range": "",
-      "categories": [
-        "Coding",
-        "STEM",
-        "Medical",
-        "Legal",
-        "Finance"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 1
-    },
-    {
-      "platform_name": "Toloka",
-      "slug": "toloka",
-      "careers_url": "https://toloka.ai/careers",
-      "referral_link": "",
-      "apply_url": "https://toloka.ai/careers",
-      "go_url": "/go/toloka",
-      "pay_range": "",
-      "categories": [
-        "Language",
-        "Generalist"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 8
-    },
-    {
-      "platform_name": "Snorkel AI",
-      "slug": "snorkel-ai",
-      "careers_url": "https://snorkel.ai/careers",
-      "referral_link": "",
-      "apply_url": "https://snorkel.ai/careers",
-      "go_url": "/go/snorkel-ai",
-      "pay_range": "",
-      "categories": [
-        "Coding",
-        "STEM"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 2
-    },
-    {
-      "platform_name": "Encord",
-      "slug": "encord",
-      "careers_url": "https://encord.com/careers",
-      "referral_link": "",
-      "apply_url": "https://encord.com/careers",
-      "go_url": "/go/encord",
-      "pay_range": "",
-      "categories": [
-        "Coding",
-        "STEM"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 1
-    },
-    {
-      "platform_name": "Prolific",
-      "slug": "prolific",
-      "careers_url": "https://www.prolific.com/careers",
-      "referral_link": "",
-      "apply_url": "https://www.prolific.com/careers",
-      "go_url": "/go/prolific",
-      "pay_range": "",
-      "categories": [
-        "Generalist",
-        "STEM"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 6
-    },
-    {
-      "platform_name": "Terac",
-      "slug": "terac",
-      "careers_url": "https://www.terac.com/careers",
-      "referral_link": "",
-      "apply_url": "https://www.terac.com/careers",
-      "go_url": "/go/terac",
-      "pay_range": "",
-      "categories": [
-        "Coding",
-        "STEM",
-        "Finance",
-        "Generalist"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 7
-    },
-    {
-      "platform_name": "Sapien",
-      "slug": "sapien",
-      "careers_url": "https://www.sapien.io/careers",
-      "referral_link": "",
-      "apply_url": "https://www.sapien.io/careers",
-      "go_url": "/go/sapien",
-      "pay_range": "",
-      "categories": [
-        "Generalist",
-        "STEM"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 1
-    },
-    {
-      "platform_name": "Karya",
-      "slug": "karya",
-      "careers_url": "https://karya.in/careers",
-      "referral_link": "",
-      "apply_url": "https://karya.in/careers",
-      "go_url": "/go/karya",
-      "pay_range": "",
-      "categories": [
-        "Language",
-        "Generalist"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 2
-    },
-    {
-      "platform_name": "micro1",
-      "slug": "micro1",
-      "careers_url": "https://www.micro1.ai",
-      "referral_link": "",
-      "apply_url": "https://www.micro1.ai",
-      "go_url": "/go/micro1",
-      "pay_range": "",
-      "categories": [
-        "Coding",
-        "STEM",
-        "Medical",
-        "Legal",
-        "Generalist"
-      ],
-      "status": "Active",
-      "link_mode": "append_param",
-      "active_job_count": 1
+      "active_job_count": 3,
+      "priority": 1,
+      "tier": 1
     },
     {
       "platform_name": "Outlier",
@@ -307,7 +41,9 @@
       ],
       "status": "Active",
       "link_mode": "direct_ats",
-      "active_job_count": 1
+      "active_job_count": 1,
+      "priority": 2,
+      "tier": 1
     },
     {
       "platform_name": "DataAnnotation",
@@ -325,7 +61,66 @@
       ],
       "status": "Active",
       "link_mode": "direct_ats",
-      "active_job_count": 1
+      "active_job_count": 1,
+      "priority": 3,
+      "tier": 1
+    },
+    {
+      "platform_name": "micro1",
+      "slug": "micro1",
+      "careers_url": "https://www.micro1.ai",
+      "referral_link": "",
+      "apply_url": "https://www.micro1.ai",
+      "go_url": "/go/micro1",
+      "pay_range": "",
+      "categories": [
+        "Coding",
+        "STEM",
+        "Medical",
+        "Legal",
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "append_param",
+      "active_job_count": 1,
+      "priority": 4,
+      "tier": 1
+    },
+    {
+      "platform_name": "Handshake",
+      "slug": "handshake",
+      "careers_url": "https://joinhandshake.com/careers",
+      "referral_link": "",
+      "apply_url": "https://joinhandshake.com/careers",
+      "go_url": "/go/handshake",
+      "pay_range": "",
+      "categories": [
+        "STEM",
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 4,
+      "priority": 5,
+      "tier": 1
+    },
+    {
+      "platform_name": "Turing",
+      "slug": "turing",
+      "careers_url": "https://www.turing.com/jobs",
+      "referral_link": "",
+      "apply_url": "https://www.turing.com/jobs",
+      "go_url": "/go/turing",
+      "pay_range": "",
+      "categories": [
+        "Coding",
+        "STEM"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 6,
+      "tier": 1
     },
     {
       "platform_name": "Alignerr",
@@ -344,7 +139,69 @@
       ],
       "status": "Active",
       "link_mode": "direct_ats",
-      "active_job_count": 1
+      "active_job_count": 1,
+      "priority": 7,
+      "tier": 1
+    },
+    {
+      "platform_name": "Scale AI",
+      "slug": "scale-ai",
+      "careers_url": "https://scale.com/careers",
+      "referral_link": "",
+      "apply_url": "https://scale.com/careers",
+      "go_url": "/go/scale-ai",
+      "pay_range": "",
+      "categories": [
+        "Coding",
+        "STEM",
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 8,
+      "tier": 1
+    },
+    {
+      "platform_name": "Surge AI",
+      "slug": "surge-ai",
+      "careers_url": "https://surgehq.ai/careers",
+      "referral_link": "",
+      "apply_url": "https://surgehq.ai/careers",
+      "go_url": "/go/surge-ai",
+      "pay_range": "",
+      "categories": [
+        "Coding",
+        "STEM",
+        "Writing",
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 2,
+      "priority": 9,
+      "tier": 1
+    },
+    {
+      "platform_name": "AfterQuery",
+      "slug": "afterquery",
+      "careers_url": "https://www.afterquery.com/careers",
+      "referral_link": "",
+      "apply_url": "https://www.afterquery.com/careers",
+      "go_url": "/go/afterquery",
+      "pay_range": "",
+      "categories": [
+        "Coding",
+        "STEM",
+        "Medical",
+        "Legal",
+        "Finance"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 10,
+      "tier": 1
     },
     {
       "platform_name": "Mindrift",
@@ -362,782 +219,9 @@
       ],
       "status": "Active",
       "link_mode": "direct_ats",
-      "active_job_count": 1
-    },
-    {
-      "platform_name": "24-MAG",
-      "slug": "24-mag",
-      "careers_url": "https://24-mag.com/",
-      "referral_link": "",
-      "apply_url": "https://24-mag.com/",
-      "go_url": "/go/24-mag",
-      "pay_range": "",
-      "categories": [
-        "Generalist"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 1
-    },
-    {
-      "platform_name": "Anolytics",
-      "slug": "anolytics",
-      "careers_url": "https://anolytics.ai/",
-      "referral_link": "",
-      "apply_url": "https://anolytics.ai/",
-      "go_url": "/go/anolytics",
-      "pay_range": "",
-      "categories": [
-        "Generalist",
-        "STEM"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 1
-    },
-    {
-      "platform_name": "AyaData",
-      "slug": "ayadata",
-      "careers_url": "https://www.ayadata.ai/career/",
-      "referral_link": "",
-      "apply_url": "https://www.ayadata.ai/career/",
-      "go_url": "/go/ayadata",
-      "pay_range": "",
-      "categories": [
-        "Generalist"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 1
-    },
-    {
-      "platform_name": "Centaur Labs",
-      "slug": "centaur-labs",
-      "careers_url": "https://www.diagnosus.com",
-      "referral_link": "",
-      "apply_url": "https://www.diagnosus.com",
-      "go_url": "/go/centaur-labs",
-      "pay_range": "",
-      "categories": [
-        "Medical"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 1
-    },
-    {
-      "platform_name": "OneForma",
-      "slug": "oneforma",
-      "careers_url": "https://jobs.oneforma.com/",
-      "referral_link": "",
-      "apply_url": "https://jobs.oneforma.com/",
-      "go_url": "/go/oneforma",
-      "pay_range": "",
-      "categories": [
-        "Language",
-        "Generalist"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 1
-    },
-    {
-      "platform_name": "Clickworker",
-      "slug": "clickworker",
-      "careers_url": "https://clickworker.com/careers",
-      "referral_link": "",
-      "apply_url": "https://clickworker.com/careers",
-      "go_url": "/go/clickworker",
-      "pay_range": "",
-      "categories": [
-        "Generalist",
-        "Language"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 1
-    },
-    {
-      "platform_name": "CloudFactory",
-      "slug": "cloudfactory",
-      "careers_url": "https://cloudfactory.com/careers",
-      "referral_link": "",
-      "apply_url": "https://cloudfactory.com/careers",
-      "go_url": "/go/cloudfactory",
-      "pay_range": "",
-      "categories": [
-        "Generalist"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 1
-    },
-    {
-      "platform_name": "Cogito Tech",
-      "slug": "cogito-tech",
-      "careers_url": "https://cogitotech.com/",
-      "referral_link": "",
-      "apply_url": "https://cogitotech.com/",
-      "go_url": "/go/cogito-tech",
-      "pay_range": "",
-      "categories": [
-        "Generalist"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 1
-    },
-    {
-      "platform_name": "Data Force",
-      "slug": "data-force",
-      "careers_url": "https://dataforce.transperfect.com/",
-      "referral_link": "",
-      "apply_url": "https://dataforce.transperfect.com/",
-      "go_url": "/go/data-force",
-      "pay_range": "",
-      "categories": [
-        "Language",
-        "Generalist"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 1
-    },
-    {
-      "platform_name": "Datacurve",
-      "slug": "datacurve",
-      "careers_url": "https://datacurve.ai/",
-      "referral_link": "",
-      "apply_url": "https://datacurve.ai/",
-      "go_url": "/go/datacurve",
-      "pay_range": "",
-      "categories": [
-        "Coding"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 1
-    },
-    {
-      "platform_name": "DataHive",
-      "slug": "datahive",
-      "careers_url": "https://datahive.ai/",
-      "referral_link": "",
-      "apply_url": "https://datahive.ai/",
-      "go_url": "/go/datahive",
-      "pay_range": "",
-      "categories": [
-        "Generalist",
-        "Language"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 1
-    },
-    {
-      "platform_name": "Datatang",
-      "slug": "datatang",
-      "careers_url": "https://datatang.com/",
-      "referral_link": "",
-      "apply_url": "https://datatang.com/",
-      "go_url": "/go/datatang",
-      "pay_range": "",
-      "categories": [
-        "Generalist",
-        "Language"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 1
-    },
-    {
-      "platform_name": "Deccan AI",
-      "slug": "deccan-ai",
-      "careers_url": "https://deccan.ai/",
-      "referral_link": "",
-      "apply_url": "https://deccan.ai/",
-      "go_url": "/go/deccan-ai",
-      "pay_range": "",
-      "categories": [
-        "STEM",
-        "Generalist"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 1
-    },
-    {
-      "platform_name": "Defined.ai",
-      "slug": "defined-ai",
-      "careers_url": "https://www.neevo.ai",
-      "referral_link": "",
-      "apply_url": "https://www.neevo.ai",
-      "go_url": "/go/defined-ai",
-      "pay_range": "",
-      "categories": [
-        "Language",
-        "Generalist"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 1
-    },
-    {
-      "platform_name": "Digital Divide Data",
-      "slug": "digital-divide-data",
-      "careers_url": "https://digitaldividedata.com/",
-      "referral_link": "",
-      "apply_url": "https://digitaldividedata.com/",
-      "go_url": "/go/digital-divide-data",
-      "pay_range": "",
-      "categories": [
-        "Generalist"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 1
-    },
-    {
-      "platform_name": "Fleet",
-      "slug": "fleet",
-      "careers_url": "https://fleetai.com/careers",
-      "referral_link": "",
-      "apply_url": "https://fleetai.com/careers",
-      "go_url": "/go/fleet",
-      "pay_range": "",
-      "categories": [
-        "STEM",
-        "Coding",
-        "Generalist"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 1
-    },
-    {
-      "platform_name": "Gray Swan AI",
-      "slug": "gray-swan-ai",
-      "careers_url": "https://grayswan.ai/",
-      "referral_link": "",
-      "apply_url": "https://grayswan.ai/",
-      "go_url": "/go/gray-swan-ai",
-      "pay_range": "",
-      "categories": [
-        "STEM",
-        "Generalist"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 1
-    },
-    {
-      "platform_name": "Halluminate",
-      "slug": "halluminate",
-      "careers_url": "https://www.halluminate.ai/experts",
-      "referral_link": "",
-      "apply_url": "https://www.halluminate.ai/experts",
-      "go_url": "/go/halluminate",
-      "pay_range": "",
-      "categories": [
-        "STEM",
-        "Finance",
-        "Legal"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 1
-    },
-    {
-      "platform_name": "Humans in the Loop",
-      "slug": "humans-in-the-loop",
-      "careers_url": "https://humansintheloop.org/",
-      "referral_link": "",
-      "apply_url": "https://humansintheloop.org/",
-      "go_url": "/go/humans-in-the-loop",
-      "pay_range": "",
-      "categories": [
-        "Generalist"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 1
-    },
-    {
-      "platform_name": "HumanSignal",
-      "slug": "humansignal",
-      "careers_url": "https://join.humansignal.com/",
-      "referral_link": "",
-      "apply_url": "https://join.humansignal.com/",
-      "go_url": "/go/humansignal",
-      "pay_range": "",
-      "categories": [
-        "Generalist",
-        "STEM"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 4
-    },
-    {
-      "platform_name": "iMerit",
-      "slug": "imerit",
-      "careers_url": "https://imerit.net/careers",
-      "referral_link": "",
-      "apply_url": "https://imerit.net/careers",
-      "go_url": "/go/imerit",
-      "pay_range": "",
-      "categories": [
-        "Generalist",
-        "Medical"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 1
-    },
-    {
-      "platform_name": "Innodata",
-      "slug": "innodata",
-      "careers_url": "https://job-boards.greenhouse.io/innodatainc",
-      "referral_link": "",
-      "apply_url": "https://job-boards.greenhouse.io/innodatainc",
-      "go_url": "/go/innodata",
-      "pay_range": "",
-      "categories": [
-        "Generalist",
-        "STEM",
-        "Writing"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 9
-    },
-    {
-      "platform_name": "Isahit",
-      "slug": "isahit",
-      "careers_url": "https://www.isahit.com/jobs/english-ai-specialist",
-      "referral_link": "",
-      "apply_url": "https://www.isahit.com/jobs/english-ai-specialist",
-      "go_url": "/go/isahit",
-      "pay_range": "",
-      "categories": [
-        "Language",
-        "Generalist"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 1
-    },
-    {
-      "platform_name": "LXT",
-      "slug": "lxt",
-      "careers_url": "https://lxt.ai/careers",
-      "referral_link": "",
-      "apply_url": "https://lxt.ai/careers",
-      "go_url": "/go/lxt",
-      "pay_range": "",
-      "categories": [
-        "Language",
-        "Generalist"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 1
-    },
-    {
-      "platform_name": "Macgence",
-      "slug": "macgence",
-      "careers_url": "https://macgence.com/",
-      "referral_link": "",
-      "apply_url": "https://macgence.com/",
-      "go_url": "/go/macgence",
-      "pay_range": "",
-      "categories": [
-        "Generalist",
-        "Language"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 1
-    },
-    {
-      "platform_name": "Meridial",
-      "slug": "meridial",
-      "careers_url": "https://www.meridial.ai/projects",
-      "referral_link": "",
-      "apply_url": "https://www.meridial.ai/projects",
-      "go_url": "/go/meridial",
-      "pay_range": "",
-      "categories": [
-        "STEM",
-        "Generalist"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 1
-    },
-    {
-      "platform_name": "OpenTrain AI",
-      "slug": "opentrain-ai",
-      "careers_url": "https://opentrain.ai/",
-      "referral_link": "",
-      "apply_url": "https://opentrain.ai/",
-      "go_url": "/go/opentrain-ai",
-      "pay_range": "",
-      "categories": [
-        "Generalist",
-        "STEM"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 1
-    },
-    {
-      "platform_name": "Pareto AI",
-      "slug": "pareto-ai",
-      "careers_url": "https://pareto.ai/",
-      "referral_link": "",
-      "apply_url": "https://pareto.ai/",
-      "go_url": "/go/pareto-ai",
-      "pay_range": "",
-      "categories": [
-        "STEM",
-        "Generalist"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 1
-    },
-    {
-      "platform_name": "Perle",
-      "slug": "perle",
-      "careers_url": "https://perle.ai/",
-      "referral_link": "",
-      "apply_url": "https://perle.ai/",
-      "go_url": "/go/perle",
-      "pay_range": "",
-      "categories": [
-        "STEM",
-        "Generalist"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 1
-    },
-    {
-      "platform_name": "Peroptyx",
-      "slug": "peroptyx",
-      "careers_url": "https://www.peroptyx.com/",
-      "referral_link": "",
-      "apply_url": "https://www.peroptyx.com/",
-      "go_url": "/go/peroptyx",
-      "pay_range": "",
-      "categories": [
-        "Language",
-        "Generalist"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 1
-    },
-    {
-      "platform_name": "Playment",
-      "slug": "playment",
-      "careers_url": "https://playment.io/careers",
-      "referral_link": "",
-      "apply_url": "https://playment.io/careers",
-      "go_url": "/go/playment",
-      "pay_range": "",
-      "categories": [
-        "Generalist"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 1
-    },
-    {
-      "platform_name": "Protege",
-      "slug": "protege",
-      "careers_url": "https://withprotege.ai/",
-      "referral_link": "",
-      "apply_url": "https://withprotege.ai/",
-      "go_url": "/go/protege",
-      "pay_range": "",
-      "categories": [
-        "Medical",
-        "Generalist"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 1
-    },
-    {
-      "platform_name": "Quantanite",
-      "slug": "quantanite",
-      "careers_url": "https://quantanite.pinpointhq.com/",
-      "referral_link": "",
-      "apply_url": "https://quantanite.pinpointhq.com/",
-      "go_url": "/go/quantanite",
-      "pay_range": "",
-      "categories": [
-        "Generalist"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 1
-    },
-    {
-      "platform_name": "RaterLabs",
-      "slug": "raterlabs",
-      "careers_url": "https://www.raterlabs.appen.com/",
-      "referral_link": "",
-      "apply_url": "https://www.raterlabs.appen.com/",
-      "go_url": "/go/raterlabs",
-      "pay_range": "",
-      "categories": [
-        "Language",
-        "Generalist"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 1
-    },
-    {
-      "platform_name": "RemoExperts",
-      "slug": "remoexperts",
-      "careers_url": "https://portal.rex.zone/",
-      "referral_link": "",
-      "apply_url": "https://portal.rex.zone/",
-      "go_url": "/go/remoexperts",
-      "pay_range": "",
-      "categories": [
-        "STEM",
-        "Generalist"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 1
-    },
-    {
-      "platform_name": "Remotasks",
-      "slug": "remotasks",
-      "careers_url": "https://remotasks.com/careers",
-      "referral_link": "",
-      "apply_url": "https://remotasks.com/careers",
-      "go_url": "/go/remotasks",
-      "pay_range": "",
-      "categories": [
-        "Generalist",
-        "STEM"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 1
-    },
-    {
-      "platform_name": "RWS TrainAI",
-      "slug": "rws-trainai",
-      "careers_url": "https://www.rws.com/artificial-intelligence/train-ai-data-services/trainai-community/",
-      "referral_link": "",
-      "apply_url": "https://www.rws.com/artificial-intelligence/train-ai-data-services/trainai-community/",
-      "go_url": "/go/rws-trainai",
-      "pay_range": "",
-      "categories": [
-        "Language",
-        "Generalist"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 87
-    },
-    {
-      "platform_name": "Sama",
-      "slug": "sama",
-      "careers_url": "https://sama.com/careers",
-      "referral_link": "",
-      "apply_url": "https://sama.com/careers",
-      "go_url": "/go/sama",
-      "pay_range": "",
-      "categories": [
-        "Generalist"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 1
-    },
-    {
-      "platform_name": "Serpclix",
-      "slug": "serpclix",
-      "careers_url": "https://serpclix.com/",
-      "referral_link": "",
-      "apply_url": "https://serpclix.com/",
-      "go_url": "/go/serpclix",
-      "pay_range": "",
-      "categories": [
-        "Generalist"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 1
-    },
-    {
-      "platform_name": "Shaip",
-      "slug": "shaip",
-      "careers_url": "https://collaborate.shaip.com/",
-      "referral_link": "",
-      "apply_url": "https://collaborate.shaip.com/",
-      "go_url": "/go/shaip",
-      "pay_range": "",
-      "categories": [
-        "Language",
-        "Generalist"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 1
-    },
-    {
-      "platform_name": "SmartCrowd",
-      "slug": "smartcrowd",
-      "careers_url": "https://thesmartcrowd.lionbridge.com/",
-      "referral_link": "",
-      "apply_url": "https://thesmartcrowd.lionbridge.com/",
-      "go_url": "/go/smartcrowd",
-      "pay_range": "",
-      "categories": [
-        "Language",
-        "Generalist"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 1
-    },
-    {
-      "platform_name": "SmartOne",
-      "slug": "smartone",
-      "careers_url": "https://corp.smartone.ai/en/jobs/open-application-373",
-      "referral_link": "",
-      "apply_url": "https://corp.smartone.ai/en/jobs/open-application-373",
-      "go_url": "/go/smartone",
-      "pay_range": "",
-      "categories": [
-        "Generalist",
-        "Language"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 1
-    },
-    {
-      "platform_name": "Soul AI",
-      "slug": "soul-ai",
-      "careers_url": "https://www.soulhq.ai/",
-      "referral_link": "",
-      "apply_url": "https://www.soulhq.ai/",
-      "go_url": "/go/soul-ai",
-      "pay_range": "",
-      "categories": [
-        "STEM",
-        "Coding",
-        "Generalist"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 1
-    },
-    {
-      "platform_name": "DataOcean AI",
-      "slug": "dataocean-ai",
-      "careers_url": "https://dots.dataoceanai.com/",
-      "referral_link": "",
-      "apply_url": "https://dots.dataoceanai.com/",
-      "go_url": "/go/dataocean-ai",
-      "pay_range": "",
-      "categories": [
-        "Language",
-        "Generalist"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 1
-    },
-    {
-      "platform_name": "TaskVerse",
-      "slug": "taskverse",
-      "careers_url": "https://taskverse.com/",
-      "referral_link": "",
-      "apply_url": "https://taskverse.com/",
-      "go_url": "/go/taskverse",
-      "pay_range": "",
-      "categories": [
-        "Generalist"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 1
-    },
-    {
-      "platform_name": "Teemwork",
-      "slug": "teemwork",
-      "careers_url": "https://teemwork.ai/",
-      "referral_link": "",
-      "apply_url": "https://teemwork.ai/",
-      "go_url": "/go/teemwork",
-      "pay_range": "",
-      "categories": [
-        "Language",
-        "Generalist"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 1
-    },
-    {
-      "platform_name": "TELUS Digital",
-      "slug": "telus-digital",
-      "careers_url": "https://jobs2.telusdigital.com/",
-      "referral_link": "",
-      "apply_url": "https://jobs2.telusdigital.com/",
-      "go_url": "/go/telus-digital",
-      "pay_range": "",
-      "categories": [
-        "Language",
-        "Generalist"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 1
-    },
-    {
-      "platform_name": "Uber AI",
-      "slug": "uber-ai",
-      "careers_url": "https://www.uber.com/us/en/ai-solutions/onboarding-tips/",
-      "referral_link": "",
-      "apply_url": "https://www.uber.com/us/en/ai-solutions/onboarding-tips/",
-      "go_url": "/go/uber-ai",
-      "pay_range": "",
-      "categories": [
-        "STEM",
-        "Generalist"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 1
-    },
-    {
-      "platform_name": "Welo Data",
-      "slug": "welo-data",
-      "careers_url": "https://jobs.lever.co/weloglobal",
-      "referral_link": "",
-      "apply_url": "https://jobs.lever.co/weloglobal",
-      "go_url": "/go/welo-data",
-      "pay_range": "",
-      "categories": [
-        "Language",
-        "Generalist"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 354
+      "active_job_count": 1,
+      "priority": 11,
+      "tier": 1
     },
     {
       "platform_name": "Crossing Hurdles",
@@ -1157,7 +241,1065 @@
       ],
       "status": "Active",
       "link_mode": "direct_ats",
-      "active_job_count": 1
+      "active_job_count": 1,
+      "priority": 12,
+      "tier": 1
+    },
+    {
+      "platform_name": "OpenTrain AI",
+      "slug": "opentrain-ai",
+      "careers_url": "https://opentrain.ai/",
+      "referral_link": "",
+      "apply_url": "https://opentrain.ai/",
+      "go_url": "/go/opentrain-ai",
+      "pay_range": "",
+      "categories": [
+        "Generalist",
+        "STEM"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 13,
+      "tier": 1
+    },
+    {
+      "platform_name": "Remotasks",
+      "slug": "remotasks",
+      "careers_url": "https://remotasks.com/careers",
+      "referral_link": "",
+      "apply_url": "https://remotasks.com/careers",
+      "go_url": "/go/remotasks",
+      "pay_range": "",
+      "categories": [
+        "Generalist",
+        "STEM"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 14,
+      "tier": 1
+    },
+    {
+      "platform_name": "TELUS Digital",
+      "slug": "telus-digital",
+      "careers_url": "https://jobs2.telusdigital.com/",
+      "referral_link": "",
+      "apply_url": "https://jobs2.telusdigital.com/",
+      "go_url": "/go/telus-digital",
+      "pay_range": "",
+      "categories": [
+        "Language",
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 15,
+      "tier": 1
+    },
+    {
+      "platform_name": "Appen",
+      "slug": "appen",
+      "careers_url": "https://appen.com/careers",
+      "referral_link": "",
+      "apply_url": "https://appen.com/careers",
+      "go_url": "/go/appen",
+      "pay_range": "",
+      "categories": [
+        "Language",
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 2,
+      "priority": 16,
+      "tier": 2
+    },
+    {
+      "platform_name": "RWS TrainAI",
+      "slug": "rws-trainai",
+      "careers_url": "https://www.rws.com/artificial-intelligence/train-ai-data-services/trainai-community/",
+      "referral_link": "",
+      "apply_url": "https://www.rws.com/artificial-intelligence/train-ai-data-services/trainai-community/",
+      "go_url": "/go/rws-trainai",
+      "pay_range": "",
+      "categories": [
+        "Language",
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 87,
+      "priority": 17,
+      "tier": 2
+    },
+    {
+      "platform_name": "Welo Data",
+      "slug": "welo-data",
+      "careers_url": "https://jobs.lever.co/weloglobal",
+      "referral_link": "",
+      "apply_url": "https://jobs.lever.co/weloglobal",
+      "go_url": "/go/welo-data",
+      "pay_range": "",
+      "categories": [
+        "Language",
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 354,
+      "priority": 18,
+      "tier": 2
+    },
+    {
+      "platform_name": "Toloka",
+      "slug": "toloka",
+      "careers_url": "https://toloka.ai/careers",
+      "referral_link": "",
+      "apply_url": "https://toloka.ai/careers",
+      "go_url": "/go/toloka",
+      "pay_range": "",
+      "categories": [
+        "Language",
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 8,
+      "priority": 19,
+      "tier": 2
+    },
+    {
+      "platform_name": "Prolific",
+      "slug": "prolific",
+      "careers_url": "https://www.prolific.com/careers",
+      "referral_link": "",
+      "apply_url": "https://www.prolific.com/careers",
+      "go_url": "/go/prolific",
+      "pay_range": "",
+      "categories": [
+        "Generalist",
+        "STEM"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 6,
+      "priority": 20,
+      "tier": 2
+    },
+    {
+      "platform_name": "Clickworker",
+      "slug": "clickworker",
+      "careers_url": "https://clickworker.com/careers",
+      "referral_link": "",
+      "apply_url": "https://clickworker.com/careers",
+      "go_url": "/go/clickworker",
+      "pay_range": "",
+      "categories": [
+        "Generalist",
+        "Language"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 21,
+      "tier": 2
+    },
+    {
+      "platform_name": "OneForma",
+      "slug": "oneforma",
+      "careers_url": "https://jobs.oneforma.com/",
+      "referral_link": "",
+      "apply_url": "https://jobs.oneforma.com/",
+      "go_url": "/go/oneforma",
+      "pay_range": "",
+      "categories": [
+        "Language",
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 22,
+      "tier": 2
+    },
+    {
+      "platform_name": "Innodata",
+      "slug": "innodata",
+      "careers_url": "https://job-boards.greenhouse.io/innodatainc",
+      "referral_link": "",
+      "apply_url": "https://job-boards.greenhouse.io/innodatainc",
+      "go_url": "/go/innodata",
+      "pay_range": "",
+      "categories": [
+        "Generalist",
+        "STEM",
+        "Writing"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 9,
+      "priority": 23,
+      "tier": 2
+    },
+    {
+      "platform_name": "iMerit",
+      "slug": "imerit",
+      "careers_url": "https://imerit.net/careers",
+      "referral_link": "",
+      "apply_url": "https://imerit.net/careers",
+      "go_url": "/go/imerit",
+      "pay_range": "",
+      "categories": [
+        "Generalist",
+        "Medical"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 24,
+      "tier": 2
+    },
+    {
+      "platform_name": "Sama",
+      "slug": "sama",
+      "careers_url": "https://sama.com/careers",
+      "referral_link": "",
+      "apply_url": "https://sama.com/careers",
+      "go_url": "/go/sama",
+      "pay_range": "",
+      "categories": [
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 25,
+      "tier": 2
+    },
+    {
+      "platform_name": "CloudFactory",
+      "slug": "cloudfactory",
+      "careers_url": "https://cloudfactory.com/careers",
+      "referral_link": "",
+      "apply_url": "https://cloudfactory.com/careers",
+      "go_url": "/go/cloudfactory",
+      "pay_range": "",
+      "categories": [
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 26,
+      "tier": 2
+    },
+    {
+      "platform_name": "Labelbox",
+      "slug": "labelbox",
+      "careers_url": "https://labelbox.com/company/careers",
+      "referral_link": "",
+      "apply_url": "https://labelbox.com/company/careers",
+      "go_url": "/go/labelbox",
+      "pay_range": "",
+      "categories": [
+        "Coding",
+        "STEM",
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 27,
+      "tier": 2
+    },
+    {
+      "platform_name": "Invisible Technologies",
+      "slug": "invisible-technologies",
+      "careers_url": "https://www.invisible.co/careers",
+      "referral_link": "",
+      "apply_url": "https://www.invisible.co/careers",
+      "go_url": "/go/invisible-technologies",
+      "pay_range": "",
+      "categories": [
+        "Generalist",
+        "STEM"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 28,
+      "tier": 2
+    },
+    {
+      "platform_name": "Snorkel AI",
+      "slug": "snorkel-ai",
+      "careers_url": "https://snorkel.ai/careers",
+      "referral_link": "",
+      "apply_url": "https://snorkel.ai/careers",
+      "go_url": "/go/snorkel-ai",
+      "pay_range": "",
+      "categories": [
+        "Coding",
+        "STEM"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 2,
+      "priority": 29,
+      "tier": 2
+    },
+    {
+      "platform_name": "Terac",
+      "slug": "terac",
+      "careers_url": "https://www.terac.com/careers",
+      "referral_link": "",
+      "apply_url": "https://www.terac.com/careers",
+      "go_url": "/go/terac",
+      "pay_range": "",
+      "categories": [
+        "Coding",
+        "STEM",
+        "Finance",
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 7,
+      "priority": 30,
+      "tier": 2
+    },
+    {
+      "platform_name": "Datacurve",
+      "slug": "datacurve",
+      "careers_url": "https://datacurve.ai/",
+      "referral_link": "",
+      "apply_url": "https://datacurve.ai/",
+      "go_url": "/go/datacurve",
+      "pay_range": "",
+      "categories": [
+        "Coding"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 31,
+      "tier": 2
+    },
+    {
+      "platform_name": "Fleet",
+      "slug": "fleet",
+      "careers_url": "https://fleetai.com/careers",
+      "referral_link": "",
+      "apply_url": "https://fleetai.com/careers",
+      "go_url": "/go/fleet",
+      "pay_range": "",
+      "categories": [
+        "STEM",
+        "Coding",
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 32,
+      "tier": 2
+    },
+    {
+      "platform_name": "Soul AI",
+      "slug": "soul-ai",
+      "careers_url": "https://www.soulhq.ai/",
+      "referral_link": "",
+      "apply_url": "https://www.soulhq.ai/",
+      "go_url": "/go/soul-ai",
+      "pay_range": "",
+      "categories": [
+        "STEM",
+        "Coding",
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 33,
+      "tier": 2
+    },
+    {
+      "platform_name": "Deccan AI",
+      "slug": "deccan-ai",
+      "careers_url": "https://deccan.ai/",
+      "referral_link": "",
+      "apply_url": "https://deccan.ai/",
+      "go_url": "/go/deccan-ai",
+      "pay_range": "",
+      "categories": [
+        "STEM",
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 34,
+      "tier": 2
+    },
+    {
+      "platform_name": "Uber AI",
+      "slug": "uber-ai",
+      "careers_url": "https://www.uber.com/us/en/ai-solutions/onboarding-tips/",
+      "referral_link": "",
+      "apply_url": "https://www.uber.com/us/en/ai-solutions/onboarding-tips/",
+      "go_url": "/go/uber-ai",
+      "pay_range": "",
+      "categories": [
+        "STEM",
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 35,
+      "tier": 2
+    },
+    {
+      "platform_name": "LXT",
+      "slug": "lxt",
+      "careers_url": "https://lxt.ai/careers",
+      "referral_link": "",
+      "apply_url": "https://lxt.ai/careers",
+      "go_url": "/go/lxt",
+      "pay_range": "",
+      "categories": [
+        "Language",
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 36,
+      "tier": 2
+    },
+    {
+      "platform_name": "Defined.ai",
+      "slug": "defined-ai",
+      "careers_url": "https://www.neevo.ai",
+      "referral_link": "",
+      "apply_url": "https://www.neevo.ai",
+      "go_url": "/go/defined-ai",
+      "pay_range": "",
+      "categories": [
+        "Language",
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 37,
+      "tier": 2
+    },
+    {
+      "platform_name": "Peroptyx",
+      "slug": "peroptyx",
+      "careers_url": "https://www.peroptyx.com/",
+      "referral_link": "",
+      "apply_url": "https://www.peroptyx.com/",
+      "go_url": "/go/peroptyx",
+      "pay_range": "",
+      "categories": [
+        "Language",
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 38,
+      "tier": 2
+    },
+    {
+      "platform_name": "RaterLabs",
+      "slug": "raterlabs",
+      "careers_url": "https://www.raterlabs.appen.com/",
+      "referral_link": "",
+      "apply_url": "https://www.raterlabs.appen.com/",
+      "go_url": "/go/raterlabs",
+      "pay_range": "",
+      "categories": [
+        "Language",
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 39,
+      "tier": 2
+    },
+    {
+      "platform_name": "Shaip",
+      "slug": "shaip",
+      "careers_url": "https://collaborate.shaip.com/",
+      "referral_link": "",
+      "apply_url": "https://collaborate.shaip.com/",
+      "go_url": "/go/shaip",
+      "pay_range": "",
+      "categories": [
+        "Language",
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 40,
+      "tier": 2
+    },
+    {
+      "platform_name": "Pareto AI",
+      "slug": "pareto-ai",
+      "careers_url": "https://pareto.ai/",
+      "referral_link": "",
+      "apply_url": "https://pareto.ai/",
+      "go_url": "/go/pareto-ai",
+      "pay_range": "",
+      "categories": [
+        "STEM",
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 41,
+      "tier": 2
+    },
+    {
+      "platform_name": "Meridial",
+      "slug": "meridial",
+      "careers_url": "https://www.meridial.ai/projects",
+      "referral_link": "",
+      "apply_url": "https://www.meridial.ai/projects",
+      "go_url": "/go/meridial",
+      "pay_range": "",
+      "categories": [
+        "STEM",
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 42,
+      "tier": 2
+    },
+    {
+      "platform_name": "Perle",
+      "slug": "perle",
+      "careers_url": "https://perle.ai/",
+      "referral_link": "",
+      "apply_url": "https://perle.ai/",
+      "go_url": "/go/perle",
+      "pay_range": "",
+      "categories": [
+        "STEM",
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 43,
+      "tier": 2
+    },
+    {
+      "platform_name": "Encord",
+      "slug": "encord",
+      "careers_url": "https://encord.com/careers",
+      "referral_link": "",
+      "apply_url": "https://encord.com/careers",
+      "go_url": "/go/encord",
+      "pay_range": "",
+      "categories": [
+        "Coding",
+        "STEM"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 44,
+      "tier": 3
+    },
+    {
+      "platform_name": "HumanSignal",
+      "slug": "humansignal",
+      "careers_url": "https://join.humansignal.com/",
+      "referral_link": "",
+      "apply_url": "https://join.humansignal.com/",
+      "go_url": "/go/humansignal",
+      "pay_range": "",
+      "categories": [
+        "Generalist",
+        "STEM"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 4,
+      "priority": 45,
+      "tier": 3
+    },
+    {
+      "platform_name": "Sapien",
+      "slug": "sapien",
+      "careers_url": "https://www.sapien.io/careers",
+      "referral_link": "",
+      "apply_url": "https://www.sapien.io/careers",
+      "go_url": "/go/sapien",
+      "pay_range": "",
+      "categories": [
+        "Generalist",
+        "STEM"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 46,
+      "tier": 3
+    },
+    {
+      "platform_name": "Karya",
+      "slug": "karya",
+      "careers_url": "https://karya.in/careers",
+      "referral_link": "",
+      "apply_url": "https://karya.in/careers",
+      "go_url": "/go/karya",
+      "pay_range": "",
+      "categories": [
+        "Language",
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 2,
+      "priority": 47,
+      "tier": 3
+    },
+    {
+      "platform_name": "Macgence",
+      "slug": "macgence",
+      "careers_url": "https://macgence.com/",
+      "referral_link": "",
+      "apply_url": "https://macgence.com/",
+      "go_url": "/go/macgence",
+      "pay_range": "",
+      "categories": [
+        "Generalist",
+        "Language"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 48,
+      "tier": 3
+    },
+    {
+      "platform_name": "Gray Swan AI",
+      "slug": "gray-swan-ai",
+      "careers_url": "https://grayswan.ai/",
+      "referral_link": "",
+      "apply_url": "https://grayswan.ai/",
+      "go_url": "/go/gray-swan-ai",
+      "pay_range": "",
+      "categories": [
+        "STEM",
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 49,
+      "tier": 3
+    },
+    {
+      "platform_name": "Halluminate",
+      "slug": "halluminate",
+      "careers_url": "https://www.halluminate.ai/experts",
+      "referral_link": "",
+      "apply_url": "https://www.halluminate.ai/experts",
+      "go_url": "/go/halluminate",
+      "pay_range": "",
+      "categories": [
+        "STEM",
+        "Finance",
+        "Legal"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 50,
+      "tier": 3
+    },
+    {
+      "platform_name": "Protege",
+      "slug": "protege",
+      "careers_url": "https://withprotege.ai/",
+      "referral_link": "",
+      "apply_url": "https://withprotege.ai/",
+      "go_url": "/go/protege",
+      "pay_range": "",
+      "categories": [
+        "Medical",
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 51,
+      "tier": 3
+    },
+    {
+      "platform_name": "Centaur Labs",
+      "slug": "centaur-labs",
+      "careers_url": "https://www.diagnosus.com",
+      "referral_link": "",
+      "apply_url": "https://www.diagnosus.com",
+      "go_url": "/go/centaur-labs",
+      "pay_range": "",
+      "categories": [
+        "Medical"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 52,
+      "tier": 3
+    },
+    {
+      "platform_name": "Data Force",
+      "slug": "data-force",
+      "careers_url": "https://dataforce.transperfect.com/",
+      "referral_link": "",
+      "apply_url": "https://dataforce.transperfect.com/",
+      "go_url": "/go/data-force",
+      "pay_range": "",
+      "categories": [
+        "Language",
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 53,
+      "tier": 3
+    },
+    {
+      "platform_name": "SmartCrowd",
+      "slug": "smartcrowd",
+      "careers_url": "https://thesmartcrowd.lionbridge.com/",
+      "referral_link": "",
+      "apply_url": "https://thesmartcrowd.lionbridge.com/",
+      "go_url": "/go/smartcrowd",
+      "pay_range": "",
+      "categories": [
+        "Language",
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 54,
+      "tier": 3
+    },
+    {
+      "platform_name": "Teemwork",
+      "slug": "teemwork",
+      "careers_url": "https://teemwork.ai/",
+      "referral_link": "",
+      "apply_url": "https://teemwork.ai/",
+      "go_url": "/go/teemwork",
+      "pay_range": "",
+      "categories": [
+        "Language",
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 55,
+      "tier": 3
+    },
+    {
+      "platform_name": "TaskVerse",
+      "slug": "taskverse",
+      "careers_url": "https://taskverse.com/",
+      "referral_link": "",
+      "apply_url": "https://taskverse.com/",
+      "go_url": "/go/taskverse",
+      "pay_range": "",
+      "categories": [
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 56,
+      "tier": 3
+    },
+    {
+      "platform_name": "Playment",
+      "slug": "playment",
+      "careers_url": "https://playment.io/careers",
+      "referral_link": "",
+      "apply_url": "https://playment.io/careers",
+      "go_url": "/go/playment",
+      "pay_range": "",
+      "categories": [
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 57,
+      "tier": 3
+    },
+    {
+      "platform_name": "Datatang",
+      "slug": "datatang",
+      "careers_url": "https://datatang.com/",
+      "referral_link": "",
+      "apply_url": "https://datatang.com/",
+      "go_url": "/go/datatang",
+      "pay_range": "",
+      "categories": [
+        "Generalist",
+        "Language"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 58,
+      "tier": 3
+    },
+    {
+      "platform_name": "DataOcean AI",
+      "slug": "dataocean-ai",
+      "careers_url": "https://dots.dataoceanai.com/",
+      "referral_link": "",
+      "apply_url": "https://dots.dataoceanai.com/",
+      "go_url": "/go/dataocean-ai",
+      "pay_range": "",
+      "categories": [
+        "Language",
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 59,
+      "tier": 3
+    },
+    {
+      "platform_name": "SmartOne",
+      "slug": "smartone",
+      "careers_url": "https://corp.smartone.ai/en/jobs/open-application-373",
+      "referral_link": "",
+      "apply_url": "https://corp.smartone.ai/en/jobs/open-application-373",
+      "go_url": "/go/smartone",
+      "pay_range": "",
+      "categories": [
+        "Generalist",
+        "Language"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 60,
+      "tier": 3
+    },
+    {
+      "platform_name": "Quantanite",
+      "slug": "quantanite",
+      "careers_url": "https://quantanite.pinpointhq.com/",
+      "referral_link": "",
+      "apply_url": "https://quantanite.pinpointhq.com/",
+      "go_url": "/go/quantanite",
+      "pay_range": "",
+      "categories": [
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 61,
+      "tier": 3
+    },
+    {
+      "platform_name": "RemoExperts",
+      "slug": "remoexperts",
+      "careers_url": "https://portal.rex.zone/",
+      "referral_link": "",
+      "apply_url": "https://portal.rex.zone/",
+      "go_url": "/go/remoexperts",
+      "pay_range": "",
+      "categories": [
+        "STEM",
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 62,
+      "tier": 3
+    },
+    {
+      "platform_name": "Isahit",
+      "slug": "isahit",
+      "careers_url": "https://www.isahit.com/jobs/english-ai-specialist",
+      "referral_link": "",
+      "apply_url": "https://www.isahit.com/jobs/english-ai-specialist",
+      "go_url": "/go/isahit",
+      "pay_range": "",
+      "categories": [
+        "Language",
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 63,
+      "tier": 3
+    },
+    {
+      "platform_name": "Humans in the Loop",
+      "slug": "humans-in-the-loop",
+      "careers_url": "https://humansintheloop.org/",
+      "referral_link": "",
+      "apply_url": "https://humansintheloop.org/",
+      "go_url": "/go/humans-in-the-loop",
+      "pay_range": "",
+      "categories": [
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 64,
+      "tier": 3
+    },
+    {
+      "platform_name": "Digital Divide Data",
+      "slug": "digital-divide-data",
+      "careers_url": "https://digitaldividedata.com/",
+      "referral_link": "",
+      "apply_url": "https://digitaldividedata.com/",
+      "go_url": "/go/digital-divide-data",
+      "pay_range": "",
+      "categories": [
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 65,
+      "tier": 3
+    },
+    {
+      "platform_name": "Cogito Tech",
+      "slug": "cogito-tech",
+      "careers_url": "https://cogitotech.com/",
+      "referral_link": "",
+      "apply_url": "https://cogitotech.com/",
+      "go_url": "/go/cogito-tech",
+      "pay_range": "",
+      "categories": [
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 66,
+      "tier": 3
+    },
+    {
+      "platform_name": "DataHive",
+      "slug": "datahive",
+      "careers_url": "https://datahive.ai/",
+      "referral_link": "",
+      "apply_url": "https://datahive.ai/",
+      "go_url": "/go/datahive",
+      "pay_range": "",
+      "categories": [
+        "Generalist",
+        "Language"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 67,
+      "tier": 3
+    },
+    {
+      "platform_name": "AyaData",
+      "slug": "ayadata",
+      "careers_url": "https://www.ayadata.ai/career/",
+      "referral_link": "",
+      "apply_url": "https://www.ayadata.ai/career/",
+      "go_url": "/go/ayadata",
+      "pay_range": "",
+      "categories": [
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 68,
+      "tier": 3
+    },
+    {
+      "platform_name": "Anolytics",
+      "slug": "anolytics",
+      "careers_url": "https://anolytics.ai/",
+      "referral_link": "",
+      "apply_url": "https://anolytics.ai/",
+      "go_url": "/go/anolytics",
+      "pay_range": "",
+      "categories": [
+        "Generalist",
+        "STEM"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 69,
+      "tier": 3
+    },
+    {
+      "platform_name": "Serpclix",
+      "slug": "serpclix",
+      "careers_url": "https://serpclix.com/",
+      "referral_link": "",
+      "apply_url": "https://serpclix.com/",
+      "go_url": "/go/serpclix",
+      "pay_range": "",
+      "categories": [
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 70,
+      "tier": 3
+    },
+    {
+      "platform_name": "24-MAG",
+      "slug": "24-mag",
+      "careers_url": "https://24-mag.com/",
+      "referral_link": "",
+      "apply_url": "https://24-mag.com/",
+      "go_url": "/go/24-mag",
+      "pay_range": "",
+      "categories": [
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 71,
+      "tier": 3
     }
   ]
 }
