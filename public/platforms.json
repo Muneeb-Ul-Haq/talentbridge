@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-13T08:19:12.011174+00:00",
-  "count": 56,
+  "generated_at": "2026-12-13T19:27:44.288190+00:00",
+  "count": 57,
   "platforms": [
     {
       "platform_name": "Mercor",
       "slug": "mercor",
       "careers_url": "https://www.mercor.com/jobs",
-      "referral_link": "",
+      "referral_link": "https://t.mercor.com/p54zH",
       "apply_url": "https://www.mercor.com/jobs",
       "go_url": "/go/mercor",
       "pay_range": "",
@@ -19,8 +19,8 @@
         "Generalist"
       ],
       "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 3,
+      "link_mode": "general_redirect",
+      "active_job_count": 12,
       "priority": 1,
       "tier": 1
     },
@@ -69,7 +69,7 @@
       "platform_name": "micro1",
       "slug": "micro1",
       "careers_url": "https://www.micro1.ai",
-      "referral_link": "",
+      "referral_link": "https://refer.micro1.ai/referral/jobs?referralCode=14ad238e-ceea-437a-b0eb-cf8ed823d882&utm_source=referral&utm_medium=share&utm_campaign=job_referral",
       "apply_url": "https://www.micro1.ai",
       "go_url": "/go/micro1",
       "pay_range": "",
@@ -81,8 +81,8 @@
         "Generalist"
       ],
       "status": "Active",
-      "link_mode": "append_param",
-      "active_job_count": 1,
+      "link_mode": "general_redirect",
+      "active_job_count": 13,
       "priority": 4,
       "tier": 1
     },
@@ -90,7 +90,7 @@
       "platform_name": "Handshake",
       "slug": "handshake",
       "careers_url": "https://joinhandshake.com/careers",
-      "referral_link": "",
+      "referral_link": "https://joinhandshake.com/move-program/referral?referralCode=E8ED05&utm_source=referral",
       "apply_url": "https://joinhandshake.com/careers",
       "go_url": "/go/handshake",
       "pay_range": "",
@@ -99,7 +99,7 @@
         "Generalist"
       ],
       "status": "Active",
-      "link_mode": "direct_ats",
+      "link_mode": "general_redirect",
       "active_job_count": 4,
       "priority": 5,
       "tier": 1
@@ -118,7 +118,7 @@
       ],
       "status": "Active",
       "link_mode": "direct_ats",
-      "active_job_count": 1,
+      "active_job_count": 14,
       "priority": 6,
       "tier": 1
     },
@@ -126,7 +126,7 @@
       "platform_name": "Alignerr",
       "slug": "alignerr",
       "careers_url": "https://www.alignerr.com",
-      "referral_link": "",
+      "referral_link": "https://app.alignerr.com/referrals",
       "apply_url": "https://www.alignerr.com",
       "go_url": "/go/alignerr",
       "pay_range": "",
@@ -138,7 +138,7 @@
         "Language"
       ],
       "status": "Active",
-      "link_mode": "direct_ats",
+      "link_mode": "general_redirect",
       "active_job_count": 1,
       "priority": 7,
       "tier": 1
@@ -892,7 +892,7 @@
       "platform_name": "RemoExperts",
       "slug": "remoexperts",
       "careers_url": "https://portal.rex.zone/",
-      "referral_link": "",
+      "referral_link": "https://portal.rex.zone/login?inviteCode=NmExNDE1OGExNzNlYTJmMWI2YzUxOTYz",
       "apply_url": "https://portal.rex.zone/",
       "go_url": "/go/remoexperts",
       "pay_range": "",
@@ -901,7 +901,7 @@
         "Generalist"
       ],
       "status": "Active",
-      "link_mode": "direct_ats",
+      "link_mode": "general_redirect",
       "active_job_count": 1,
       "priority": 49,
       "tier": 3
@@ -1027,6 +1027,28 @@
       "active_job_count": 1,
       "priority": 56,
       "tier": 3
+    },
+    {
+      "platform_name": "SME Careers",
+      "slug": "sme-careers",
+      "careers_url": "https://sme.careers/",
+      "referral_link": "https://sme.careers/apply?referral=rp--48505b",
+      "apply_url": "https://sme.careers/",
+      "go_url": "/go/sme-careers",
+      "pay_range": "",
+      "categories": [
+        "Coding",
+        "STEM",
+        "Medical",
+        "Legal",
+        "Finance",
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "general_redirect",
+      "active_job_count": 1,
+      "priority": 57,
+      "tier": 2
     }
   ]
 }

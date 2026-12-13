@@ -48,6 +48,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 REFERRALS_PATH = ROOT / "data" / "referrals.json"
 JOB_REFERRALS_PATH = ROOT / "data" / "job_referrals.json"
+MANUAL_JOBS_PATH = ROOT / "data" / "manual_jobs.json"
 PUBLIC = ROOT / "public"
 UA = {"User-Agent": "JobReferralAutopilot/1.0 (public ATS feed reader)"}
 TIMEOUT = 30
@@ -321,6 +322,8 @@ def make_job(platform, raw, is_platform_listing=False):
     else:
         digest = hashlib.sha1(raw["external_job_id"].encode()).hexdigest()[:8]
         slug = f"{slugify(name)}-{slugify(raw['title'])}-{digest}"
+    if raw.get("hourly_pay_estimate"):
+        pay = float(raw["hourly_pay_estimate"])
     job = {
         "id": raw["external_job_id"],
         "slug": slug,
@@ -332,7 +335,8 @@ def make_job(platform, raw, is_platform_listing=False):
         "domain_tag": domain,
         "skill": domain,
         "hourly_pay_estimate": pay,
-        "pay_range": platform.get("pay_range") or "",
+        "pay_range": raw.get("pay_range") or platform.get("pay_range") or "",
+        "referral_amount": raw.get("referral_amount") or "",
         "summary": summary,
         "prep_tips": tips,
         "description": raw.get("description", ""),
@@ -362,6 +366,47 @@ def platform_listing(platform):
                         f"Categories: {', '.join(platform.get('categories') or [])}."),
     }
     return make_job(platform, raw, is_platform_listing=True)
+
+
+def manual_jobs(platforms):
+    """Hand-collected per-job referral listings (data/manual_jobs.json).
+
+    Some platforms (e.g. Mercor expert roles on work.mercor.com) issue a
+    unique referral link per job, but only for jobs mentioning a referral
+    amount, and those jobs are not in any public ATS feed. Each entry:
+    platform_name, external_job_id, title, location, pay_range,
+    hourly_pay_estimate, referral_amount, description, apply_url (job
+    page), referral_link (owner's unique per-job link). The referral
+    link wins as the final apply URL. Entries persist across syncs
+    until removed from the file."""
+    try:
+        entries = json.loads(MANUAL_JOBS_PATH.read_text())
+    except Exception:
+        return []
+    by_name = {p["platform_name"]: p for p in platforms}
+    out = []
+    for e in entries:
+        platform = by_name.get(e.get("platform_name"))
+        if not platform or str(platform.get("status", "Active")).strip().lower() != "active":
+            continue
+        if not e.get("title") or not e.get("referral_link"):
+            continue
+        raw = {
+            "external_job_id": e.get("external_job_id") or f"manual:{slugify(e['title'])}",
+            "title": e["title"].strip(),
+            "location": e.get("location") or "Remote",
+            "apply_url": e.get("apply_url") or platform.get("careers_url"),
+            "description": e.get("description", ""),
+            "pay_range": e.get("pay_range") or "",
+            "hourly_pay_estimate": e.get("hourly_pay_estimate"),
+            "referral_amount": e.get("referral_amount") or "",
+        }
+        job = make_job(platform, raw)
+        job["final_apply_url"] = e["referral_link"].strip()
+        out.append(job)
+    if out:
+        print(f"manual_jobs: kept={len(out)}")
+    return out
 
 
 def collect(platforms):
@@ -394,6 +439,7 @@ def collect(platforms):
             stats[name]["kept"] = len(kept)
         print(f"{name}: feed={stats[name]['feed']} kept={len(kept)}")
         all_jobs.extend(kept)
+    all_jobs.extend(manual_jobs(platforms))
     # Dedupe by slug, highest pay first for frontend convenience.
     seen, jobs = set(), []
     for j in all_jobs:
