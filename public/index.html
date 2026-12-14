@@ -69,22 +69,26 @@ nav a.active{color:var(--ink);font-weight:600}
 .fcard .fco{color:var(--muted);font-size:14px}
 .fcard p{color:var(--body);font-size:14px;flex:1}
 .fcard .btn{align-self:flex-start}
-/* job rows */
-.job-list{list-style:none}
-.job{border-bottom:1px solid var(--border);padding:20px 0;display:flex;gap:20px;justify-content:space-between;align-items:flex-start}
-.job:hover{background:#F9FAFB}
-.job-main{min-width:0}
+/* job tiles — grid, Braintrust/micro1 style */
+.job-list{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media(max-width:1000px){.job-list{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.job-list{grid-template-columns:1fr}}
+.job{border:1px solid var(--border);border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:8px;background:#fff}
+.job:hover{border-color:#9CA3AF}
+.job-main{min-width:0;flex:1;display:flex;flex-direction:column;gap:8px}
 .job h3{font-size:17px;line-height:1.35;font-weight:600}
 .job h3 a{text-decoration:none}
 .job h3 a:hover{color:var(--accent)}
-.job .company{color:var(--muted);font-size:14px;margin-top:2px}
-.job .summary{color:var(--body);font-size:14px;margin-top:8px;max-width:640px}
-.job .tags{color:var(--muted);font-size:13px;margin-top:8px}
+.job .company{color:var(--muted);font-size:14px}
+.job .pay{font-weight:700;font-size:18px;letter-spacing:-.01em}
+.job .summary{color:var(--body);font-size:14px;flex:1}
+.job .tags{color:var(--muted);font-size:13px}
 .job .tags b{color:var(--ink);font-weight:600}
-.job-side{text-align:right;flex-shrink:0;display:flex;flex-direction:column;align-items:flex-end;gap:10px}
-.job-side .pay{font-weight:700;white-space:nowrap;font-size:16px}
-.job-side .proof{color:var(--muted);font-size:12px}
-@media(max-width:600px){.job{flex-direction:column}.job-side{align-items:flex-start;text-align:left}}
+.job .proof{color:var(--muted);font-size:12px}
+.job-side{display:flex;gap:8px;flex-wrap:wrap;margin-top:4px}
+.job-side .btn{flex:1;text-align:center;padding:9px 10px}
+.filters-row{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0 0}
+.filters-row select{height:44px;padding:0 12px;border:1px solid #D1D5DB;border-radius:10px;font-size:14px;font-family:inherit;background:#fff;color:var(--ink)}
 .empty{padding:48px 0;color:var(--muted);text-align:center}
 .section{padding:56px 0 0}
 .section h2{font-size:28px;letter-spacing:-.02em;font-weight:700;margin-bottom:8px}
@@ -173,6 +177,22 @@ footer a{color:var(--body)}
       <option>Medical</option><option>Legal</option><option>Writing</option><option>Generalist</option>
     </select>
     <select id="locationFilter" aria-label="Location"><option value="">All locations</option></select>
+  </div>
+  <div class="filters-row">
+    <select id="platformFilter" aria-label="Platform"><option value="">All platforms</option></select>
+    <select id="payFilter" aria-label="Pay range">
+      <option value="">Any pay</option>
+      <option value="100"> $100+/hr</option>
+      <option value="60"> $60–100/hr</option>
+      <option value="30"> $30–60/hr</option>
+      <option value="0"> Under $30/hr</option>
+    </select>
+    <select id="typeFilter" aria-label="Pay type">
+      <option value="">Hourly &amp; per-task</option>
+      <option value="hourly">Hourly</option>
+      <option value="task">Per-task / fixed</option>
+    </select>
+    <button class="btn btn-ghost btn-sm" id="clearFilters" type="button" style="height:44px">Clear filters</button>
   </div>
   <div class="sorttabs" id="sortTabs"></div>
   <div class="chips" id="pills"></div>
@@ -302,20 +322,31 @@ function jobRow(j){
   const pay = j.pay_range ? `<span class="pay">${esc(j.pay_range)}</span>` : (j.hourly_pay_estimate ? `<span class="pay">~$${Math.round(j.hourly_pay_estimate)}/hr</span>` : "");
   const proof = j.referral_amount ? `<span class="proof">Referral ${esc(j.referral_amount)}</span>` : "";
   return `<li class="job"><div class="job-main">
-    <h3><a href="${esc(j.final_apply_url)}" target="_blank" rel="sponsored nofollow noopener">${esc(j.title)}</a></h3>
     <p class="company">${esc(j.company)}</p>
+    <h3><a href="${esc(j.final_apply_url)}" target="_blank" rel="sponsored nofollow noopener">${esc(j.title)}</a></h3>
+    ${pay}
     ${j.summary?`<p class="summary">${esc(j.summary)}</p>`:""}
-    <p class="tags"><b>${esc(j.domain_tag||"Generalist")}</b> · ${esc(j.location||"Remote")}</p>
-  </div><div class="job-side">${pay}${proof}
+    <p class="tags"><b>${esc(j.domain_tag||"Generalist")}</b> · ${esc(j.location||"Remote")}${j.referral_amount?` · Referral ${esc(j.referral_amount)}`:""}</p>
+    ${proof}
+  </div><div class="job-side">
     <a class="btn" href="${esc(j.final_apply_url)}" target="_blank" rel="sponsored nofollow noopener">Apply</a>
     <button class="btn btn-ghost" onclick="getVetted(${JSON.stringify(j.title+" at "+j.company).replace(/"/g,"&quot;")})">Get matched</button>
   </div></li>`;
 }
 function filteredJobs(){
-  const q=$("#search").value.trim().toLowerCase(), dom=$("#domainFilter").value, loc=$("#locationFilter").value;
+  const q=$("#search").value.trim().toLowerCase(), dom=$("#domainFilter").value, loc=$("#locationFilter").value,
+        plat=$("#platformFilter").value, payF=$("#payFilter").value, typeF=$("#typeFilter").value;
   let list=JOBS.filter(j=>{
     if(dom && j.domain_tag!==dom) return false;
     if(loc && j.location!==loc) return false;
+    if(plat && j.company!==plat) return false;
+    if(payF==="100" && (j.hourly_pay_estimate||0) < 100) return false;
+    if(payF==="60" && ((j.hourly_pay_estimate||0) < 60 || (j.hourly_pay_estimate||0) >= 100)) return false;
+    if(payF==="30" && ((j.hourly_pay_estimate||0) < 30 || (j.hourly_pay_estimate||0) >= 60)) return false;
+    if(payF==="0" && (j.hourly_pay_estimate||0) >= 30) return false;
+    if(payF!=="" && !j.hourly_pay_estimate && !j.pay_range) return false;
+    if(typeF==="hourly" && !j.hourly_pay_estimate) return false;
+    if(typeF==="task" && j.hourly_pay_estimate) return false;
     if(q && !`${j.title} ${j.company} ${j.domain_tag} ${j.summary||""}`.toLowerCase().includes(q)) return false;
     if(activeSort==="highest" && !j.hourly_pay_estimate) return false;
     if(activeSort==="new" && !isNew(j)) return false;
@@ -332,7 +363,7 @@ function renderJobs(){
   $("#jobList").innerHTML = list.length ? list.map(jobRow).join("")
     : `<li class="empty">No roles match that filter yet. Try clearing search — new roles land automatically.</li>`;
   // Featured: top 3 highest-pay, only when no filter/search active
-  const plain = !$("#search").value.trim() && !$("#domainFilter").value && !$("#locationFilter").value && activeSort==="all" && activePill==="all";
+  const plain = !$("#search").value.trim() && !$("#domainFilter").value && !$("#locationFilter").value && !$("#platformFilter").value && !$("#payFilter").value && !$("#typeFilter").value && activeSort==="all" && activePill==="all";
   if(plain){
     const top=[...JOBS].filter(j=>j.hourly_pay_estimate).sort((a,b)=>b.hourly_pay_estimate-a.hourly_pay_estimate).slice(0,3);
     $("#featuredWrap").innerHTML = top.length ? `<div class="section" style="padding-top:28px"><p class="eyebrow">Featured</p><h2 style="font-size:22px">Highest-paying roles this week</h2><div class="featured-grid">`+
@@ -407,10 +438,17 @@ async function load(){
   const locs=[...new Set(JOBS.map(j=>j.location).filter(Boolean))].sort();
   $("#locationFilter").innerHTML=`<option value="">All locations</option>`+
     locs.map(l=>`<option>${esc(l)}</option>`).join("");
+  const plats=[...new Set(JOBS.map(j=>j.company).filter(Boolean))].sort();
+  $("#platformFilter").innerHTML=`<option value="">All platforms</option>`+
+    plats.map(l=>`<option>${esc(l)}</option>`).join("");
   renderSortTabs(); renderPills(); renderJobs(); renderPlatforms();
 }
-["search","domainFilter","locationFilter"].forEach(id=>
+["search","domainFilter","locationFilter","platformFilter","payFilter","typeFilter"].forEach(id=>
   document.getElementById(id).addEventListener("input",renderJobs));
+document.getElementById("clearFilters").addEventListener("click",()=>{
+  ["search","domainFilter","locationFilter","platformFilter","payFilter","typeFilter"].forEach(id=>{document.getElementById(id).value="";});
+  activePill="all"; activeSort="all"; renderSortTabs(); renderPills(); renderJobs();
+});
 load();
 </script>
 </body>
