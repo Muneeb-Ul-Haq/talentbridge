@@ -69,6 +69,15 @@ nav a.active{color:var(--ink);font-weight:600}
 .fcard .fco{color:var(--muted);font-size:14px}
 .fcard p{color:var(--body);font-size:14px;flex:1}
 .fcard .btn{align-self:flex-start}
+/* interactive 3D */
+.hero-visual{perspective:1200px;margin-top:36px}
+.hero-card3d{transform-style:preserve-3d;transition:transform .18s ease-out;will-change:transform}
+.tilt{transform-style:preserve-3d;transition:transform .18s ease-out,border-color .18s;will-change:transform}
+.tilt:hover{border-color:#111827}
+#bgCanvas{position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.5}
+.hero h1 .word{display:inline-block;transform-style:preserve-3d}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.floaty{animation:floaty 5s ease-in-out infinite}
 /* job tiles — grid, Braintrust/micro1 style */
 .job-list{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 @media(max-width:1000px){.job-list{grid-template-columns:repeat(2,1fr)}}
@@ -139,6 +148,7 @@ footer a{color:var(--body)}
 </style>
 </head>
 <body>
+<canvas id="bgCanvas" aria-hidden="true"></canvas>
 <header>
   <div class="header-inner">
     <a class="logo" href="#jobs"><img src="logo.svg" alt="TalentBridge"></a>
@@ -162,6 +172,11 @@ footer a{color:var(--body)}
     <p class="eyebrow">AI training · RLHF · Expert roles</p>
     <h1>Get hired to train AI.</h1>
     <p class="sub">Remote roles from the platforms hiring AI trainers, evaluators and domain experts right now. Find the role that fits your skill, apply directly, or join the pool and get matched.</p>
+    <div class="hero-visual"><div class="hero-card3d floaty" id="heroCard" style="display:inline-flex;align-items:center;gap:14px;border:1px solid var(--border);border-radius:16px;padding:16px 22px;background:#fff;box-shadow:0 16px 40px rgba(17,24,39,.10)">
+      <img src="logo.svg" alt="" style="height:48px">
+      <div><b style="font-size:17px">Join the talent pool</b><div style="color:var(--muted);font-size:14px">Get matched to roles that fit your skill</div></div>
+      <a class="btn btn-sm" href="#join" data-nav="join" style="margin-left:8px">Join</a>
+    </div></div>
     <div class="stats">
       <div class="stat"><b id="statJobs">–</b><span>open roles</span></div>
       <div class="stat"><b id="statPlatforms">–</b><span>platforms</span></div>
@@ -321,7 +336,7 @@ if(["#jobs","#platforms","#join","#signin","#talent","#how"].includes(location.h
 function jobRow(j){
   const pay = j.pay_range ? `<span class="pay">${esc(j.pay_range)}</span>` : (j.hourly_pay_estimate ? `<span class="pay">~$${Math.round(j.hourly_pay_estimate)}/hr</span>` : "");
   const proof = j.referral_amount ? `<span class="proof">Referral ${esc(j.referral_amount)}</span>` : "";
-  return `<li class="job"><div class="job-main">
+  return `<li class="job tilt"><div class="job-main">
     <p class="company">${esc(j.company)}</p>
     <h3><a href="${esc(j.final_apply_url)}" target="_blank" rel="sponsored nofollow noopener">${esc(j.title)}</a></h3>
     ${pay}
@@ -360,14 +375,15 @@ function filteredJobs(){
 function renderJobs(){
   const list=filteredJobs();
   $("#resultMeta").textContent = `${list.length} role${list.length===1?"":"s"} · updated automatically`;
-  $("#jobList").innerHTML = list.length ? list.map(jobRow).join("")
+  $("#jobList").innerHTML = list.length ? list.map(jobRow).join("");
+  document.querySelectorAll("#jobList .tilt, #featuredWrap .tilt").forEach(el=>{ if(!el._tilt){ el._tilt=1; addTilt(el); } });
     : `<li class="empty">No roles match that filter yet. Try clearing search — new roles land automatically.</li>`;
   // Featured: top 3 highest-pay, only when no filter/search active
   const plain = !$("#search").value.trim() && !$("#domainFilter").value && !$("#locationFilter").value && !$("#platformFilter").value && !$("#payFilter").value && !$("#typeFilter").value && activeSort==="all" && activePill==="all";
   if(plain){
     const top=[...JOBS].filter(j=>j.hourly_pay_estimate).sort((a,b)=>b.hourly_pay_estimate-a.hourly_pay_estimate).slice(0,3);
     $("#featuredWrap").innerHTML = top.length ? `<div class="section" style="padding-top:28px"><p class="eyebrow">Featured</p><h2 style="font-size:22px">Highest-paying roles this week</h2><div class="featured-grid">`+
-      top.map(j=>`<div class="fcard"><span class="fpay">${j.pay_range?esc(j.pay_range):"~$"+Math.round(j.hourly_pay_estimate)+"/hr"}</span><h3>${esc(j.title)}</h3><span class="fco">${esc(j.company)}</span><p>${esc(j.summary||"")}</p><a class="btn btn-sm" href="${esc(j.final_apply_url)}" target="_blank" rel="sponsored nofollow noopener">Apply</a></div>`).join("")+
+      top.map(j=>`<div class="fcard tilt"><span class="fpay">${j.pay_range?esc(j.pay_range):"~$"+Math.round(j.hourly_pay_estimate)+"/hr"}</span><h3>${esc(j.title)}</h3><span class="fco">${esc(j.company)}</span><p>${esc(j.summary||"")}</p><a class="btn btn-sm" href="${esc(j.final_apply_url)}" target="_blank" rel="sponsored nofollow noopener">Apply</a></div>`).join("")+
       `</div></div>` : "";
   } else { $("#featuredWrap").innerHTML=""; }
 }
@@ -420,6 +436,47 @@ $("#signinForm").addEventListener("submit",e=>{
   $("#signinSuccess").style.display="block";
   $("#signinSuccess").innerHTML=`<div class="success"><h3>Check your email.</h3><p>We sent a sign-in link to ${esc(email)}. Open it to see your matched roles.</p></div>`;
 });
+/* interactive 3D: tilt on hover + floating particle network in background */
+function addTilt(el, max=7){
+  el.addEventListener("mousemove", e=>{
+    const r=el.getBoundingClientRect();
+    const x=(e.clientX-r.left)/r.width-.5, y=(e.clientY-r.top)/r.height-.5;
+    el.style.transform=`rotateY(${x*max}deg) rotateX(${-y*max}deg) translateZ(6px)`;
+  });
+  el.addEventListener("mouseleave", ()=>{ el.style.transform=""; });
+}
+document.addEventListener("mousemove", e=>{
+  document.querySelectorAll(".tilt").forEach(el=>{ if(!el._tilt){ el._tilt=1; addTilt(el); } });
+});
+const heroCard=document.getElementById("heroCard");
+if(heroCard){ addTilt(heroCard, 10); }
+// particle network canvas (light, subtle)
+(function(){
+  const cv=document.getElementById("bgCanvas"); if(!cv) return;
+  const ctx=cv.getContext("2d"); let W,H,pts=[];
+  function resize(){ W=cv.width=innerWidth; H=cv.height=innerHeight;
+    pts=Array.from({length:Math.min(60,Math.floor(W/28))},()=>({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.35,vy:(Math.random()-.5)*.35}));
+  }
+  resize(); addEventListener("resize",resize);
+  (function draw(){
+    ctx.clearRect(0,0,W,H);
+    for(const a of pts){ a.x+=a.vx; a.y+=a.vy; if(a.x<0||a.x>W)a.vx*=-1; if(a.y<0||a.y>H)a.vy*=-1; }
+    for(let i=0;i<pts.length;i++) for(let j=i+1;j<pts.length;j++){
+      const a=pts[i],b=pts[j],d=Math.hypot(a.x-b.x,a.y-b.y);
+      if(d<140){ ctx.strokeStyle=`rgba(79,70,229,${(1-d/140)*.18})`; ctx.beginPath(); ctx.moveTo(a.x,a.y); ctx.lineTo(b.x,b.y); ctx.stroke(); }
+    }
+    for(const a of pts){ ctx.fillStyle="rgba(17,24,39,.35)"; ctx.beginPath(); ctx.arc(a.x,a.y,1.6,0,7); ctx.fill(); }
+    requestAnimationFrame(draw);
+  })();
+})();
+// animated counters for stats
+function countUp(el, target){
+  const start=performance.now(), dur=900;
+  (function tick(t){ const k=Math.min(1,(t-start)/dur), e=1-Math.pow(1-k,3);
+    el.textContent=Math.round(target*e); if(k<1) requestAnimationFrame(tick); })(start);
+}
+window.__countUp=countUp;
+
 async function load(){
   try{
     const [jr,pr]=await Promise.all([fetch("jobs.json"),fetch("platforms.json")]);
@@ -430,8 +487,8 @@ async function load(){
     $("#resultMeta").textContent="Could not load jobs. Please refresh.";
     return;
   }
-  $("#statJobs").textContent=JOBS.length;
-  $("#statPlatforms").textContent=PLATFORMS.length;
+  countUp($("#statJobs"), JOBS.length);
+  countUp($("#statPlatforms"), PLATFORMS.length);
   const topPay=Math.max(...JOBS.map(j=>j.hourly_pay_estimate||0));
   $("#statTopPay").textContent=topPay?`~$${topPay}/hr`:"—";
   $("#statUpdated").textContent=new Date().toLocaleDateString("en-GB",{day:"numeric",month:"short"});
