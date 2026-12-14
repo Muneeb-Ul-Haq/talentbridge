@@ -60,6 +60,20 @@ nav a.active{color:var(--ink);font-weight:600}
 .chip-btn:hover{border-color:var(--ink)}
 .chip-btn.active{background:var(--ink);color:#fff;border-color:var(--ink)}
 .result-meta{color:var(--muted);font-size:13px;margin:20px 0 0}
+/* company filter */
+.company-filter{border:1px solid var(--border);border-radius:12px;padding:18px 20px;margin:20px 0 0;background:#fff}
+.company-filter-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.company-filter-head h2{font-size:17px;font-weight:600;letter-spacing:-.01em}
+.company-filter-head span{color:var(--muted);font-size:13px}
+.company-filter input[type="search"]{width:100%;margin-top:12px;padding:10px 14px;border:1px solid #D1D5DB;border-radius:10px;font-size:15px;font-family:inherit}
+.company-filter input[type="search"]:focus{outline:none;border-color:var(--ink)}
+.company-chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px;max-height:216px;overflow-y:auto;padding-right:4px}
+.company-chip{cursor:pointer;border:1px solid var(--border);background:#fff;padding:6px 12px;border-radius:999px;font-size:13px;color:var(--body);font-family:inherit;text-align:left}
+.company-chip:hover{border-color:var(--ink)}
+.company-chip.active{background:var(--ink);color:#fff;border-color:var(--ink)}
+.company-chip.active .cc-count{color:#D1D5DB}
+.company-chip .cc-count{color:var(--muted);font-size:12px;margin-left:4px}
+.company-filter .btn{margin-top:12px}
 /* featured */
 .featured-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}
 @media(max-width:760px){.featured-grid{grid-template-columns:1fr}}
@@ -208,6 +222,12 @@ footer a{color:var(--body)}
       <option value="task">Per-task / fixed</option>
     </select>
     <button class="btn btn-ghost btn-sm" id="clearFilters" type="button" style="height:44px">Clear filters</button>
+  </div>
+  <div class="company-filter" id="companyFilterSection">
+    <div class="company-filter-head"><h2>Filter by company</h2><span id="companyCount"></span></div>
+    <input id="companySearch" type="search" placeholder="Search companies…" aria-label="Search companies">
+    <div class="company-chips" id="companyChips"></div>
+    <button class="btn btn-ghost btn-sm" id="clearCompany" type="button">Clear company</button>
   </div>
   <div class="sorttabs" id="sortTabs"></div>
   <div class="chips" id="pills"></div>
@@ -375,9 +395,9 @@ function filteredJobs(){
 function renderJobs(){
   const list=filteredJobs();
   $("#resultMeta").textContent = `${list.length} role${list.length===1?"":"s"} · updated automatically`;
-  $("#jobList").innerHTML = list.length ? list.map(jobRow).join("");
-  document.querySelectorAll("#jobList .tilt, #featuredWrap .tilt").forEach(el=>{ if(!el._tilt){ el._tilt=1; addTilt(el); } });
+  $("#jobList").innerHTML = list.length ? list.map(jobRow).join("")
     : `<li class="empty">No roles match that filter yet. Try clearing search — new roles land automatically.</li>`;
+  document.querySelectorAll("#jobList .tilt, #featuredWrap .tilt").forEach(el=>{ if(!el._tilt){ el._tilt=1; addTilt(el); } });
   // Featured: top 3 highest-pay, only when no filter/search active
   const plain = !$("#search").value.trim() && !$("#domainFilter").value && !$("#locationFilter").value && !$("#platformFilter").value && !$("#payFilter").value && !$("#typeFilter").value && activeSort==="all" && activePill==="all";
   if(plain){
@@ -399,6 +419,25 @@ function renderPills(){
   $("#pills").innerHTML=pills.map(([v,label])=>
     `<button class="chip-btn ${activePill===v?"active":""}" data-pill="${esc(v)}">${esc(label)}</button>`).join("");
   document.querySelectorAll("[data-pill]").forEach(b=>b.onclick=()=>{activePill=b.dataset.pill;renderPills();renderJobs();});
+}
+function renderCompanyFilter(){
+  const counts={}; JOBS.forEach(j=>counts[j.company]=(counts[j.company]||0)+1);
+  const q=($("#companySearch").value||"").trim().toLowerCase();
+  const sorted=[...PLATFORMS].sort((a,b)=>(a.priority||999)-(b.priority||999));
+  $("#companyCount").textContent=`${sorted.length} companies`;
+  const shown=sorted.filter(p=>(p.platform_name||"").toLowerCase().includes(q));
+  $("#companyChips").innerHTML=shown.length?shown.map(p=>{
+    const name=p.platform_name, n=counts[name]||0;
+    const sel=activePill==="company:"+name;
+    return `<button class="company-chip ${sel?"active":""}" data-company="${esc(name)}" type="button">${esc(name)}<span class="cc-count">${n}</span></button>`;
+  }).join(""):`<span style="color:var(--muted);font-size:14px">No companies match that search.</span>`;
+  document.querySelectorAll("[data-company]").forEach(b=>b.onclick=()=>{
+    const name=b.dataset.company;
+    if(activePill==="company:"+name){ activePill="all"; $("#platformFilter").value=""; }
+    else { activePill="company:"+name; $("#platformFilter").value=name; }
+    renderPills(); renderCompanyFilter(); renderJobs();
+  });
+  $("#clearCompany").style.display=activePill.startsWith("company:")?"":"none";
 }
 function renderPlatforms(){
   const sorted=[...PLATFORMS].sort((a,b)=>(a.priority||999)-(b.priority||999));
@@ -498,13 +537,19 @@ async function load(){
   const plats=[...new Set(JOBS.map(j=>j.company).filter(Boolean))].sort();
   $("#platformFilter").innerHTML=`<option value="">All platforms</option>`+
     plats.map(l=>`<option>${esc(l)}</option>`).join("");
-  renderSortTabs(); renderPills(); renderJobs(); renderPlatforms();
+  renderSortTabs(); renderPills(); renderCompanyFilter(); renderJobs(); renderPlatforms();
 }
 ["search","domainFilter","locationFilter","platformFilter","payFilter","typeFilter"].forEach(id=>
   document.getElementById(id).addEventListener("input",renderJobs));
 document.getElementById("clearFilters").addEventListener("click",()=>{
   ["search","domainFilter","locationFilter","platformFilter","payFilter","typeFilter"].forEach(id=>{document.getElementById(id).value="";});
-  activePill="all"; activeSort="all"; renderSortTabs(); renderPills(); renderJobs();
+  document.getElementById("companySearch").value="";
+  activePill="all"; activeSort="all"; renderSortTabs(); renderPills(); renderCompanyFilter(); renderJobs();
+});
+document.getElementById("companySearch").addEventListener("input",renderCompanyFilter);
+document.getElementById("clearCompany").addEventListener("click",()=>{
+  activePill="all"; document.getElementById("platformFilter").value="";
+  renderPills(); renderCompanyFilter(); renderJobs();
 });
 load();
 </script>

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T19:41:28.020827+00:00",
-  "count": 57,
+  "generated_at": "2026-12-14T20:26:39.915851+00:00",
+  "count": 116,
   "platforms": [
     {
       "platform_name": "Mercor",
@@ -83,6 +83,24 @@
       "status": "Active",
       "link_mode": "general_redirect",
       "active_job_count": 13,
+      "priority": 4,
+      "tier": 1
+    },
+    {
+      "platform_name": "IXO",
+      "slug": "ixo",
+      "careers_url": "https://ixolabs.ai/jobs",
+      "referral_link": "",
+      "apply_url": "https://ixolabs.ai/jobs",
+      "go_url": "/go/ixo",
+      "pay_range": "$15-$300/hr",
+      "categories": [
+        "Generalist",
+        "Legal"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
       "priority": 4,
       "tier": 1
     },
@@ -183,6 +201,23 @@
       "tier": 1
     },
     {
+      "platform_name": "Sovrano AI",
+      "slug": "sovrano-ai",
+      "careers_url": "https://sovrano.ai",
+      "referral_link": "",
+      "apply_url": "https://sovrano.ai",
+      "go_url": "/go/sovrano-ai",
+      "pay_range": "EUR30-EUR150+/hr",
+      "categories": [
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 9,
+      "tier": 1
+    },
+    {
       "platform_name": "AfterQuery",
       "slug": "afterquery",
       "careers_url": "https://www.afterquery.com/careers",
@@ -196,6 +231,23 @@
         "Medical",
         "Legal",
         "Finance"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 10,
+      "tier": 1
+    },
+    {
+      "platform_name": "Hashlist",
+      "slug": "hashlist",
+      "careers_url": "https://dop.hashlist.com",
+      "referral_link": "",
+      "apply_url": "https://dop.hashlist.com",
+      "go_url": "/go/hashlist",
+      "pay_range": "$125-$600 per task",
+      "categories": [
+        "Coding"
       ],
       "status": "Active",
       "link_mode": "direct_ats",
@@ -224,6 +276,23 @@
       "tier": 1
     },
     {
+      "platform_name": "Babel Audio",
+      "slug": "babel-audio",
+      "careers_url": "https://babel.audio",
+      "referral_link": "",
+      "apply_url": "https://babel.audio",
+      "go_url": "/go/babel-audio",
+      "pay_range": "$7-$150/audio hr",
+      "categories": [
+        "Language"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 11,
+      "tier": 1
+    },
+    {
       "platform_name": "Remotasks",
       "slug": "remotasks",
       "careers_url": "https://remotasks.com/careers",
@@ -234,6 +303,23 @@
       "categories": [
         "Generalist",
         "STEM"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 12,
+      "tier": 1
+    },
+    {
+      "platform_name": "Verita AI",
+      "slug": "verita-ai",
+      "careers_url": "https://verita-ai.com/jobs",
+      "referral_link": "",
+      "apply_url": "https://verita-ai.com/jobs",
+      "go_url": "/go/verita-ai",
+      "pay_range": "$30-$150/hr",
+      "categories": [
+        "Generalist"
       ],
       "status": "Active",
       "link_mode": "direct_ats",
@@ -260,6 +346,23 @@
       "tier": 1
     },
     {
+      "platform_name": "Begun",
+      "slug": "begun",
+      "careers_url": "https://begun.com",
+      "referral_link": "",
+      "apply_url": "https://begun.com",
+      "go_url": "/go/begun",
+      "pay_range": "$70-$200/hr",
+      "categories": [
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 13,
+      "tier": 1
+    },
+    {
       "platform_name": "Appen",
       "slug": "appen",
       "careers_url": "https://appen.com/careers",
@@ -274,6 +377,23 @@
       "status": "Active",
       "link_mode": "direct_ats",
       "active_job_count": 2,
+      "priority": 14,
+      "tier": 1
+    },
+    {
+      "platform_name": "Alpheva AI",
+      "slug": "alpheva-ai",
+      "careers_url": "https://alpheva.ai/jobs",
+      "referral_link": "",
+      "apply_url": "https://alpheva.ai/jobs",
+      "go_url": "/go/alpheva-ai",
+      "pay_range": "$90-$300/hr",
+      "categories": [
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
       "priority": 14,
       "tier": 1
     },
@@ -332,6 +452,23 @@
       "tier": 2
     },
     {
+      "platform_name": "Anyone AI",
+      "slug": "anyone-ai",
+      "careers_url": "https://jobs.anyoneai.com",
+      "referral_link": "",
+      "apply_url": "https://jobs.anyoneai.com",
+      "go_url": "/go/anyone-ai",
+      "pay_range": "$7-$150/hr",
+      "categories": [
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 17,
+      "tier": 1
+    },
+    {
       "platform_name": "OneForma",
       "slug": "oneforma",
       "careers_url": "https://jobs.oneforma.com/",
@@ -342,6 +479,23 @@
       "categories": [
         "Language",
         "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 18,
+      "tier": 2
+    },
+    {
+      "platform_name": "Lilt",
+      "slug": "lilt",
+      "careers_url": "https://lilt.com/careers",
+      "referral_link": "",
+      "apply_url": "https://lilt.com/careers",
+      "go_url": "/go/lilt",
+      "pay_range": "$100/hr",
+      "categories": [
+        "Language"
       ],
       "status": "Active",
       "link_mode": "direct_ats",
@@ -365,6 +519,23 @@
       "status": "Active",
       "link_mode": "direct_ats",
       "active_job_count": 9,
+      "priority": 19,
+      "tier": 2
+    },
+    {
+      "platform_name": "Vetto",
+      "slug": "vetto",
+      "careers_url": "https://work.vetto.ai/opportunities",
+      "referral_link": "",
+      "apply_url": "https://work.vetto.ai/opportunities",
+      "go_url": "/go/vetto",
+      "pay_range": "$20-$60 per task",
+      "categories": [
+        "Medical"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
       "priority": 19,
       "tier": 2
     },
@@ -404,6 +575,23 @@
       "tier": 2
     },
     {
+      "platform_name": "HUMXN",
+      "slug": "humxn",
+      "careers_url": "https://humxn.io/opportunities",
+      "referral_link": "",
+      "apply_url": "https://humxn.io/opportunities",
+      "go_url": "/go/humxn",
+      "pay_range": "$40-$300/hr",
+      "categories": [
+        "Medical"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 21,
+      "tier": 2
+    },
+    {
       "platform_name": "CloudFactory",
       "slug": "cloudfactory",
       "careers_url": "https://cloudfactory.com/careers",
@@ -413,6 +601,24 @@
       "pay_range": "",
       "categories": [
         "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 22,
+      "tier": 2
+    },
+    {
+      "platform_name": "AuraOne",
+      "slug": "auraone",
+      "careers_url": "https://auraone.ai/public/ai-labs/jobs?page=249",
+      "referral_link": "",
+      "apply_url": "https://auraone.ai/public/ai-labs/jobs?page=249",
+      "go_url": "/go/auraone",
+      "pay_range": "$19-$200/hr",
+      "categories": [
+        "Medical",
+        "STEM"
       ],
       "status": "Active",
       "link_mode": "direct_ats",
@@ -431,6 +637,25 @@
       "categories": [
         "Generalist",
         "STEM"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 23,
+      "tier": 2
+    },
+    {
+      "platform_name": "Jwuma",
+      "slug": "jwuma",
+      "careers_url": "https://platform.corpshore.ai/",
+      "referral_link": "",
+      "apply_url": "https://platform.corpshore.ai/",
+      "go_url": "/go/jwuma",
+      "pay_range": "$20-$40/hr",
+      "categories": [
+        "Medical",
+        "Legal",
+        "Coding"
       ],
       "status": "Active",
       "link_mode": "direct_ats",
@@ -477,6 +702,25 @@
       "tier": 2
     },
     {
+      "platform_name": "Aligned Labs",
+      "slug": "aligned-labs",
+      "careers_url": "https://alignedhq.ai/opportunities",
+      "referral_link": "",
+      "apply_url": "https://alignedhq.ai/opportunities",
+      "go_url": "/go/aligned-labs",
+      "pay_range": "$60-$150/hr",
+      "categories": [
+        "Math",
+        "Coding",
+        "STEM"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 25,
+      "tier": 2
+    },
+    {
       "platform_name": "Datacurve",
       "slug": "datacurve",
       "careers_url": "https://datacurve.ai/",
@@ -486,6 +730,24 @@
       "pay_range": "",
       "categories": [
         "Coding"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 26,
+      "tier": 2
+    },
+    {
+      "platform_name": "Julius AI",
+      "slug": "julius-ai",
+      "careers_url": "https://julius.ai/home/ai-training-jobs",
+      "referral_link": "",
+      "apply_url": "https://julius.ai/home/ai-training-jobs",
+      "go_url": "/go/julius-ai",
+      "pay_range": "$200/hr",
+      "categories": [
+        "Finance",
+        "STEM"
       ],
       "status": "Active",
       "link_mode": "direct_ats",
@@ -531,6 +793,23 @@
       "tier": 2
     },
     {
+      "platform_name": "Perit AI",
+      "slug": "perit-ai",
+      "careers_url": "https://perit.ai/careers",
+      "referral_link": "",
+      "apply_url": "https://perit.ai/careers",
+      "go_url": "/go/perit-ai",
+      "pay_range": "$20-$28/audio hr",
+      "categories": [
+        "Language"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 28,
+      "tier": 2
+    },
+    {
       "platform_name": "Uber AI",
       "slug": "uber-ai",
       "careers_url": "https://www.uber.com/us/en/ai-solutions/onboarding-tips/",
@@ -549,6 +828,23 @@
       "tier": 2
     },
     {
+      "platform_name": "YPAI",
+      "slug": "ypai",
+      "careers_url": "https://freelancer.ypai.ai/jobs",
+      "referral_link": "",
+      "apply_url": "https://freelancer.ypai.ai/jobs",
+      "go_url": "/go/ypai",
+      "pay_range": "$16-$40/hr",
+      "categories": [
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 29,
+      "tier": 2
+    },
+    {
       "platform_name": "Defined.ai",
       "slug": "defined-ai",
       "careers_url": "https://www.neevo.ai",
@@ -558,6 +854,23 @@
       "pay_range": "",
       "categories": [
         "Language",
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 30,
+      "tier": 2
+    },
+    {
+      "platform_name": "Askable Labs",
+      "slug": "askable-labs",
+      "careers_url": "https://labs.askable.com",
+      "referral_link": "",
+      "apply_url": "https://labs.askable.com",
+      "go_url": "/go/askable-labs",
+      "pay_range": "$95-$480/hr",
+      "categories": [
         "Generalist"
       ],
       "status": "Active",
@@ -621,6 +934,23 @@
       "tier": 2
     },
     {
+      "platform_name": "METR",
+      "slug": "metr",
+      "careers_url": "https://metr.org/careers",
+      "referral_link": "",
+      "apply_url": "https://metr.org/careers",
+      "go_url": "/go/metr",
+      "pay_range": "$150-$300/hr",
+      "categories": [
+        "Coding"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 33,
+      "tier": 2
+    },
+    {
       "platform_name": "Pareto AI",
       "slug": "pareto-ai",
       "careers_url": "https://pareto.ai/",
@@ -631,6 +961,23 @@
       "categories": [
         "STEM",
         "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 34,
+      "tier": 2
+    },
+    {
+      "platform_name": "GoTranscript",
+      "slug": "gotranscript",
+      "careers_url": "https://gotranscript.com/",
+      "referral_link": "",
+      "apply_url": "https://gotranscript.com/",
+      "go_url": "/go/gotranscript",
+      "pay_range": "$0.65-$1.75/audio min",
+      "categories": [
+        "Language"
       ],
       "status": "Active",
       "link_mode": "direct_ats",
@@ -657,6 +1004,23 @@
       "tier": 2
     },
     {
+      "platform_name": "HALO by Arise",
+      "slug": "halo-by-arise",
+      "careers_url": "https://signup.ariseworkfromhome.com/halo",
+      "referral_link": "",
+      "apply_url": "https://signup.ariseworkfromhome.com/halo",
+      "go_url": "/go/halo-by-arise",
+      "pay_range": "$14-$50/hr",
+      "categories": [
+        "Coding"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 35,
+      "tier": 2
+    },
+    {
       "platform_name": "Perle",
       "slug": "perle",
       "careers_url": "https://perle.ai/",
@@ -667,6 +1031,24 @@
       "categories": [
         "STEM",
         "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 36,
+      "tier": 2
+    },
+    {
+      "platform_name": "Volga Partners",
+      "slug": "volga-partners",
+      "careers_url": "https://volgapartners.com",
+      "referral_link": "",
+      "apply_url": "https://volgapartners.com",
+      "go_url": "/go/volga-partners",
+      "pay_range": "$7-$18/hr",
+      "categories": [
+        "Language",
+        "STEM"
       ],
       "status": "Active",
       "link_mode": "direct_ats",
@@ -688,7 +1070,24 @@
       ],
       "status": "Active",
       "link_mode": "direct_ats",
-      "active_job_count": 6,
+      "active_job_count": 7,
+      "priority": 37,
+      "tier": 2
+    },
+    {
+      "platform_name": "xAI",
+      "slug": "xai",
+      "careers_url": "https://x.ai/careers",
+      "referral_link": "",
+      "apply_url": "https://x.ai/careers",
+      "go_url": "/go/xai",
+      "pay_range": "$35-$100/hr",
+      "categories": [
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
       "priority": 37,
       "tier": 2
     },
@@ -711,6 +1110,24 @@
       "tier": 2
     },
     {
+      "platform_name": "Toptal ExpertCrowd",
+      "slug": "toptal-expertcrowd",
+      "careers_url": "https://www.toptal.com/expertcrowd",
+      "referral_link": "",
+      "apply_url": "https://www.toptal.com/expertcrowd",
+      "go_url": "/go/toptal-expertcrowd",
+      "pay_range": "",
+      "categories": [
+        "Generalist",
+        "STEM"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 38,
+      "tier": 2
+    },
+    {
       "platform_name": "Macgence",
       "slug": "macgence",
       "careers_url": "https://macgence.com/",
@@ -721,6 +1138,25 @@
       "categories": [
         "Generalist",
         "Language"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 39,
+      "tier": 2
+    },
+    {
+      "platform_name": "Grayder",
+      "slug": "grayder",
+      "careers_url": "https://grayder.ai",
+      "referral_link": "",
+      "apply_url": "https://grayder.ai",
+      "go_url": "/go/grayder",
+      "pay_range": "$10-$120/hr",
+      "categories": [
+        "Medical",
+        "Language",
+        "STEM"
       ],
       "status": "Active",
       "link_mode": "direct_ats",
@@ -748,6 +1184,23 @@
       "tier": 2
     },
     {
+      "platform_name": "TranscribeMe",
+      "slug": "transcribeme",
+      "careers_url": "https://transcribeme.com/",
+      "referral_link": "",
+      "apply_url": "https://transcribeme.com/",
+      "go_url": "/go/transcribeme",
+      "pay_range": "$15-$22/audio hr",
+      "categories": [
+        "Language"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 40,
+      "tier": 2
+    },
+    {
       "platform_name": "Centaur Labs",
       "slug": "centaur-labs",
       "careers_url": "https://www.diagnosus.com",
@@ -763,6 +1216,23 @@
       "active_job_count": 1,
       "priority": 41,
       "tier": 3
+    },
+    {
+      "platform_name": "ElevenLabs",
+      "slug": "elevenlabs",
+      "careers_url": "https://elevenlabs.io/careers",
+      "referral_link": "",
+      "apply_url": "https://elevenlabs.io/careers",
+      "go_url": "/go/elevenlabs",
+      "pay_range": "$11/hr",
+      "categories": [
+        "Language"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 41,
+      "tier": 2
     },
     {
       "platform_name": "Data Force",
@@ -781,6 +1251,23 @@
       "active_job_count": 1,
       "priority": 42,
       "tier": 3
+    },
+    {
+      "platform_name": "Visora",
+      "slug": "visora",
+      "careers_url": "https://visora.com/",
+      "referral_link": "",
+      "apply_url": "https://visora.com/",
+      "go_url": "/go/visora",
+      "pay_range": "$3-$20/hr",
+      "categories": [
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 42,
+      "tier": 2
     },
     {
       "platform_name": "Teemwork",
@@ -818,6 +1305,23 @@
       "tier": 3
     },
     {
+      "platform_name": "Gengo",
+      "slug": "gengo",
+      "careers_url": "https://gengo.ai/",
+      "referral_link": "",
+      "apply_url": "https://gengo.ai/",
+      "go_url": "/go/gengo",
+      "pay_range": "$0.03-$0.12/word",
+      "categories": [
+        "Language"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 44,
+      "tier": 2
+    },
+    {
       "platform_name": "Datatang",
       "slug": "datatang",
       "careers_url": "https://datatang.com/",
@@ -834,6 +1338,23 @@
       "active_job_count": 1,
       "priority": 45,
       "tier": 3
+    },
+    {
+      "platform_name": "Globik AI",
+      "slug": "globik-ai",
+      "careers_url": "https://workforce.globik.ai/",
+      "referral_link": "",
+      "apply_url": "https://workforce.globik.ai/",
+      "go_url": "/go/globik-ai",
+      "pay_range": "$8-$30 per task",
+      "categories": [
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 45,
+      "tier": 2
     },
     {
       "platform_name": "DataOcean AI",
@@ -870,6 +1391,23 @@
       "active_job_count": 1,
       "priority": 47,
       "tier": 3
+    },
+    {
+      "platform_name": "Annote",
+      "slug": "annote",
+      "careers_url": "https://asr.annoteapp.com/about",
+      "referral_link": "",
+      "apply_url": "https://asr.annoteapp.com/about",
+      "go_url": "/go/annote",
+      "pay_range": "$5.40/hr",
+      "categories": [
+        "Language"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 47,
+      "tier": 2
     },
     {
       "platform_name": "Quantanite",
@@ -994,6 +1532,23 @@
       "tier": 3
     },
     {
+      "platform_name": "Cohere",
+      "slug": "cohere",
+      "careers_url": "https://cohere.com/careers",
+      "referral_link": "",
+      "apply_url": "https://cohere.com/careers",
+      "go_url": "/go/cohere",
+      "pay_range": "CA$30-45/hr",
+      "categories": [
+        "STEM"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 54,
+      "tier": 3
+    },
+    {
       "platform_name": "AyaData",
       "slug": "ayadata",
       "careers_url": "https://www.ayadata.ai/career/",
@@ -1003,6 +1558,23 @@
       "pay_range": "",
       "categories": [
         "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 55,
+      "tier": 3
+    },
+    {
+      "platform_name": "Smallest AI",
+      "slug": "smallest-ai",
+      "careers_url": "https://contributor.smallest.ai",
+      "referral_link": "",
+      "apply_url": "https://contributor.smallest.ai",
+      "go_url": "/go/smallest-ai",
+      "pay_range": "",
+      "categories": [
+        "Language"
       ],
       "status": "Active",
       "link_mode": "direct_ats",
@@ -1021,6 +1593,23 @@
       "categories": [
         "Generalist",
         "STEM"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 56,
+      "tier": 3
+    },
+    {
+      "platform_name": "Rev",
+      "slug": "rev",
+      "careers_url": "https://rev.ai/careers",
+      "referral_link": "",
+      "apply_url": "https://rev.ai/careers",
+      "go_url": "/go/rev",
+      "pay_range": "$0.40-$1.10/audio min",
+      "categories": [
+        "Language"
       ],
       "status": "Active",
       "link_mode": "direct_ats",
@@ -1049,6 +1638,440 @@
       "active_job_count": 1,
       "priority": 57,
       "tier": 2
+    },
+    {
+      "platform_name": "Unbabel",
+      "slug": "unbabel",
+      "careers_url": "https://unbabel.com/",
+      "referral_link": "",
+      "apply_url": "https://unbabel.com/",
+      "go_url": "/go/unbabel",
+      "pay_range": "$8-$18/hr",
+      "categories": [
+        "Language",
+        "Writing"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 60,
+      "tier": 3
+    },
+    {
+      "platform_name": "CrowdSurf",
+      "slug": "crowdsurf",
+      "careers_url": "https://crowdsurfwork.com/",
+      "referral_link": "",
+      "apply_url": "https://crowdsurfwork.com/",
+      "go_url": "/go/crowdsurf",
+      "pay_range": "$0.03-$0.20/media min",
+      "categories": [
+        "Language"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 61,
+      "tier": 3
+    },
+    {
+      "platform_name": "Anthropic",
+      "slug": "anthropic",
+      "careers_url": "https://anthropic.com/careers",
+      "referral_link": "",
+      "apply_url": "https://anthropic.com/careers",
+      "go_url": "/go/anthropic",
+      "pay_range": "$80-$280/hr",
+      "categories": [
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 62,
+      "tier": 3
+    },
+    {
+      "platform_name": "Murf AI",
+      "slug": "murf-ai",
+      "careers_url": "https://murf.ai/partner-with-us/voice-actors",
+      "referral_link": "",
+      "apply_url": "https://murf.ai/partner-with-us/voice-actors",
+      "go_url": "/go/murf-ai",
+      "pay_range": "$10-$100/week",
+      "categories": [
+        "Language"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 72,
+      "tier": 3
+    },
+    {
+      "platform_name": "DeepL",
+      "slug": "deepl",
+      "careers_url": "https://deepl.com/jobs",
+      "referral_link": "",
+      "apply_url": "https://deepl.com/jobs",
+      "go_url": "/go/deepl",
+      "pay_range": "",
+      "categories": [
+        "Language",
+        "Coding",
+        "Writing"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 73,
+      "tier": 3
+    },
+    {
+      "platform_name": "Acolad",
+      "slug": "acolad",
+      "careers_url": "https://www.acolad.com/",
+      "referral_link": "",
+      "apply_url": "https://www.acolad.com/",
+      "go_url": "/go/acolad",
+      "pay_range": "",
+      "categories": [
+        "Language",
+        "Writing"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 74,
+      "tier": 3
+    },
+    {
+      "platform_name": "Argos Multilingual",
+      "slug": "argos-multilingual",
+      "careers_url": "https://argosmultilingual.com/careers",
+      "referral_link": "",
+      "apply_url": "https://argosmultilingual.com/careers",
+      "go_url": "/go/argos-multilingual",
+      "pay_range": "",
+      "categories": [
+        "Language"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 76,
+      "tier": 3
+    },
+    {
+      "platform_name": "Hippocratic AI",
+      "slug": "hippocratic-ai",
+      "careers_url": "https://hippocraticai.com/",
+      "referral_link": "",
+      "apply_url": "https://hippocraticai.com/",
+      "go_url": "/go/hippocratic-ai",
+      "pay_range": "",
+      "categories": [
+        "Medical",
+        "STEM"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 77,
+      "tier": 3
+    },
+    {
+      "platform_name": "Patronus AI",
+      "slug": "patronus-ai",
+      "careers_url": "https://www.patronus.ai/careers/expert-finance",
+      "referral_link": "",
+      "apply_url": "https://www.patronus.ai/careers/expert-finance",
+      "go_url": "/go/patronus-ai",
+      "pay_range": "$50-$150/hr",
+      "categories": [
+        "Coding",
+        "STEM"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 78,
+      "tier": 3
+    },
+    {
+      "platform_name": "CNTXT AI",
+      "slug": "cntxt-ai",
+      "careers_url": "https://cntxt.tech/careers",
+      "referral_link": "",
+      "apply_url": "https://cntxt.tech/careers",
+      "go_url": "/go/cntxt-ai",
+      "pay_range": "",
+      "categories": [
+        "Medical",
+        "Finance",
+        "Coding"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 81,
+      "tier": 3
+    },
+    {
+      "platform_name": "DATAmundi",
+      "slug": "datamundi",
+      "careers_url": "https://datamundi.ai",
+      "referral_link": "",
+      "apply_url": "https://datamundi.ai",
+      "go_url": "/go/datamundi",
+      "pay_range": "$60-$80/hr",
+      "categories": [
+        "Language"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 82,
+      "tier": 3
+    },
+    {
+      "platform_name": "Claru",
+      "slug": "claru",
+      "careers_url": "https://claru.ai",
+      "referral_link": "",
+      "apply_url": "https://claru.ai",
+      "go_url": "/go/claru",
+      "pay_range": "$15-$100/hr",
+      "categories": [
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 83,
+      "tier": 3
+    },
+    {
+      "platform_name": "Rise Data Labs",
+      "slug": "rise-data-labs",
+      "careers_url": "https://experts.risedatalabs.com/",
+      "referral_link": "",
+      "apply_url": "https://experts.risedatalabs.com/",
+      "go_url": "/go/rise-data-labs",
+      "pay_range": "$30-$130/hr",
+      "categories": [
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 84,
+      "tier": 3
+    },
+    {
+      "platform_name": "WellSaid Labs",
+      "slug": "wellsaid-labs",
+      "careers_url": "https://wellsaidlabs.com/",
+      "referral_link": "",
+      "apply_url": "https://wellsaidlabs.com/",
+      "go_url": "/go/wellsaid-labs",
+      "pay_range": "",
+      "categories": [
+        "Language"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 85,
+      "tier": 3
+    },
+    {
+      "platform_name": "Label Your Data",
+      "slug": "label-your-data",
+      "careers_url": "https://labelyourdata.com/",
+      "referral_link": "",
+      "apply_url": "https://labelyourdata.com/",
+      "go_url": "/go/label-your-data",
+      "pay_range": "",
+      "categories": [
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 86,
+      "tier": 3
+    },
+    {
+      "platform_name": "Lionbridge AI",
+      "slug": "lionbridge-ai",
+      "careers_url": "https://careers.lionbridge.com",
+      "referral_link": "",
+      "apply_url": "https://careers.lionbridge.com",
+      "go_url": "/go/lionbridge-ai",
+      "pay_range": "$9-$17/hr",
+      "categories": [
+        "Language"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 88,
+      "tier": 3
+    },
+    {
+      "platform_name": "Respeecher",
+      "slug": "respeecher",
+      "careers_url": "https://www.respeecher.com/voice-donors",
+      "referral_link": "",
+      "apply_url": "https://www.respeecher.com/voice-donors",
+      "go_url": "/go/respeecher",
+      "pay_range": "",
+      "categories": [
+        "Language"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 89,
+      "tier": 3
+    },
+    {
+      "platform_name": "Far AI",
+      "slug": "far-ai",
+      "careers_url": "https://far.ai",
+      "referral_link": "",
+      "apply_url": "https://far.ai",
+      "go_url": "/go/far-ai",
+      "pay_range": "$40-$60/hr",
+      "categories": [
+        "STEM"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 93,
+      "tier": 3
+    },
+    {
+      "platform_name": "Pasiflora AI",
+      "slug": "pasiflora-ai",
+      "careers_url": "https://www.pasifloraai.com",
+      "referral_link": "",
+      "apply_url": "https://www.pasifloraai.com",
+      "go_url": "/go/pasiflora-ai",
+      "pay_range": "$35-$250/hr",
+      "categories": [
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 94,
+      "tier": 3
+    },
+    {
+      "platform_name": "Populii",
+      "slug": "populii",
+      "careers_url": "https://app.populii.ai/signup",
+      "referral_link": "",
+      "apply_url": "https://app.populii.ai/signup",
+      "go_url": "/go/populii",
+      "pay_range": "",
+      "categories": [
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 95,
+      "tier": 3
+    },
+    {
+      "platform_name": "GLG Frontier",
+      "slug": "glg-frontier",
+      "careers_url": "https://frontier.glg.com",
+      "referral_link": "",
+      "apply_url": "https://frontier.glg.com",
+      "go_url": "/go/glg-frontier",
+      "pay_range": "$75-$500/hr",
+      "categories": [
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 96,
+      "tier": 3
+    },
+    {
+      "platform_name": "AI4Bharat",
+      "slug": "ai4bharat",
+      "careers_url": "https://ai-4-bharat-website-new.vercel.app/",
+      "referral_link": "",
+      "apply_url": "https://ai-4-bharat-website-new.vercel.app/",
+      "go_url": "/go/ai4bharat",
+      "pay_range": "",
+      "categories": [
+        "Language"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 97,
+      "tier": 3
+    },
+    {
+      "platform_name": "Keywords Studios",
+      "slug": "keywords-studios",
+      "careers_url": "https://www.keywordsstudios.com",
+      "referral_link": "",
+      "apply_url": "https://www.keywordsstudios.com",
+      "go_url": "/go/keywords-studios",
+      "pay_range": "$24-$27/hr",
+      "categories": [
+        "Writing",
+        "STEM"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 98,
+      "tier": 3
+    },
+    {
+      "platform_name": "Cognizant",
+      "slug": "cognizant",
+      "careers_url": "https://careers.cognizant.com/",
+      "referral_link": "",
+      "apply_url": "https://careers.cognizant.com/",
+      "go_url": "/go/cognizant",
+      "pay_range": "",
+      "categories": [
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 99,
+      "tier": 3
+    },
+    {
+      "platform_name": "Hive Micro",
+      "slug": "hive-micro",
+      "careers_url": "https://hivemicro.com",
+      "referral_link": "",
+      "apply_url": "https://hivemicro.com",
+      "go_url": "/go/hive-micro",
+      "pay_range": "$0.80-$3.50/hr",
+      "categories": [
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 1,
+      "priority": 100,
+      "tier": 3
     }
   ]
 }
