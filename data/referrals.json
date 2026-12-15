@@ -406,24 +406,6 @@
   "tier": 2
  },
  {
-  "ats_slug": "terac",
-  "ats_type": "ashby",
-  "careers_url": "https://www.terac.com/careers",
-  "categories": [
-   "Coding",
-   "STEM",
-   "Finance",
-   "Generalist"
-  ],
-  "link_mode": "direct_ats",
-  "pay_range": "",
-  "platform_name": "Terac",
-  "referral_link": "",
-  "status": "Active",
-  "priority": 25,
-  "tier": 2
- },
- {
   "ats_slug": "",
   "ats_type": "none",
   "careers_url": "https://datacurve.ai/",

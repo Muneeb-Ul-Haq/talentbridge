@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-12-14T20:26:39.915851+00:00",
-  "count": 116,
+  "count": 115,
   "platforms": [
     {
       "platform_name": "Mercor",
@@ -679,26 +679,6 @@
       "link_mode": "direct_ats",
       "active_job_count": 2,
       "priority": 24,
-      "tier": 2
-    },
-    {
-      "platform_name": "Terac",
-      "slug": "terac",
-      "careers_url": "https://www.terac.com/careers",
-      "referral_link": "",
-      "apply_url": "https://www.terac.com/careers",
-      "go_url": "/go/terac",
-      "pay_range": "",
-      "categories": [
-        "Coding",
-        "STEM",
-        "Finance",
-        "Generalist"
-      ],
-      "status": "Active",
-      "link_mode": "direct_ats",
-      "active_job_count": 7,
-      "priority": 25,
       "tier": 2
     },
     {
