@@ -75,6 +75,24 @@ nav a.active{color:var(--ink);font-weight:600;border-bottom:2px solid var(--acce
   .stat+.stat{padding-left:0}
   .stat:nth-child(even){padding-left:16px}
 }
+
+/* ---------- top company tiles ---------- */
+.tiles-head{margin:36px 0 0}
+.tiles-head h2{font-size:24px;letter-spacing:-.02em;font-weight:700}
+.tiles-head p{color:var(--muted);font-size:14px;margin-top:4px}
+.company-tiles{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px}
+@media(max-width:1023px){.company-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.company-tiles{grid-template-columns:minmax(0,1fr)}}
+.ctile{border:1px solid var(--border);border-radius:12px;padding:18px 20px;background:#fff;cursor:pointer;text-align:left;display:flex;flex-direction:column;gap:4px;font-family:inherit;min-height:44px}
+.ctile:hover{border-color:#9CA3AF}
+.ctile.active{background:var(--accent-soft);border-color:var(--accent)}
+.ctile-rank{font-family:"JetBrains Mono",monospace;font-size:12px;font-weight:600;color:var(--accent);letter-spacing:.08em}
+.ctile-name{font-size:17px;font-weight:600;line-height:1.35}
+.ctile-pay{font-size:15px;font-weight:700;letter-spacing:-.01em}
+.ctile-meta{color:var(--muted);font-size:13px}
+.company-jobs-bar{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;border:1px solid var(--border);border-radius:12px;padding:14px 18px;margin:28px 0 0;background:var(--surface)}
+.company-jobs-bar p{font-weight:600;font-size:15px}
+
 /* ---------- search & filters ---------- */
 .searchbar{display:flex;gap:10px;margin:28px 0 0}
 .searchbar input{flex:1;min-width:0;padding:0 18px;height:56px;border:1px solid var(--border-strong);border-radius:12px;font-size:16px;font-family:inherit;box-shadow:0 4px 24px rgba(15,23,42,.08)}
@@ -261,6 +279,8 @@ footer a:hover{color:var(--ink);text-decoration:underline}
       <div class="stat"><b id="statUpdated">–</b><span>last updated</span></div>
     </div>
   </div>
+  <div class="tiles-head"><h2>Top companies — ranked best first</h2><p>Tap a company to see only its roles.</p></div>
+  <div class="company-tiles" id="companyTiles" role="list"></div>
   <div class="searchbar">
     <input id="search" type="search" placeholder="Search roles, companies, skills" aria-label="Search jobs">
     <select id="domainFilter" aria-label="Skill or domain">
@@ -291,6 +311,10 @@ footer a:hover{color:var(--ink);text-decoration:underline}
     <input id="companySearch" type="search" placeholder="Search companies…" aria-label="Search companies">
     <div class="company-chips" id="companyChips"></div>
     <button class="btn btn-ghost btn-sm" id="clearCompany" type="button">Clear company</button>
+  </div>
+  <div class="company-jobs-bar" id="companyJobsBar" hidden>
+    <p id="companyJobsTitle"></p>
+    <button class="btn btn-ghost btn-sm" id="clearCompanyTile" type="button">← All companies</button>
   </div>
   <div class="list-head"><h2>All roles</h2></div>
   <div class="sorttabs" id="sortTabs"></div>
@@ -428,6 +452,8 @@ const CONTACT_EMAIL = "hello@example.com";
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 let JOBS=[], PLATFORMS=[], activePill="all", activeSort="all", currentPage=1;
+const TOP_TILES = [{"rank": 1, "name": "Micro1", "jobCompany": "micro1", "pay": "$20–$120+/hr", "india": "Yes", "roles": 13}, {"rank": 2, "name": "Mercor", "jobCompany": "Mercor", "pay": "$25–$250+/hr", "india": "Yes", "roles": 51}, {"rank": 3, "name": "DataAnnotation", "jobCompany": "DataAnnotation", "pay": "$25–$150+/hr", "india": "Role-dependent", "roles": 1}, {"rank": 4, "name": "Turing AI Trainer", "jobCompany": "Turing", "pay": "Median ~$40/hr", "india": "Yes", "roles": 147}, {"rank": 5, "name": "SME Careers", "jobCompany": "SME Careers", "pay": "$2.50–$150/hr", "india": "Yes", "roles": 1}, {"rank": 6, "name": "AfterQuery", "jobCompany": "AfterQuery", "pay": "$30–$160/hr", "india": "Yes", "roles": 1}, {"rank": 7, "name": "Handshake", "jobCompany": "Handshake", "pay": "$40–$125/hr", "india": "Invite-only", "roles": 4}, {"rank": 8, "name": "Sovrano AI", "jobCompany": "Sovrano AI", "pay": "€30–€150+/hr", "india": "Unclear", "roles": 1}, {"rank": 9, "name": "Babel Audio", "jobCompany": "Babel Audio", "pay": "$7–$150 per audio hour", "india": "Yes", "roles": 1}, {"rank": 10, "name": "Verita AI", "jobCompany": "Verita AI", "pay": "$30–$150/hr", "india": "Yes", "roles": 1}, {"rank": 11, "name": "Alpheva AI", "jobCompany": "Alpheva AI", "pay": "Median $150/hr", "india": "Unclear", "roles": 1}, {"rank": 12, "name": "Begun (ex-Ethos AI)", "jobCompany": "Begun", "pay": "$70–$100/hr", "india": "Yes", "roles": 1}, {"rank": 13, "name": "Outlier", "jobCompany": "Outlier", "pay": "$15–$55/hr", "india": "Yes", "roles": 1}, {"rank": 14, "name": "Alignerr", "jobCompany": "Alignerr", "pay": "$20–$150/hr", "india": "Unclear", "roles": 1}, {"rank": 15, "name": "Anyone AI", "jobCompany": "Anyone AI", "pay": "$7–$150/hr", "india": "Role-dependent", "roles": 1}, {"rank": 16, "name": "Mindrift", "jobCompany": "Mindrift", "pay": "$15–$100+/hr", "india": "Yes", "roles": 1}, {"rank": 17, "name": "xAI", "jobCompany": "xAI", "pay": "$35–$100/hr", "india": "Partial", "roles": 1}, {"rank": 18, "name": "Surge AI", "jobCompany": "Surge AI", "pay": "$25–$150+/hr", "india": "Role-dependent", "roles": 2}, {"rank": 19, "name": "Scale AI", "jobCompany": "Scale AI", "pay": "Pay via Outlier", "india": "Via Outlier", "roles": 1}, {"rank": 20, "name": "Welo Data", "jobCompany": "Welo Data", "pay": "India $2.40–$4.20/hr", "india": "Yes", "roles": 343}, {"rank": 21, "name": "RWS TrainAI", "jobCompany": "RWS TrainAI", "pay": "Set per project", "india": "Role-dependent", "roles": 87}, {"rank": 22, "name": "Innodata", "jobCompany": "Innodata", "pay": "Not verified", "india": "Unclear", "roles": 9}, {"rank": 23, "name": "HumanSignal", "jobCompany": "HumanSignal", "pay": "~$19/hr", "india": "Unclear", "roles": 7}, {"rank": 24, "name": "Appen", "jobCompany": "Appen", "pay": "Varies by project", "india": "Unclear", "roles": 2}, {"rank": 25, "name": "Snorkel AI", "jobCompany": "Snorkel AI", "pay": "Not verified", "india": "Unclear", "roles": 2}, {"rank": 26, "name": "Karya", "jobCompany": "Karya", "pay": "Not verified", "india": "Unclear", "roles": 2}, {"rank": 27, "name": "Remotasks", "jobCompany": "Remotasks", "pay": "Up to ~$17/hr", "india": "Limited", "roles": 1}, {"rank": 28, "name": "TELUS Digital", "jobCompany": "TELUS Digital", "pay": "India ~$3.50/hr", "india": "Yes", "roles": 1}, {"rank": 29, "name": "Clickworker", "jobCompany": "Clickworker", "pay": "Microtask pay", "india": "Not published", "roles": 1}, {"rank": 30, "name": "OneForma", "jobCompany": "OneForma", "pay": "$3–$12/hr", "india": "Yes", "roles": 1}, {"rank": 31, "name": "iMerit", "jobCompany": "iMerit", "pay": "$2.50–$40/hr", "india": "Yes", "roles": 1}, {"rank": 32, "name": "Sama", "jobCompany": "Sama", "pay": "On-site salary", "india": "Yes (on-site)", "roles": 1}, {"rank": 33, "name": "CloudFactory", "jobCompany": "CloudFactory", "pay": "Not verified", "india": "Unclear", "roles": 1}, {"rank": 34, "name": "Meridial", "jobCompany": "Meridial", "pay": "Median $20/hr", "india": "Yes", "roles": 1}, {"rank": 35, "name": "Invisible Technologies", "jobCompany": "Invisible Technologies", "pay": "Median $20/hr", "india": "Yes", "roles": 1}, {"rank": 36, "name": "Datacurve", "jobCompany": "Datacurve", "pay": "Not verified", "india": "Unclear", "roles": 1}, {"rank": 37, "name": "Deccan AI", "jobCompany": "Deccan AI", "pay": "Not verified", "india": "Unclear", "roles": 1}, {"rank": 38, "name": "Defined.ai", "jobCompany": "Defined.ai", "pay": "Not verified", "india": "Unclear", "roles": 1}, {"rank": 39, "name": "Peroptyx", "jobCompany": "Peroptyx", "pay": "Not verified", "india": "Unclear", "roles": 1}, {"rank": 40, "name": "RaterLabs", "jobCompany": "RaterLabs", "pay": "Not verified", "india": "Unclear", "roles": 1}, {"rank": 41, "name": "Shaip", "jobCompany": "Shaip", "pay": "$10–$35 per task", "india": "Yes", "roles": 1}, {"rank": 42, "name": "Pareto AI", "jobCompany": "Pareto AI", "pay": "Not verified", "india": "Unclear", "roles": 1}];
+
 const isNew = j => j.badge==="New" || (j.created_at && (Date.now()-new Date(j.created_at)) < 7*864e5);
 /* Page size: 5 rows x columns — 15 on desktop (3 cols), 10 on tablet (2 cols), 5 on phone (1 col) */
 function pageSize(){ const w=window.innerWidth; return w>=1024?15 : w>=601?10 : 5; }
@@ -515,6 +541,39 @@ function renderPagination(total, pages){
     document.getElementById("jobList").scrollIntoView({behavior:"smooth",block:"start"});
   }));
 }
+
+function renderTiles(){
+  const el=$("#companyTiles");
+  el.innerHTML=TOP_TILES.map(t=>`<button class="ctile" type="button" role="listitem" data-company="${esc(t.jobCompany)}" data-display="${esc(t.name)}"><span class="ctile-rank">#${t.rank}</span><span class="ctile-name">${esc(t.name)}</span><span class="ctile-pay">${esc(t.pay)}</span><span class="ctile-meta">India: ${esc(t.india)} · ${t.roles} role${t.roles===1?"":"s"}</span></button>`).join("");
+  el.querySelectorAll(".ctile").forEach(b=>b.addEventListener("click",()=>selectCompanyTile(b.dataset.company,b.dataset.display)));
+  syncTileSelection();
+}
+function syncTileSelection(){
+  const bar=$("#companyJobsBar");
+  const selected = activePill.startsWith("company:") ? activePill.slice(8) : "";
+  document.querySelectorAll(".ctile").forEach(b=>b.classList.toggle("active", !!selected && b.dataset.company===selected));
+  if(selected){
+    const tile=TOP_TILES.find(t=>t.jobCompany===selected);
+    const display=tile?tile.name:selected;
+    const n=JOBS.filter(j=>j.company===selected).length;
+    $("#companyJobsTitle").textContent=`Showing jobs at ${display} — ${n} role${n===1?"":"s"}`;
+    bar.hidden=false;
+  } else { bar.hidden=true; }
+}
+function selectCompanyTile(jobCompany, displayName){
+  activePill="company:"+jobCompany;
+  const pf=$("#platformFilter");
+  if([...pf.options].some(o=>o.value===jobCompany)) pf.value=jobCompany; else pf.value="";
+  currentPage=1;
+  renderPills(); renderCompanyFilter(); renderJobs(); syncTileSelection();
+  document.getElementById("companyJobsBar").scrollIntoView({behavior:"smooth",block:"start"});
+}
+function clearCompanyTile(){
+  activePill="all"; $("#platformFilter").value=""; currentPage=1;
+  renderPills(); renderCompanyFilter(); renderJobs(); syncTileSelection();
+  document.getElementById("companyTiles").scrollIntoView({behavior:"smooth",block:"start"});
+}
+
 function renderJobs(){
   const list=filteredJobs();
   const per=pageSize(), pages=Math.max(1,Math.ceil(list.length/per));
@@ -527,6 +586,7 @@ function renderJobs(){
   $("#jobList").innerHTML = pageItems.length ? pageItems.map(jobRow).join("")
     : `<li class="empty">No roles match that filter yet. Try clearing search — new roles land automatically.</li>`;
   renderPagination(list.length, pages);
+  syncTileSelection();
   // Featured: top 3 highest-pay, only on page 1 when no filter/search active
   const plain = !$("#search").value.trim() && !$("#domainFilter").value && !$("#locationFilter").value && !$("#platformFilter").value && !$("#payFilter").value && !$("#typeFilter").value && activeSort==="all" && activePill==="all";
   if(plain && currentPage===1){
@@ -634,7 +694,7 @@ async function load(){
   const plats=[...new Set(JOBS.map(j=>j.company).filter(Boolean))].sort();
   $("#platformFilter").innerHTML=`<option value="">All platforms</option>`+
     plats.map(l=>`<option>${esc(l)}</option>`).join("");
-  renderSortTabs(); renderPills(); renderCompanyFilter(); renderJobs(); renderPlatforms();
+  renderSortTabs(); renderPills(); renderCompanyFilter(); renderTiles(); renderJobs(); renderPlatforms();
 }
 ["search","domainFilter","locationFilter","platformFilter","payFilter","typeFilter"].forEach(id=>
   document.getElementById(id).addEventListener("input",()=>{currentPage=1;renderJobs();}));
@@ -644,6 +704,7 @@ document.getElementById("clearFilters").addEventListener("click",()=>{
   activePill="all"; activeSort="all"; currentPage=1; renderSortTabs(); renderPills(); renderCompanyFilter(); renderJobs();
 });
 document.getElementById("companySearch").addEventListener("input",renderCompanyFilter);
+document.getElementById("clearCompanyTile").addEventListener("click",clearCompanyTile);
 document.getElementById("clearCompany").addEventListener("click",()=>{
   activePill="all"; document.getElementById("platformFilter").value=""; currentPage=1;
   renderPills(); renderCompanyFilter(); renderJobs();
