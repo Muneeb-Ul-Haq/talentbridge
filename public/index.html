@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>TalentBridge — Get hired to train AI</title>
-<meta name="description" content="Remote AI training, RLHF, data annotation and expert roles from the platforms hiring now. Join the talent pool and get matched to roles that fit your skill.">
+<meta name="description" content="Get matched to AI training roles that fit your skill. Join the talent pool and we match you — free for candidates.">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -12,252 +12,79 @@
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 :root{
-  --bg:#fff;--surface:#F7F7F8;--surface-2:#F3F4F6;
-  --ink:#111827;--body:#374151;--muted:#6B7280;--muted-2:#9CA3AF;
+  --bg:#fff;--surface:#F7F7F8;
+  --ink:#111827;--body:#374151;--muted:#6B7280;
   --border:#E5E7EB;--border-strong:#D1D5DB;
-  --accent:#4F46E5;--accent-hover:#4338CA;--accent-soft:#EEF2FF;
-  --success:#067647;--success-soft:#ECFDF3;--gold:#B54708;--gold-soft:#FFFAEB;
+  --accent:#4F46E5;--accent-hover:#4338CA;
 }
 html{scroll-behavior:smooth}
-body{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;font-size:16px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-img{max-width:100%}
+body{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;font-size:16px;-webkit-font-smoothing:antialiased}
 a{color:inherit}
 button{font-family:inherit}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
 .skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;border-radius:0 0 8px 0;z-index:100;text-decoration:none;font-weight:600;font-size:14px}
 .skip-link:focus{left:0}
-.wrap{max-width:1200px;margin:0 auto;padding:0 24px 64px}
-.eyebrow{font-family:"JetBrains Mono",monospace;font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
 /* ---------- header ---------- */
 header{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--border);z-index:20}
-.header-inner{max-width:1200px;margin:0 auto;padding:0 24px;min-height:64px;display:flex;align-items:center;gap:28px;flex-wrap:wrap}
+.header-inner{max-width:1200px;margin:0 auto;padding:0 24px;min-height:64px;display:flex;align-items:center;gap:28px}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;flex-shrink:0}
 .logo img{height:32px;width:auto;display:block}
-nav{display:flex;gap:24px;margin-left:auto;font-size:.95rem}
-nav a{text-decoration:none;color:var(--body);font-weight:500;padding:6px 0}
-nav a:hover{color:var(--ink)}
-nav a.active{color:var(--ink);font-weight:600;border-bottom:2px solid var(--accent)}
-.header-actions{display:flex;align-items:center;gap:18px;flex-shrink:0}
+.header-actions{display:flex;align-items:center;gap:18px;margin-left:auto;flex-shrink:0}
 .signin{font-size:.95rem;font-weight:500;text-decoration:none;color:var(--body)}
 .signin:hover{color:var(--ink)}
 .btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;cursor:pointer;border:1px solid var(--ink);background:var(--ink);color:#fff;padding:10px 20px;border-radius:8px;font-weight:600;font-size:.95rem;min-height:44px;line-height:1.4;white-space:nowrap}
 .btn:hover{background:#1F2937}
-.btn-ghost{background:#fff;color:var(--ink)}
-.btn-ghost:hover{background:var(--surface)}
 .btn-sm{min-height:40px;padding:8px 16px;font-size:.9rem}
-@media(max-width:760px){
-  .header-inner{gap:8px 16px;padding:8px 16px;min-height:0}
-  nav{order:3;flex-basis:100%;margin-left:0;gap:20px;overflow-x:auto;padding:2px 0 8px;-webkit-overflow-scrolling:touch}
-  nav a{white-space:nowrap}
-  .header-actions{margin-left:auto}
-  .header-actions .signin{display:none}
-}
+.btn-lg{min-height:56px;padding:14px 32px;font-size:17px;border-radius:10px}
+/* ---------- layout ---------- */
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px 64px}
+.panel{display:none}
+.panel.active{display:block}
 /* ---------- hero ---------- */
-.hero{padding:56px 0 8px;max-width:760px}
-.hero h1{font-size:44px;line-height:1.1;letter-spacing:-.025em;font-weight:700;margin:14px 0 16px}
-.hero p.sub{color:var(--body);font-size:18px;line-height:1.6}
-.trust-strip{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:28px;padding:14px 0;border-top:1px solid var(--border)}
-.trust-strip span{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:var(--body);font-weight:500}
-.trust-strip svg{flex:none}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--border)}
-.stat{padding:18px 20px 18px 0}
-.stat+.stat{padding-left:20px;border-left:1px solid var(--border)}
-.stat b{display:block;font-size:22px;letter-spacing:-.02em}
-.stat span{color:var(--muted);font-size:13px}
+.hero{padding:96px 0 64px;max-width:720px}
+.hero .eyebrow{font-family:"JetBrains Mono",monospace;font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+.hero h1{font-size:48px;line-height:1.08;letter-spacing:-.025em;font-weight:700;margin:16px 0 18px}
+.hero p.sub{color:var(--body);font-size:18px;line-height:1.6;max-width:560px}
+.hero .btn-lg{margin-top:32px}
+.hero .note{color:var(--muted);font-size:14px;margin-top:16px}
 @media(max-width:600px){
-  .hero{padding-top:40px}
-  .hero h1{font-size:32px}
+  .hero{padding-top:56px}
+  .hero h1{font-size:34px}
   .hero p.sub{font-size:17px}
-  .stats{grid-template-columns:repeat(2,1fr)}
-  .stat{padding:14px 16px 14px 0}
-  .stat:nth-child(even){padding-left:16px;border-left:1px solid var(--border)}
-  .stat:nth-child(n+3){border-top:1px solid var(--border)}
-  .stat+.stat{padding-left:0}
-  .stat:nth-child(even){padding-left:16px}
+  .hero .btn-lg{width:100%}
 }
-
-/* ---------- top company tiles ---------- */
-.tiles-head{margin:36px 0 0}
-.tiles-head h2{font-size:24px;letter-spacing:-.02em;font-weight:700}
-.tiles-head p{color:var(--muted);font-size:14px;margin-top:4px}
-.company-tiles{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px}
-@media(max-width:1023px){.company-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:600px){.company-tiles{grid-template-columns:minmax(0,1fr)}}
-.ctile{border:1px solid var(--border);border-radius:12px;padding:18px 20px;background:#fff;cursor:pointer;text-align:left;display:flex;flex-direction:column;gap:4px;font-family:inherit;min-height:44px}
-.ctile:hover{border-color:#9CA3AF}
-.ctile.active{background:var(--accent-soft);border-color:var(--accent)}
-.ctile-rank{font-family:"JetBrains Mono",monospace;font-size:12px;font-weight:600;color:var(--accent);letter-spacing:.08em}
-.ctile-name{font-size:17px;font-weight:600;line-height:1.35}
-.ctile-pay{font-size:15px;font-weight:700;letter-spacing:-.01em}
-.ctile-meta{color:var(--muted);font-size:13px}
-.lab-tiles{margin-top:16px}
-.ctile.lab{cursor:pointer}
-.lab-badge{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.1em;color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:2px 8px;width:fit-content}
-.ctile.lab .ctile-name{margin-top:2px}
-.ctile.lab .ctile-role{font-size:13px;color:var(--body);line-height:1.45}
-.company-jobs-bar{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;border:1px solid var(--border);border-radius:12px;padding:14px 18px;margin:28px 0 0;background:var(--surface)}
-.company-jobs-bar p{font-weight:600;font-size:15px}
-
-/* ---------- search & filters ---------- */
-.searchbar{display:flex;gap:10px;margin:28px 0 0}
-.searchbar input{flex:1;min-width:0;padding:0 18px;height:56px;border:1px solid var(--border-strong);border-radius:12px;font-size:16px;font-family:inherit;box-shadow:0 4px 24px rgba(15,23,42,.08)}
-.searchbar input:focus{outline:none;border-color:var(--ink);box-shadow:0 4px 24px rgba(15,23,42,.12)}
-.searchbar select{height:56px;padding:0 12px;border:1px solid var(--border-strong);border-radius:10px;font-size:15px;font-family:inherit;background:#fff;color:var(--ink);min-width:0}
-@media(max-width:760px){
-  .searchbar{flex-direction:column}
-  .searchbar select{width:100%}
-}
-.filters-row{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0 0}
-.filters-row select{flex:1 1 160px;min-width:0;height:44px;padding:0 12px;border:1px solid var(--border-strong);border-radius:10px;font-size:14px;font-family:inherit;background:#fff;color:var(--ink)}
-.filters-row .btn{flex:none}
-@media(max-width:600px){
-  .filters-row select{flex:1 1 100%}
-  .filters-row .btn{width:100%}
-}
-/* ---------- sort tabs & pills ---------- */
-.list-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap;margin:40px 0 0}
-.list-head h2{font-size:24px;letter-spacing:-.02em;font-weight:700}
-.sorttabs{display:flex;gap:26px;margin:20px 0 4px;border-bottom:1px solid var(--border);overflow-x:auto;-webkit-overflow-scrolling:touch}
-.sorttabs button{background:none;border:none;border-bottom:2px solid transparent;padding:12px 2px;font-size:15px;font-weight:500;color:var(--muted);cursor:pointer;white-space:nowrap;min-height:44px}
-.sorttabs button:hover{color:var(--ink)}
-.sorttabs button.active{color:var(--ink);font-weight:600;border-bottom-color:var(--ink)}
-.chips{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0 0}
-.chip-btn{cursor:pointer;border:1px solid var(--border);background:#fff;padding:6px 14px;border-radius:999px;font-size:13px;color:var(--body);min-height:36px}
-.chip-btn:hover{border-color:var(--ink)}
-.chip-btn.active{background:var(--ink);color:#fff;border-color:var(--ink)}
-.result-meta{color:var(--muted);font-size:13px;margin:20px 0 0}
-@media(max-width:600px){
-  .chip-btn{min-height:44px;padding:10px 16px}
-}
-/* ---------- company filter ---------- */
-.company-filter{border:1px solid var(--border);border-radius:12px;padding:18px 20px;margin:20px 0 0;background:#fff}
-.company-filter-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
-.company-filter-head h2{font-size:17px;font-weight:600;letter-spacing:-.01em}
-.company-filter-head span{color:var(--muted);font-size:13px}
-.company-filter input[type="search"]{width:100%;margin-top:12px;padding:10px 14px;border:1px solid var(--border-strong);border-radius:10px;font-size:15px;font-family:inherit;min-height:44px}
-.company-filter input[type="search"]:focus{outline:none;border-color:var(--ink)}
-.company-chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px;max-height:216px;overflow-y:auto;padding-right:4px}
-.company-chip{cursor:pointer;border:1px solid var(--border);background:#fff;padding:6px 12px;border-radius:999px;font-size:13px;color:var(--body);text-align:left;min-height:36px}
-.company-chip:hover{border-color:var(--ink)}
-.company-chip.active{background:var(--ink);color:#fff;border-color:var(--ink)}
-.company-chip.active .cc-count{color:#D1D5DB}
-.company-chip .cc-count{color:var(--muted);font-size:12px;margin-left:4px}
-.company-filter .btn{margin-top:12px}
-@media(max-width:600px){
-  .company-filter{padding:16px}
-  .company-chip{min-height:44px;padding:10px 14px}
-}
-/* ---------- featured ---------- */
-.featured-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px}
-@media(max-width:760px){.featured-grid{grid-template-columns:minmax(0,1fr)}}
-.fcard{border:1px solid var(--border);border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:8px;background:#fff}
-.fcard:hover{border-color:#9CA3AF}
-.fcard .fpay{font-weight:700;font-size:18px;letter-spacing:-.01em}
-.fcard h3{font-size:17px;line-height:1.35;font-weight:600}
-.fcard .fco{color:var(--muted);font-size:14px}
-.fcard p{color:var(--body);font-size:14px;flex:1}
-.fcard .btn{align-self:flex-start}
-/* ---------- job tiles: 3 x 5 desktop, 2 across tablet, 1 across phone ---------- */
-.job-list{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-@media(max-width:1023px){.job-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:600px){.job-list{grid-template-columns:minmax(0,1fr)}}
-.job{border:1px solid var(--border);border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:10px;background:#fff}
-.job:hover{border-color:#9CA3AF}
-.job-main{min-width:0;flex:1;display:flex;flex-direction:column;gap:8px}
-.badge{display:inline-flex;align-self:flex-start;font-size:11px;font-weight:600;letter-spacing:.02em;padding:3px 8px;border-radius:999px}
-.badge-new{background:var(--success-soft);color:var(--success)}
-.badge-pay{background:var(--gold-soft);color:var(--gold)}
-.job h3{font-size:17px;line-height:1.35;font-weight:600}
-.job h3 a{text-decoration:none}
-.job h3 a:hover{color:var(--accent)}
-.job .company{color:var(--muted);font-size:14px}
-.job .pay{font-weight:700;font-size:18px;letter-spacing:-.01em}
-.job .summary{color:var(--body);font-size:14px;flex:1;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
-.job .tags{color:var(--muted);font-size:13px}
-.job .tags b{color:var(--ink);font-weight:600}
-.job .proof{color:var(--muted);font-size:12px}
-.job-side{display:flex;gap:8px;flex-wrap:wrap;margin-top:4px}
-.job-side .btn{flex:1 1 0;min-width:0;text-align:center;padding:10px 8px}
-.empty{padding:48px 0;color:var(--muted);text-align:center}
-/* ---------- pagination ---------- */
-.pagination{display:flex;align-items:center;justify-content:center;gap:6px;flex-wrap:wrap;margin:28px 0 0}
-.pagination button{min-width:44px;min-height:44px;padding:8px 12px;border:1px solid var(--border-strong);background:#fff;border-radius:8px;font-size:14px;font-weight:600;color:var(--body);cursor:pointer}
-.pagination button:hover:not(:disabled){border-color:var(--ink);color:var(--ink)}
-.pagination button[aria-current="page"]{background:var(--ink);color:#fff;border-color:var(--ink)}
-.pagination button:disabled{opacity:.45;cursor:default}
-.pagination .page-ellipsis{color:var(--muted);padding:0 2px;font-size:14px}
-/* ---------- sections ---------- */
-.section{padding:56px 0 0}
-.section h2{font-size:28px;letter-spacing:-.02em;font-weight:700;margin-bottom:8px}
-.section p.lead{color:var(--body);max-width:640px}
-.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:28px}
-@media(max-width:760px){.steps{grid-template-columns:minmax(0,1fr)}}
-.step{border-top:2px solid var(--ink);padding-top:16px}
-.step .num{font-family:"JetBrains Mono",monospace;font-size:12px;font-weight:600;color:var(--accent);letter-spacing:.1em}
-.step h3{font-size:17px;margin:8px 0 6px}
-.step p{color:var(--body);font-size:14px}
-/* ---------- platforms ---------- */
-.platform-list{list-style:none;margin-top:8px}
-.platform{border-bottom:1px solid var(--border);padding:20px 0;display:flex;justify-content:space-between;gap:20px;align-items:flex-start}
-.platform h3{font-size:17px;font-weight:600}
-.platform .meta{color:var(--muted);font-size:14px;margin-top:4px}
-.platform .cats{color:var(--body);font-size:13px;margin-top:4px}
-.platform .btn{flex:none}
-@media(max-width:600px){
-  .platform{flex-direction:column;gap:12px}
-  .platform .btn{align-self:stretch}
-}
-/* ---------- faq ---------- */
-.faq{max-width:760px;margin-top:8px}
-.faq details{border-bottom:1px solid var(--border);padding:18px 0}
-.faq summary{cursor:pointer;font-weight:600;font-size:16px;list-style:none}
-.faq summary::-webkit-details-marker{display:none}
-.faq p{color:var(--body);font-size:15px;margin-top:10px;max-width:640px}
 /* ---------- join / signin ---------- */
-.join-wrap{max-width:480px;margin:48px auto 0}
-.join-card{border:1px solid var(--border);border-radius:16px;padding:32px;box-shadow:0 1px 2px rgba(15,23,42,.05)}
+.join-wrap{max-width:560px;margin:64px auto 0}
+.join-card{border:1px solid var(--border);border-radius:16px;padding:32px}
 .join-card img{height:40px;margin-bottom:20px}
 .join-card h2{font-size:24px;letter-spacing:-.02em;margin-bottom:6px}
 .join-card p{color:var(--body);font-size:15px;margin-bottom:8px}
 .join-card label{display:block;font-size:14px;font-weight:600;margin:16px 0 6px}
-.join-card input,.join-card select{width:100%;padding:12px 14px;border:1px solid var(--border-strong);border-radius:10px;font-size:15px;font-family:inherit;min-height:48px}
-.join-card input:focus,.join-card select:focus{outline:none;border-color:var(--ink)}
+.join-card input{width:100%;padding:12px 14px;border:1px solid var(--border-strong);border-radius:10px;font-size:15px;font-family:inherit;min-height:48px}
+.join-card input:focus{outline:none;border-color:var(--ink)}
 .join-card .btn{width:100%;margin-top:22px;min-height:48px}
 .join-card .fine{color:var(--muted);font-size:13px;text-align:center;margin-top:14px}
 .join-card .switch{text-align:center;font-size:14px;margin-top:18px;color:var(--body)}
 .join-card .switch a{color:var(--accent);font-weight:600;text-decoration:none}
-.join-card .consent{display:flex;gap:10px;align-items:flex-start;margin-top:18px;font-size:13px;color:var(--body)}
-.join-card .consent input{width:auto;margin-top:3px;min-height:0}
 iframe.tally{width:100%;min-height:620px;border:none;margin-top:16px}
 .success{border:1px solid var(--border);border-radius:12px;padding:24px;background:var(--surface);margin-top:20px}
 .success h3{font-size:17px;margin-bottom:6px}
 .success p{color:var(--body);font-size:15px}
 @media(max-width:600px){.join-card{padding:24px}}
 /* ---------- footer ---------- */
-footer{border-top:1px solid var(--border);margin-top:64px;padding:48px 0 32px;color:var(--muted);font-size:14px;line-height:1.7}
-.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:32px;margin-bottom:32px}
-@media(max-width:760px){.footer-grid{grid-template-columns:1fr;gap:24px}}
-footer h3{color:var(--ink);font-size:15px;margin-bottom:10px}
-footer ul{list-style:none}
-footer li{margin-bottom:6px}
+footer{border-top:1px solid var(--border);margin-top:96px;padding:32px 0;color:var(--muted);font-size:14px;line-height:1.7}
 footer a{color:var(--body);text-decoration:none}
 footer a:hover{color:var(--ink);text-decoration:underline}
-.footer-disclosure{border-top:1px solid var(--border);padding-top:20px;font-size:13px}
+.footer-disclosure{font-size:13px}
 .footer-disclosure p{margin-bottom:10px}
-.panel{display:none}
-.panel.active{display:block}
+.footer-links{display:flex;gap:24px;flex-wrap:wrap;margin-bottom:20px}
 </style>
 </head>
 <body>
-<a class="skip-link" href="#jobList">Skip to jobs</a>
+<a class="skip-link" href="#getMatched">Skip to Get matched</a>
 <header>
   <div class="header-inner">
-    <a class="logo" href="#jobs"><img src="logo.svg" alt="TalentBridge"></a>
-    <nav aria-label="Main navigation">
-      <a href="#jobs" data-nav="jobs" class="active">Jobs</a>
-      <a href="#how" data-nav="how">How it works</a>
-      <a href="#talent" data-nav="talent">Get matched</a>
-    </nav>
+    <a class="logo" href="#home"><img src="logo.svg" alt="TalentBridge"></a>
     <div class="header-actions">
       <a class="signin" href="#signin" data-nav="signin">Sign in</a>
       <a class="btn btn-sm" href="#join" data-nav="join">Join</a>
@@ -266,137 +93,26 @@ footer a:hover{color:var(--ink);text-decoration:underline}
 </header>
 
 <div class="wrap">
-<!-- JOBS -->
-<section class="panel active" id="panel-jobs">
+<!-- HOME: hero + Get matched only -->
+<section class="panel active" id="panel-home">
   <div class="hero">
     <p class="eyebrow">AI training · RLHF · Expert roles</p>
     <h1>Get hired to train AI.</h1>
-    <p class="sub">Remote roles from the platforms hiring AI trainers, evaluators and domain experts right now. Find the role that fits your skill, apply directly, or join the pool and get matched.</p>
-    <div class="trust-strip" aria-label="Why TalentBridge">
-      <span><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="8" fill="#ECFDF3"/><path d="M4.5 8.5l2.5 2.5 4.5-5" stroke="#067647" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Every role checked for real pay and a real application page</span>
-      <span><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="8" fill="#ECFDF3"/><path d="M4.5 8.5l2.5 2.5 4.5-5" stroke="#067647" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Matched to your skill — only roles that fit</span>
-      <span><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="8" fill="#ECFDF3"/><path d="M4.5 8.5l2.5 2.5 4.5-5" stroke="#067647" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Free for candidates, always</span>
-    </div>
-    <div class="stats">
-      <div class="stat"><b id="statJobs">–</b><span>open roles</span></div>
-      <div class="stat"><b id="statPlatforms">–</b><span>platforms</span></div>
-      <div class="stat"><b id="statTopPay">–</b><span>top pay on the board</span></div>
-      <div class="stat"><b id="statUpdated">–</b><span>last updated</span></div>
-    </div>
-  </div>
-  <div class="tiles-head"><h2>Top companies — ranked best first</h2><p>Tap a company to see only its roles.</p></div>
-  <div class="company-tiles" id="companyTiles" role="list"></div>
-  <div class="tiles-head"><h2>Frontier Labs</h2><p>These build AI models — different from AI-training companies. Full-time / research hiring, not freelance training work.</p></div>
-  <div class="company-tiles lab-tiles" id="labTiles" role="list"></div>
-  <div class="searchbar">
-    <input id="search" type="search" placeholder="Search roles, companies, skills" aria-label="Search jobs">
-    <select id="domainFilter" aria-label="Skill or domain">
-      <option value="">All skills</option>
-      <option>Coding</option><option>Math</option><option>STEM</option>
-      <option>Medical</option><option>Legal</option><option>Writing</option><option>Generalist</option>
-    </select>
-    <select id="locationFilter" aria-label="Location"><option value="">All locations</option></select>
-  </div>
-  <div class="filters-row">
-    <select id="platformFilter" aria-label="Platform"><option value="">All platforms</option></select>
-    <select id="payFilter" aria-label="Pay range">
-      <option value="">Any pay</option>
-      <option value="100"> $100+/hr</option>
-      <option value="60"> $60–100/hr</option>
-      <option value="30"> $30–60/hr</option>
-      <option value="0"> Under $30/hr</option>
-    </select>
-    <select id="typeFilter" aria-label="Pay type">
-      <option value="">Hourly &amp; per-task</option>
-      <option value="hourly">Hourly</option>
-      <option value="task">Per-task / fixed</option>
-    </select>
-    <button class="btn btn-ghost btn-sm" id="clearFilters" type="button" style="height:44px">Clear filters</button>
-  </div>
-  <div class="company-filter" id="companyFilterSection">
-    <div class="company-filter-head"><h2>Filter by company</h2><span id="companyCount"></span></div>
-    <input id="companySearch" type="search" placeholder="Search companies…" aria-label="Search companies">
-    <div class="company-chips" id="companyChips"></div>
-    <button class="btn btn-ghost btn-sm" id="clearCompany" type="button">Clear company</button>
-  </div>
-  <div class="company-jobs-bar" id="companyJobsBar" hidden>
-    <p id="companyJobsTitle"></p>
-    <button class="btn btn-ghost btn-sm" id="clearCompanyTile" type="button">← All companies</button>
-  </div>
-  <div class="list-head"><h2>All roles</h2></div>
-  <div class="sorttabs" id="sortTabs"></div>
-  <div class="chips" id="pills"></div>
-  <p class="result-meta" id="resultMeta" aria-live="polite">Loading roles…</p>
-  <div id="featuredWrap"></div>
-  <ul class="job-list" id="jobList"></ul>
-  <nav class="pagination" id="pagination" aria-label="Job pages"></nav>
-
-  <div class="section" id="how">
-    <p class="eyebrow">How it works</p>
-    <h2>Three steps to paid AI work</h2>
-    <div class="steps">
-      <div class="step"><p class="num">01</p><h3>Find your role</h3><p>Search live roles by skill, pay and platform. Every listing shows real pay and requirements — no hidden details.</p></div>
-      <div class="step"><p class="num">02</p><h3>Apply, or get matched</h3><p>Apply directly to the platform, or join the talent pool and we match you to roles that fit your skill and experience.</p></div>
-      <div class="step"><p class="num">03</p><h3>Get vetted, get hired</h3><p>We review your profile once. Matched candidates are fast-tracked to the platform — you hear back faster, and you start earning sooner.</p></div>
-    </div>
-  </div>
-
-  <div class="section">
-    <p class="eyebrow">Questions</p>
-    <h2>Frequently asked questions</h2>
-    <div class="faq">
-      <details><summary>What kinds of roles are on TalentBridge?</summary><p>Remote roles in AI training, model evaluation and RLHF, coding and software review, data annotation, transcription and audio, translation, and specialist domains such as law, finance, medicine and engineering.</p></details>
-      <details><summary>Is TalentBridge free for candidates?</summary><p>Yes. Joining the talent pool and applying to roles is free. Platforms pay us when a candidate we matched is hired — never the candidate.</p></details>
-      <details><summary>Do I need experience to apply?</summary><p>Many roles are entry level and rely on careful reading, clear writing and following guidelines. Specialist roles ask for a degree, licence or professional experience and pay more.</p></details>
-      <details><summary>How am I paid?</summary><p>Pay is set by each platform, usually hourly in US dollars as flexible contract work. The listing shows the pay range; the platform confirms the exact terms.</p></details>
-      <details><summary>How does Get matched work?</summary><p>Join the pool once with your skill and profile. When a matching high-paying role opens, you get a direct link to apply — fast-tracked, instead of hunting job boards every day.</p></details>
-    </div>
+    <p class="sub">Top AI-training companies. Matched to you.</p>
+    <a class="btn btn-lg" href="#join" id="getMatched" data-nav="join">Get matched</a>
+    <p class="note">Free for candidates. No fees. One profile, matched to the roles that fit your skill.</p>
   </div>
 </section>
 
-<!-- PLATFORMS -->
-<section class="panel" id="panel-platforms" hidden>
-  <div class="section" style="padding-top:48px">
-    <p class="eyebrow">Platforms</p>
-    <h2>The platforms hiring AI trainers</h2>
-    <p class="lead">Ranked best first. Join through TalentBridge for fast-track consideration.</p>
-    <p class="result-meta" id="platformMeta">Loading platforms…</p>
-    <ul class="platform-list" id="platformList"></ul>
-  </div>
-
-</section>
-
-<!-- JOIN -->
+<!-- JOIN / GET MATCHED -->
 <section class="panel" id="panel-join">
   <div class="join-wrap">
     <div class="join-card">
       <img src="logo.svg" alt="TalentBridge">
       <h2>Join the talent pool</h2>
       <p>One profile. Matched to the AI training roles that fit your skill — fast-tracked, not lost in the pile.</p>
-      <div id="tallyBox"></div>
-      <form id="joinForm">
-        <label for="jName">Full name</label>
-        <input id="jName" name="name" required placeholder="Your full name" autocomplete="name">
-        <label for="jEmail">Email</label>
-        <input id="jEmail" name="email" type="email" required placeholder="you@example.com" autocomplete="email">
-        <label for="jSkill">Primary skill</label>
-        <select id="jSkill" name="skill" required>
-          <option value="">Select your skill</option>
-          <option>Coding</option><option>STEM</option><option>Math</option>
-          <option>Medical</option><option>Legal</option><option>Writing</option>
-          <option>Languages</option><option>Generalist</option>
-        </select>
-        <label for="jCountry">Country</label>
-        <input id="jCountry" name="country" required placeholder="Country" autocomplete="country-name">
-        <label for="jProfile">LinkedIn / GitHub / resume URL <span style="color:var(--muted);font-weight:400">(optional)</span></label>
-        <input id="jProfile" name="profile" placeholder="https://linkedin.com/in/you">
-        <label for="roleInterest">Role you are interested in</label>
-        <input id="roleInterest" name="role" placeholder="e.g. AI Trainer at Outlier">
-        <label class="consent"><input type="checkbox" required> I agree to be contacted about matching AI training roles.</label>
-        <button class="btn" type="submit">Create my profile</button>
-      </form>
-      <div id="joinSuccess" style="display:none"></div>
-      <p class="fine">Free forever. No fees.</p>
+      <iframe class="tally" src="https://tally.so/r/zEKG7E?transparentBackground=1" title="Join the talent pool — Get matched" loading="lazy"></iframe>
+      <p class="fine">Free forever. No fees. <a href="https://tally.so/r/zEKG7E" target="_blank" rel="noopener">Open the form in a new tab</a> if it does not load above.</p>
       <p class="switch">Already have a profile? <a href="#signin" data-nav="signin">Sign in</a></p>
     </div>
   </div>
@@ -421,31 +137,10 @@ footer a:hover{color:var(--ink);text-decoration:underline}
   </div>
 </section>
 
-<!-- GET MATCHED (talent) redirects to join -->
-<section class="panel" id="panel-talent"></section>
-
 <footer>
-  <div class="footer-grid">
-    <div>
-      <h3>TalentBridge</h3>
-      <p>An independent AI talent aggregator. We check every role for real pay and a real application page, then match candidates to the roles that fit their skill.</p>
-    </div>
-    <div>
-      <h3>Browse</h3>
-      <ul>
-        <li><a href="#jobs" data-nav="jobs">Jobs</a></li>
-        <li><a href="#how" data-nav="how">How it works</a></li>
-        <li><a href="#talent" data-nav="talent">Get matched</a></li>
-      </ul>
-    </div>
-    <div>
-      <h3>Contact</h3>
-      <ul>
-        <li><a href="mailto:hello@example.com">hello@example.com</a></li>
-        <li><a href="#join" data-nav="join">Join the talent pool</a></li>
-        <li><a href="#signin" data-nav="signin">Sign in</a></li>
-      </ul>
-    </div>
+  <div class="footer-links">
+    <a href="#join" data-nav="join">Get matched</a>
+    <a href="#signin" data-nav="signin">Sign in</a>
   </div>
   <div class="footer-disclosure">
     <p><strong style="color:var(--body)">TalentBridge</strong> — an independent AI talent aggregator. We are not affiliated with, endorsed by, or officially partnered with any company listed here; all company names belong to their owners.</p>
@@ -454,291 +149,25 @@ footer a:hover{color:var(--ink);text-decoration:underline}
 </footer>
 </div>
 <script>
-const TALLY_FORM_URL = "https://tally.so/r/zEKG7E";
-const CONTACT_EMAIL = "hello@example.com";
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-let JOBS=[], PLATFORMS=[], activePill="all", activeSort="all", currentPage=1;
-const TOP_TILES = [{"rank": 1, "name": "Micro1", "jobCompany": "micro1", "pay": "$20–$120+/hr", "india": "Yes", "roles": 13}, {"rank": 2, "name": "Mercor", "jobCompany": "Mercor", "pay": "$25–$250+/hr", "india": "Yes", "roles": 51}, {"rank": 3, "name": "DataAnnotation", "jobCompany": "DataAnnotation", "pay": "$25–$150+/hr", "india": "Role-dependent", "roles": 1}, {"rank": 4, "name": "Turing AI Trainer", "jobCompany": "Turing", "pay": "Median ~$40/hr", "india": "Yes", "roles": 147}, {"rank": 5, "name": "SME Careers", "jobCompany": "SME Careers", "pay": "$2.50–$150/hr", "india": "Yes", "roles": 1}, {"rank": 6, "name": "AfterQuery", "jobCompany": "AfterQuery", "pay": "$30–$160/hr", "india": "Yes", "roles": 1}, {"rank": 7, "name": "Handshake", "jobCompany": "Handshake", "pay": "$40–$125/hr", "india": "Invite-only", "roles": 4}, {"rank": 8, "name": "Sovrano AI", "jobCompany": "Sovrano AI", "pay": "€30–€150+/hr", "india": "Unclear", "roles": 1}, {"rank": 9, "name": "Babel Audio", "jobCompany": "Babel Audio", "pay": "$7–$150 per audio hour", "india": "Yes", "roles": 1}, {"rank": 10, "name": "Verita AI", "jobCompany": "Verita AI", "pay": "$30–$150/hr", "india": "Yes", "roles": 1}, {"rank": 11, "name": "Alpheva AI", "jobCompany": "Alpheva AI", "pay": "Median $150/hr", "india": "Unclear", "roles": 1}, {"rank": 12, "name": "Begun (ex-Ethos AI)", "jobCompany": "Begun", "pay": "$70–$100/hr", "india": "Yes", "roles": 1}, {"rank": 13, "name": "Outlier", "jobCompany": "Outlier", "pay": "$15–$55/hr", "india": "Yes", "roles": 1}, {"rank": 14, "name": "Alignerr", "jobCompany": "Alignerr", "pay": "$20–$150/hr", "india": "Unclear", "roles": 1}, {"rank": 15, "name": "Anyone AI", "jobCompany": "Anyone AI", "pay": "$7–$150/hr", "india": "Role-dependent", "roles": 1}, {"rank": 16, "name": "Mindrift", "jobCompany": "Mindrift", "pay": "$15–$100+/hr", "india": "Yes", "roles": 1}, {"rank": 17, "name": "xAI", "jobCompany": "xAI", "pay": "$35–$100/hr", "india": "Partial", "roles": 1}, {"rank": 18, "name": "Surge AI", "jobCompany": "Surge AI", "pay": "$25–$150+/hr", "india": "Role-dependent", "roles": 2}, {"rank": 19, "name": "Scale AI", "jobCompany": "Scale AI", "pay": "Pay via Outlier", "india": "Via Outlier", "roles": 1}, {"rank": 20, "name": "Welo Data", "jobCompany": "Welo Data", "pay": "India $2.40–$4.20/hr", "india": "Yes", "roles": 343}, {"rank": 21, "name": "RWS TrainAI", "jobCompany": "RWS TrainAI", "pay": "Set per project", "india": "Role-dependent", "roles": 87}, {"rank": 22, "name": "Innodata", "jobCompany": "Innodata", "pay": "Not verified", "india": "Unclear", "roles": 9}, {"rank": 23, "name": "HumanSignal", "jobCompany": "HumanSignal", "pay": "~$19/hr", "india": "Unclear", "roles": 7}, {"rank": 24, "name": "Appen", "jobCompany": "Appen", "pay": "Varies by project", "india": "Unclear", "roles": 2}, {"rank": 25, "name": "Snorkel AI", "jobCompany": "Snorkel AI", "pay": "Not verified", "india": "Unclear", "roles": 2}, {"rank": 26, "name": "Karya", "jobCompany": "Karya", "pay": "Not verified", "india": "Unclear", "roles": 2}, {"rank": 27, "name": "Remotasks", "jobCompany": "Remotasks", "pay": "Up to ~$17/hr", "india": "Limited", "roles": 1}, {"rank": 28, "name": "TELUS Digital", "jobCompany": "TELUS Digital", "pay": "India ~$3.50/hr", "india": "Yes", "roles": 1}, {"rank": 29, "name": "Clickworker", "jobCompany": "Clickworker", "pay": "Microtask pay", "india": "Not published", "roles": 1}, {"rank": 30, "name": "OneForma", "jobCompany": "OneForma", "pay": "$3–$12/hr", "india": "Yes", "roles": 1}, {"rank": 31, "name": "iMerit", "jobCompany": "iMerit", "pay": "$2.50–$40/hr", "india": "Yes", "roles": 1}, {"rank": 32, "name": "Sama", "jobCompany": "Sama", "pay": "On-site salary", "india": "Yes (on-site)", "roles": 1}, {"rank": 33, "name": "CloudFactory", "jobCompany": "CloudFactory", "pay": "Not verified", "india": "Unclear", "roles": 1}, {"rank": 34, "name": "Meridial", "jobCompany": "Meridial", "pay": "Median $20/hr", "india": "Yes", "roles": 1}, {"rank": 35, "name": "Invisible Technologies", "jobCompany": "Invisible Technologies", "pay": "Median $20/hr", "india": "Yes", "roles": 1}, {"rank": 36, "name": "Datacurve", "jobCompany": "Datacurve", "pay": "Not verified", "india": "Unclear", "roles": 1}, {"rank": 37, "name": "Deccan AI", "jobCompany": "Deccan AI", "pay": "Not verified", "india": "Unclear", "roles": 1}, {"rank": 38, "name": "Defined.ai", "jobCompany": "Defined.ai", "pay": "Not verified", "india": "Unclear", "roles": 1}, {"rank": 39, "name": "Peroptyx", "jobCompany": "Peroptyx", "pay": "Not verified", "india": "Unclear", "roles": 1}, {"rank": 40, "name": "RaterLabs", "jobCompany": "RaterLabs", "pay": "Not verified", "india": "Unclear", "roles": 1}, {"rank": 41, "name": "Shaip", "jobCompany": "Shaip", "pay": "$10–$35 per task", "india": "Yes", "roles": 1}, {"rank": 42, "name": "Pareto AI", "jobCompany": "Pareto AI", "pay": "Not verified", "india": "Unclear", "roles": 1}];
-
-const LAB_TILES = [
-  {"name": "xAI", "url": "https://x.ai/careers", "role": "Full-time staff · builds Grok", "pay": "$35–$100/hr (US bands)", "india": "Partial"},
-  {"name": "Anthropic", "url": "https://anthropic.com/careers", "role": "Full-time staff · builds Claude", "pay": "Not verified", "india": "Not verified"},
-  {"name": "Cohere", "url": "https://cohere.com/careers", "role": "Full-time staff / research · frontier models", "pay": "CA$30–$45/hr contracts", "india": "No"},
-  {"name": "METR", "url": "https://metr.org/careers", "role": "Specialist staff / contractors · AI R&D & eval", "pay": "$150–$300/hr (one role)", "india": "Unclear"},
-  {"name": "Snorkel AI", "url": "https://snorkel.ai/careers", "role": "Full-time staff · US-only Expert Community", "pay": "Not verified", "india": "No (expert route)"},
-  {"name": "Far AI", "url": "https://far.ai", "role": "Senior AI-safety researchers, salaried", "pay": "$150–$250k/yr", "india": "Yes (senior)"},
-  {"name": "Hippocratic AI", "url": "https://hippocraticai.com/", "role": "US-licensed clinicians · builds Polaris", "pay": "Not verified", "india": "No"},
-  {"name": "AI4Bharat", "url": "https://ai4bharat.iitm.ac.in", "role": "Research lab · IIT Madras, Indian languages", "pay": "₹2–5.1 L/yr salaried", "india": "Yes"},
-  {"name": "Scale AI", "url": "https://scale.com/careers", "role": "Full-time staff · data engine behind Outlier", "pay": "Pay via Outlier", "india": "Via Outlier"}
-];
-
-const isNew = j => j.badge==="New" || (j.created_at && (Date.now()-new Date(j.created_at)) < 7*864e5);
-/* Page size: 5 rows x columns — 15 on desktop (3 cols), 10 on tablet (2 cols), 5 on phone (1 col) */
-function pageSize(){ const w=window.innerWidth; return w>=1024?15 : w>=601?10 : 5; }
-
 function showTab(name){
-  if(name==="platforms"){ name="jobs"; }
-  if(name==="talent"){ name="join"; }
-  document.querySelectorAll(".panel").forEach(p=>p.classList.toggle("active",p.id==="panel-"+name));
-  document.querySelectorAll("[data-nav]").forEach(a=>a.classList.toggle("active",(a.dataset.nav===name)||(name==="join"&&a.dataset.nav==="talent")));
-  history.replaceState(null,"","#"+name);
+  if(name==="talent" || name==="jobs" || name==="platforms" || name==="how") name="home";
+  document.querySelectorAll(".panel").forEach(p=>p.classList.toggle("active", p.id==="panel-"+name));
+  document.querySelectorAll("[data-nav]").forEach(a=>a.classList.toggle("active", a.dataset.nav===name));
+  history.replaceState(null, "", "#"+name);
   window.scrollTo({top:0});
 }
-document.querySelectorAll("[data-nav]").forEach(a=>a.addEventListener("click",e=>{e.preventDefault();showTab(a.dataset.nav);}));
-document.querySelectorAll('a[href="#how"]').forEach(a=>a.addEventListener("click",e=>{e.preventDefault();showTab("jobs");setTimeout(()=>document.getElementById("how").scrollIntoView({behavior:"smooth"}),50);}));
-if(["#jobs","#platforms","#join","#signin","#talent","#how"].includes(location.hash)) showTab(location.hash.slice(1));
-else showTab("jobs");
-
-function jobBadge(j){
-  if(j.badge==="Highest Pay" || (j.hourly_pay_estimate||0) >= 100) return `<span class="badge badge-pay">Highest pay</span>`;
-  if(isNew(j)) return `<span class="badge badge-new">New</span>`;
-  return "";
-}
-function jobRow(j){
-  const pay = j.pay_range ? `<span class="pay">${esc(j.pay_range)}</span>` : (j.hourly_pay_estimate ? `<span class="pay">~$${Math.round(j.hourly_pay_estimate)}/hr</span>` : "");
-  const proof = j.referral_amount ? `<span class="proof">Referral ${esc(j.referral_amount)}</span>` : "";
-  return `<li class="job"><div class="job-main">
-    ${jobBadge(j)}
-    <p class="company">${esc(j.company)}</p>
-    <h3><a href="${esc(j.final_apply_url)}" target="_blank" rel="sponsored nofollow noopener">${esc(j.title)}</a></h3>
-    ${pay}
-    ${j.summary?`<p class="summary">${esc(j.summary)}</p>`:""}
-    <p class="tags"><b>${esc(j.domain_tag||"Generalist")}</b> · ${esc(j.location||"Remote")}${j.referral_amount?` · Referral ${esc(j.referral_amount)}`:""}</p>
-    ${proof}
-  </div><div class="job-side">
-    <a class="btn" href="${esc(j.final_apply_url)}" target="_blank" rel="sponsored nofollow noopener">Apply</a>
-    <button class="btn btn-ghost" onclick="getVetted(${JSON.stringify(j.title+" at "+j.company).replace(/"/g,"&quot;")})">Get matched</button>
-  </div></li>`;
-}
-function filteredJobs(){
-  const q=$("#search").value.trim().toLowerCase(), dom=$("#domainFilter").value, loc=$("#locationFilter").value,
-        plat=$("#platformFilter").value, payF=$("#payFilter").value, typeF=$("#typeFilter").value;
-  let list=JOBS.filter(j=>{
-    if(dom && j.domain_tag!==dom) return false;
-    if(loc && j.location!==loc) return false;
-    if(plat && j.company!==plat) return false;
-    if(payF==="100" && (j.hourly_pay_estimate||0) < 100) return false;
-    if(payF==="60" && ((j.hourly_pay_estimate||0) < 60 || (j.hourly_pay_estimate||0) >= 100)) return false;
-    if(payF==="30" && ((j.hourly_pay_estimate||0) < 30 || (j.hourly_pay_estimate||0) >= 60)) return false;
-    if(payF==="0" && (j.hourly_pay_estimate||0) >= 30) return false;
-    if(payF!=="" && !j.hourly_pay_estimate && !j.pay_range) return false;
-    if(typeF==="hourly" && !j.hourly_pay_estimate) return false;
-    if(typeF==="task" && j.hourly_pay_estimate) return false;
-    if(q && !`${j.title} ${j.company} ${j.domain_tag} ${j.summary||""}`.toLowerCase().includes(q)) return false;
-    if(activeSort==="highest" && !j.hourly_pay_estimate) return false;
-    if(activeSort==="new" && !isNew(j)) return false;
-    if(activePill.startsWith("company:") && j.company!==activePill.slice(8)) return false;
-    return true;
-  });
-  if(activeSort==="highest"||activeSort==="trending")
-    list=[...list].sort((a,b)=>(b.hourly_pay_estimate||0)-(a.hourly_pay_estimate||0));
-  return list;
-}
-function renderPagination(total, pages){
-  const nav=$("#pagination");
-  if(total===0){ nav.innerHTML=""; return; }
-  const nums=[];
-  const push=n=>{ if(!nums.includes(n) && n>=1 && n<=pages) nums.push(n); };
-  push(1); push(2); push(currentPage-1); push(currentPage); push(currentPage+1); push(pages-1); push(pages);
-  nums.sort((a,b)=>a-b);
-  let html=`<button type="button" data-page="prev" ${currentPage===1?"disabled":""} aria-label="Previous page">← Prev</button>`;
-  let prev=0;
-  for(const n of nums){
-    if(n-prev>1) html+=`<span class="page-ellipsis" aria-hidden="true">…</span>`;
-    html+=`<button type="button" data-page="${n}" ${n===currentPage?'aria-current="page"':""}>${n}</button>`;
-    prev=n;
-  }
-  html+=`<button type="button" data-page="next" ${currentPage===pages?"disabled":""} aria-label="Next page">Next →</button>`;
-  nav.innerHTML=html;
-  nav.querySelectorAll("[data-page]").forEach(b=>b.addEventListener("click",()=>{
-    const v=b.dataset.page;
-    if(v==="prev") currentPage=Math.max(1,currentPage-1);
-    else if(v==="next") currentPage=Math.min(pages,currentPage+1);
-    else currentPage=parseInt(v,10);
-    renderJobs();
-    document.getElementById("jobList").scrollIntoView({behavior:"smooth",block:"start"});
-  }));
-}
-
-function renderTiles(){
-  const el=$("#companyTiles");
-  el.innerHTML=TOP_TILES.map(t=>`<button class="ctile" type="button" role="listitem" data-company="${esc(t.jobCompany)}" data-display="${esc(t.name)}"><span class="ctile-rank">#${t.rank}</span><span class="ctile-name">${esc(t.name)}</span><span class="ctile-pay">${esc(t.pay)}</span><span class="ctile-meta">India: ${esc(t.india)} · ${t.roles} role${t.roles===1?"":"s"}</span></button>`).join("");
-  el.querySelectorAll(".ctile").forEach(b=>b.addEventListener("click",()=>selectCompanyTile(b.dataset.company,b.dataset.display)));
-  syncTileSelection();
-}
-function renderLabs(){
-  const el=$("#labTiles");
-  if(!el) return;
-  el.innerHTML=LAB_TILES.map(l=>`<a class="ctile lab" role="listitem" href="${esc(l.url)}" target="_blank" rel="noopener"><span class="lab-badge">LAB</span><span class="ctile-name">${esc(l.name)}</span><span class="ctile-role">${esc(l.role)}</span><span class="ctile-pay">${esc(l.pay)}</span><span class="ctile-meta">India: ${esc(l.india)} · Careers ↗</span></a>`).join("");
-}
-function syncTileSelection(){
-  const bar=$("#companyJobsBar");
-  const selected = activePill.startsWith("company:") ? activePill.slice(8) : "";
-  document.querySelectorAll(".ctile").forEach(b=>b.classList.toggle("active", !!selected && b.dataset.company===selected));
-  if(selected){
-    const tile=TOP_TILES.find(t=>t.jobCompany===selected);
-    const display=tile?tile.name:selected;
-    const n=JOBS.filter(j=>j.company===selected).length;
-    $("#companyJobsTitle").textContent=`Showing jobs at ${display} — ${n} role${n===1?"":"s"}`;
-    bar.hidden=false;
-  } else { bar.hidden=true; }
-}
-function selectCompanyTile(jobCompany, displayName){
-  activePill="company:"+jobCompany;
-  const pf=$("#platformFilter");
-  if([...pf.options].some(o=>o.value===jobCompany)) pf.value=jobCompany; else pf.value="";
-  currentPage=1;
-  renderPills(); renderCompanyFilter(); renderJobs(); syncTileSelection();
-  document.getElementById("companyJobsBar").scrollIntoView({behavior:"smooth",block:"start"});
-}
-function clearCompanyTile(){
-  activePill="all"; $("#platformFilter").value=""; currentPage=1;
-  renderPills(); renderCompanyFilter(); renderJobs(); syncTileSelection();
-  document.getElementById("companyTiles").scrollIntoView({behavior:"smooth",block:"start"});
-}
-
-function renderJobs(){
-  const list=filteredJobs();
-  const per=pageSize(), pages=Math.max(1,Math.ceil(list.length/per));
-  if(currentPage>pages) currentPage=pages;
-  if(currentPage<1) currentPage=1;
-  const start=(currentPage-1)*per, pageItems=list.slice(start,start+per);
-  $("#resultMeta").textContent = list.length===0
-    ? "No roles match that filter yet. Try clearing search — new roles land automatically."
-    : `Showing ${start+1}–${Math.min(start+per,list.length)} of ${list.length} role${list.length===1?"":"s"} · updated automatically`;
-  $("#jobList").innerHTML = pageItems.length ? pageItems.map(jobRow).join("")
-    : `<li class="empty">No roles match that filter yet. Try clearing search — new roles land automatically.</li>`;
-  renderPagination(list.length, pages);
-  syncTileSelection();
-  // Featured: top 3 highest-pay, only on page 1 when no filter/search active
-  const plain = !$("#search").value.trim() && !$("#domainFilter").value && !$("#locationFilter").value && !$("#platformFilter").value && !$("#payFilter").value && !$("#typeFilter").value && activeSort==="all" && activePill==="all";
-  if(plain && currentPage===1){
-    const top=[...JOBS].filter(j=>j.hourly_pay_estimate).sort((a,b)=>b.hourly_pay_estimate-a.hourly_pay_estimate).slice(0,3);
-    $("#featuredWrap").innerHTML = top.length ? `<div class="section" style="padding-top:28px"><p class="eyebrow">Featured</p><h2 style="font-size:22px">Highest-paying roles this week</h2><div class="featured-grid">`+
-      top.map(j=>`<div class="fcard"><span class="fpay">${j.pay_range?esc(j.pay_range):"~$"+Math.round(j.hourly_pay_estimate)+"/hr"}</span><h3>${esc(j.title)}</h3><span class="fco">${esc(j.company)}</span><p>${esc(j.summary||"")}</p><a class="btn btn-sm" href="${esc(j.final_apply_url)}" target="_blank" rel="sponsored nofollow noopener">Apply</a></div>`).join("")+
-      `</div></div>` : "";
-  } else { $("#featuredWrap").innerHTML=""; }
-}
-function renderSortTabs(){
-  const tabs=[["all","All"],["trending","Trending"],["highest","Highest pay"],["new","New"]];
-  $("#sortTabs").innerHTML=tabs.map(([v,l])=>`<button class="${activeSort===v?"active":""}" data-sort="${v}">${l}</button>`).join("");
-  document.querySelectorAll("[data-sort]").forEach(b=>b.onclick=()=>{activeSort=b.dataset.sort;currentPage=1;renderSortTabs();renderJobs();});
-}
-function renderPills(){
-  const counts={}; JOBS.forEach(j=>counts[j.company]=(counts[j.company]||0)+1);
-  const top=Object.entries(counts).sort((a,b)=>b[1]-a[1]).slice(0,6).map(([c])=>c);
-  const pills=[["all","All platforms"],...top.map(c=>["company:"+c,c])];
-  $("#pills").innerHTML=pills.map(([v,label])=>
-    `<button class="chip-btn ${activePill===v?"active":""}" data-pill="${esc(v)}">${esc(label)}</button>`).join("");
-  document.querySelectorAll("[data-pill]").forEach(b=>b.onclick=()=>{activePill=b.dataset.pill;currentPage=1;renderPills();renderJobs();});
-}
-function renderCompanyFilter(){
-  const counts={}; JOBS.forEach(j=>counts[j.company]=(counts[j.company]||0)+1);
-  const q=($("#companySearch").value||"").trim().toLowerCase();
-  const sorted=[...PLATFORMS].sort((a,b)=>(a.priority||999)-(b.priority||999));
-  $("#companyCount").textContent=`${sorted.length} companies`;
-  const shown=sorted.filter(p=>(p.platform_name||"").toLowerCase().includes(q));
-  $("#companyChips").innerHTML=shown.length?shown.map(p=>{
-    const name=p.platform_name, n=counts[name]||0;
-    const sel=activePill==="company:"+name;
-    return `<button class="company-chip ${sel?"active":""}" data-company="${esc(name)}" type="button">${esc(name)}<span class="cc-count">${n}</span></button>`;
-  }).join(""):`<span style="color:var(--muted);font-size:14px">No companies match that search.</span>`;
-  document.querySelectorAll("[data-company]").forEach(b=>b.onclick=()=>{
-    const name=b.dataset.company;
-    if(activePill==="company:"+name){ activePill="all"; $("#platformFilter").value=""; }
-    else { activePill="company:"+name; $("#platformFilter").value=name; }
-    currentPage=1;
-    renderPills(); renderCompanyFilter(); renderJobs();
-  });
-  $("#clearCompany").style.display=activePill.startsWith("company:")?"":"none";
-}
-function renderPlatforms(){
-  const sorted=[...PLATFORMS].sort((a,b)=>(a.priority||999)-(b.priority||999));
-  $("#platformMeta").textContent=`${PLATFORMS.length} platforms · ranked best first`;
-  $("#platformList").innerHTML=sorted.map(p=>{
-    const url=p.referral_link||p.careers_url||"#";
-    return `<li class="platform"><div>
-      <h3>${esc(p.platform_name||p.name)}</h3>
-      <p class="meta">${p.active_job_count||0} active role${p.active_job_count===1?"":"s"} on this board${p.pay_range?` · ${esc(p.pay_range)}`:""}${p.tier===1?" · Featured":""}</p>
-      ${p.categories?`<p class="cats">${p.categories.map(esc).join(" · ")}</p>`:""}
-    </div><a class="btn" href="${esc(url)}" target="_blank" rel="sponsored nofollow noopener">Sign up</a></li>`;
-  }).join("");
-}
-function renderTally(role){
-  const box=$("#tallyBox");
-  const sep=TALLY_FORM_URL.includes("?")?"&":"?";
-  const src=TALLY_FORM_URL+sep+"transparentBackground=1"+(role?`&role=${encodeURIComponent(role)}`:"");
-  box.innerHTML=`<iframe class="tally" src="${esc(src)}" title="Join the talent pool" loading="lazy"></iframe>`;
-  $("#joinForm").style.display="none";
-}
-window.getVetted=function(role){
-  $("#roleInterest").value=role; renderTally(role); showTab("join");
-};
-$("#joinForm").addEventListener("submit",e=>{
-  e.preventDefault();
-  const f=new FormData(e.target), role=$("#roleInterest").value;
-  const body=`Name: ${f.get("name")}\nEmail: ${f.get("email")}\nPrimary skill: ${f.get("skill")}\nCountry: ${f.get("country")}\nProfile: ${f.get("profile")||"-"}\nRole interest: ${role||"Any matching AI training role"}`;
-  location.href=`mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent("Join the talent pool")}&body=${encodeURIComponent(body)}`;
-  $("#joinSuccess").style.display="block";
-  $("#joinSuccess").innerHTML=`<div class="success"><h3>Thanks, ${esc(f.get("name").split(" ")[0])}.</h3><p>We will match you to ${esc(f.get("skill"))} roles and email you when a fit opens.</p></div>`;
-});
-$("#signinForm").addEventListener("submit",e=>{
+document.querySelectorAll("[data-nav]").forEach(a=>a.addEventListener("click", e=>{ e.preventDefault(); showTab(a.dataset.nav); }));
+document.querySelector(".logo").addEventListener("click", e=>{ e.preventDefault(); showTab("home"); });
+if(["#home","#join","#signin","#talent","#jobs","#platforms","#how"].includes(location.hash)) showTab(location.hash.slice(1));
+else showTab("home");
+$("#signinForm").addEventListener("submit", e=>{
   e.preventDefault();
   const email=new FormData(e.target).get("email");
   $("#signinSuccess").style.display="block";
   $("#signinSuccess").innerHTML=`<div class="success"><h3>Check your email.</h3><p>We sent a sign-in link to ${esc(email)}. Open it to see your matched roles.</p></div>`;
 });
-// animated counters for stats
-function countUp(el, target){
-  const start=performance.now(), dur=900;
-  (function tick(t){ const k=Math.min(1,(t-start)/dur), e=1-Math.pow(1-k,3);
-    el.textContent=Math.round(target*e); if(k<1) requestAnimationFrame(tick); })(start);
-}
-window.__countUp=countUp;
-
-async function load(){
-  try{
-    const [jr,pr]=await Promise.all([fetch("jobs.json"),fetch("platforms.json")]);
-    if(!jr.ok||!pr.ok) throw new Error("feed missing");
-    const jd=await jr.json(), pd=await pr.json();
-    JOBS=jd.jobs||jd; PLATFORMS=pd.platforms||pd;
-  }catch(e){
-    $("#resultMeta").textContent="Could not load jobs. Please refresh.";
-    return;
-  }
-  countUp($("#statJobs"), JOBS.length);
-  countUp($("#statPlatforms"), PLATFORMS.length);
-  const topPay=Math.max(...JOBS.map(j=>j.hourly_pay_estimate||0));
-  $("#statTopPay").textContent=topPay?`~$${topPay}/hr`:"—";
-  $("#statUpdated").textContent=new Date().toLocaleDateString("en-GB",{day:"numeric",month:"short"});
-  const locs=[...new Set(JOBS.map(j=>j.location).filter(Boolean))].sort();
-  $("#locationFilter").innerHTML=`<option value="">All locations</option>`+
-    locs.map(l=>`<option>${esc(l)}</option>`).join("");
-  const plats=[...new Set(JOBS.map(j=>j.company).filter(Boolean))].sort();
-  $("#platformFilter").innerHTML=`<option value="">All platforms</option>`+
-    plats.map(l=>`<option>${esc(l)}</option>`).join("");
-  renderSortTabs(); renderPills(); renderCompanyFilter(); renderTiles(); renderLabs(); renderJobs(); renderPlatforms();
-}
-["search","domainFilter","locationFilter","platformFilter","payFilter","typeFilter"].forEach(id=>
-  document.getElementById(id).addEventListener("input",()=>{currentPage=1;renderJobs();}));
-document.getElementById("clearFilters").addEventListener("click",()=>{
-  ["search","domainFilter","locationFilter","platformFilter","payFilter","typeFilter"].forEach(id=>{document.getElementById(id).value="";});
-  document.getElementById("companySearch").value="";
-  activePill="all"; activeSort="all"; currentPage=1; renderSortTabs(); renderPills(); renderCompanyFilter(); renderJobs();
-});
-document.getElementById("companySearch").addEventListener("input",renderCompanyFilter);
-document.getElementById("clearCompanyTile").addEventListener("click",clearCompanyTile);
-document.getElementById("clearCompany").addEventListener("click",()=>{
-  activePill="all"; document.getElementById("platformFilter").value=""; currentPage=1;
-  renderPills(); renderCompanyFilter(); renderJobs();
-});
-let _lastPer=pageSize(), _rzT=null;
-window.addEventListener("resize",()=>{
-  clearTimeout(_rzT);
-  _rzT=setTimeout(()=>{ const per=pageSize(); if(per!==_lastPer){ _lastPer=per; renderJobs(); } },200);
-});
-load();
 </script>
 </body>
 </html>
