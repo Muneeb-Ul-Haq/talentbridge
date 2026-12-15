@@ -226,13 +226,12 @@ footer a:hover{color:var(--ink);text-decoration:underline}
 </style>
 </head>
 <body>
-<a class="skip-link" href="#jobList">Skip to jobs</a>
+<a class="skip-link" href="#platformList">Skip to platforms</a>
 <header>
   <div class="header-inner">
-    <a class="logo" href="#jobs"><img src="logo.svg" alt="TalentBridge"></a>
+    <a class="logo" href="#platforms"><img src="logo.svg" alt="TalentBridge"></a>
     <nav aria-label="Main navigation">
-      <a href="#jobs" data-nav="jobs" class="active">Jobs</a>
-      <a href="#platforms" data-nav="platforms">Platforms</a>
+      <a href="#platforms" data-nav="platforms" class="active">Platforms</a>
       <a href="#how" data-nav="how">How it works</a>
       <a href="#talent" data-nav="talent">Get matched</a>
     </nav>
@@ -245,7 +244,7 @@ footer a:hover{color:var(--ink);text-decoration:underline}
 
 <div class="wrap">
 <!-- JOBS -->
-<section class="panel active" id="panel-jobs">
+<section class="panel" id="panel-jobs" hidden>
   <div class="hero">
     <p class="eyebrow">AI training · RLHF · Expert roles</p>
     <h1>Get hired to train AI.</h1>
@@ -301,6 +300,17 @@ footer a:hover{color:var(--ink);text-decoration:underline}
   <ul class="job-list" id="jobList"></ul>
   <nav class="pagination" id="pagination" aria-label="Job pages"></nav>
 
+</section>
+
+<!-- PLATFORMS -->
+<section class="panel active" id="panel-platforms">
+  <div class="section" style="padding-top:48px">
+    <p class="eyebrow">Platforms</p>
+    <h2>The platforms hiring AI trainers</h2>
+    <p class="lead">Ranked best first. Join through TalentBridge for fast-track consideration.</p>
+    <p class="result-meta" id="platformMeta">Loading platforms…</p>
+    <ul class="platform-list" id="platformList"></ul>
+  </div>
   <div class="section" id="how">
     <p class="eyebrow">How it works</p>
     <h2>Three steps to paid AI work</h2>
@@ -321,17 +331,6 @@ footer a:hover{color:var(--ink);text-decoration:underline}
       <details><summary>How am I paid?</summary><p>Pay is set by each platform, usually hourly in US dollars as flexible contract work. The listing shows the pay range; the platform confirms the exact terms.</p></details>
       <details><summary>How does Get matched work?</summary><p>Join the pool once with your skill and profile. When a matching high-paying role opens, you get a direct link to apply — fast-tracked, instead of hunting job boards every day.</p></details>
     </div>
-  </div>
-</section>
-
-<!-- PLATFORMS -->
-<section class="panel" id="panel-platforms">
-  <div class="section" style="padding-top:48px">
-    <p class="eyebrow">Platforms</p>
-    <h2>The platforms hiring AI trainers</h2>
-    <p class="lead">Ranked best first. Join through TalentBridge for fast-track consideration.</p>
-    <p class="result-meta" id="platformMeta">Loading platforms…</p>
-    <ul class="platform-list" id="platformList"></ul>
   </div>
 </section>
 
@@ -402,8 +401,7 @@ footer a:hover{color:var(--ink);text-decoration:underline}
     <div>
       <h3>Browse</h3>
       <ul>
-        <li><a href="#jobs" data-nav="jobs">Jobs</a></li>
-        <li><a href="#platforms" data-nav="platforms">Platforms</a></li>
+        <li><a href="#platforms" data-nav="platforms" class="active">Platforms</a></li>
         <li><a href="#how" data-nav="how">How it works</a></li>
         <li><a href="#talent" data-nav="talent">Get matched</a></li>
       </ul>
@@ -434,6 +432,7 @@ const isNew = j => j.badge==="New" || (j.created_at && (Date.now()-new Date(j.cr
 function pageSize(){ const w=window.innerWidth; return w>=1024?15 : w>=601?10 : 5; }
 
 function showTab(name){
+  if(name==="jobs"){ name="platforms"; }
   if(name==="talent"){ name="join"; }
   document.querySelectorAll(".panel").forEach(p=>p.classList.toggle("active",p.id==="panel-"+name));
   document.querySelectorAll("[data-nav]").forEach(a=>a.classList.toggle("active",(a.dataset.nav===name)||(name==="join"&&a.dataset.nav==="talent")));
@@ -441,8 +440,10 @@ function showTab(name){
   window.scrollTo({top:0});
 }
 document.querySelectorAll("[data-nav]").forEach(a=>a.addEventListener("click",e=>{e.preventDefault();showTab(a.dataset.nav);}));
-document.querySelectorAll('a[href="#how"]').forEach(a=>a.addEventListener("click",e=>{e.preventDefault();showTab("jobs");setTimeout(()=>document.getElementById("how").scrollIntoView({behavior:"smooth"}),50);}));
-if(["#jobs","#platforms","#join","#signin","#talent","#how"].includes(location.hash)) showTab(location.hash.slice(1));
+document.querySelectorAll('a[href="#how"]').forEach(a=>a.addEventListener("click",e=>{e.preventDefault();showTab("platforms");setTimeout(()=>document.getElementById("how").scrollIntoView({behavior:"smooth"}),50);}));
+if(location.hash==="#jobs") showTab("platforms");
+else if(["#platforms","#join","#signin","#talent","#how"].includes(location.hash)) showTab(location.hash.slice(1));
+else showTab("platforms");
 
 function jobBadge(j){
   if(j.badge==="Highest Pay" || (j.hourly_pay_estimate||0) >= 100) return `<span class="badge badge-pay">Highest pay</span>`;
