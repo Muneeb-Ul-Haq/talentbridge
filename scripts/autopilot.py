@@ -38,10 +38,12 @@ Usage:
   python3 scripts/autopilot.py --dry-run  # same, no secrets needed
   python3 scripts/autopilot.py --digest   # print weekly top-10 markdown
 
-Env: GEMINI_API_KEY (optional), SITE_URL (optional)
+Env: GEMINI_API_KEY (optional), SITE_URL (optional),
+     GEMINI_MAX_CALLS (default 40), GEMINI_BUDGET_SECONDS (default 480),
+     GEMINI_TIMEOUT_SECONDS (default 15)
 No secrets in code.
 """
-import argparse, hashlib, html, json, os, re, sys, urllib.parse, urllib.request
+import argparse, hashlib, html, json, os, re, sys, time, urllib.parse, urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -112,10 +114,10 @@ PLATFORM_LISTINGS = {
 }
 
 
-def http_json(url, headers=None, data=None, method=None):
+def http_json(url, headers=None, data=None, method=None, timeout=TIMEOUT):
     req = urllib.request.Request(url, headers={**UA, **(headers or {})},
                                  data=data, method=method)
-    with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
+    with urllib.request.urlopen(req, timeout=timeout) as r:
         body = r.read().decode("utf-8", "replace")
         return json.loads(body) if body.strip() else None
 
@@ -265,10 +267,48 @@ def heuristic_enrich(job):
     return domain, pay, tips, summary
 
 
+def _env_int(name, default):
+    try:
+        return max(0, int(os.environ.get(name, default)))
+    except (TypeError, ValueError):
+        return default
+
+
+# Hard budget so enrichment can never eat the whole 20-minute workflow:
+# after the call/time budget (or 3 straight failures) every remaining job
+# uses the heuristic fallback, which needs no network.
+GEMINI_MAX_CALLS = _env_int("GEMINI_MAX_CALLS", 40)
+GEMINI_BUDGET_SECONDS = _env_int("GEMINI_BUDGET_SECONDS", 480)
+GEMINI_TIMEOUT = max(1, _env_int("GEMINI_TIMEOUT_SECONDS", 15))
+_gemini_state = {"calls": 0, "failures": 0, "deadline": None, "stopped": False}
+
+
+def _gemini_budget_ok():
+    st = _gemini_state
+    if st["stopped"]:
+        return False
+    if st["deadline"] is None:
+        st["deadline"] = time.monotonic() + GEMINI_BUDGET_SECONDS
+    reason = None
+    if st["calls"] >= GEMINI_MAX_CALLS:
+        reason = f"call budget {GEMINI_MAX_CALLS} reached"
+    elif time.monotonic() >= st["deadline"]:
+        reason = f"time budget {GEMINI_BUDGET_SECONDS}s reached"
+    elif st["failures"] >= 3:
+        reason = "3 consecutive failures (circuit breaker)"
+    if reason:
+        st["stopped"] = True
+        print(f"  gemini budget: {reason} after {st['calls']} calls; "
+              "heuristic fallback for the rest of this run", file=sys.stderr)
+        return False
+    return True
+
+
 def gemini_enrich(job):
     key = os.environ.get("GEMINI_API_KEY")
-    if not key:
+    if not key or not _gemini_budget_ok():
         return None
+    _gemini_state["calls"] += 1
     prompt = (
         "You enrich AI-training job listings. Reply with ONLY JSON: "
         '{"domain_tag":"Coding|Math|STEM|Medical|Legal|Finance|Language|Writing|Generalist",'
@@ -283,16 +323,19 @@ def gemini_enrich(job):
         d = http_json(url, headers={"Content-Type": "application/json"},
                       data=json.dumps({"contents": [{"parts": [{"text": prompt}]}],
                                        "generationConfig": {"responseMimeType": "application/json"}}).encode(),
-                      method="POST")
+                      method="POST", timeout=GEMINI_TIMEOUT)
         parsed = json.loads(d["candidates"][0]["content"]["parts"][0]["text"])
         domain = parsed.get("domain_tag") if parsed.get("domain_tag") in DOMAIN_TAGS else "Generalist"
         pay = parsed.get("hourly_pay_estimate")
         tips = [str(t)[:300] for t in (parsed.get("prep_tips") or [])][:3]
         if len(tips) < 3:
+            _gemini_state["failures"] += 1
             return None
+        _gemini_state["failures"] = 0
         return domain, (float(pay) if isinstance(pay, (int, float)) else None), \
             tips, str(parsed.get("summary") or "")[:240]
     except Exception as e:
+        _gemini_state["failures"] += 1
         print(f"  gemini fallback ({type(e).__name__})", file=sys.stderr)
         return None
 
@@ -589,6 +632,9 @@ def main():
     jobs, stats = collect(platforms)
     platforms_out = write_outputs(platforms, jobs, stats)
     errors = [n for n, s in stats.items() if s.get("error")]
+    print(f"Gemini enrichment: {_gemini_state['calls']} calls "
+          f"(budget {GEMINI_MAX_CALLS} calls / {GEMINI_BUDGET_SECONDS}s), "
+          f"stopped={_gemini_state['stopped']}")
     print(f"\nSync complete: {len(jobs)} jobs, {len(platforms_out)} platforms, "
           f"{len(jobs)} SEO pages -> public/")
     if errors:
