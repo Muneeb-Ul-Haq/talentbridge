@@ -3,13 +3,6 @@
   <url><loc>/</loc></url>
   <url><loc>/jobs/mercor-investment-banking-expert-110-hr-distinct-from-investment-banking-experts-150-hr-ccb42197.html</loc></url>
   <url><loc>/jobs/scale-ai-data-quality-operations-lead-gen-ai-edf3082a.html</loc></url>
-  <url><loc>/jobs/rws-trainai-ai-conversation-recording-contributor-norwegian-nynorsk-14a0e927.html</loc></url>
-  <url><loc>/jobs/dataannotation-ai-trainer-expert-roles.html</loc></url>
-  <url><loc>/jobs/rws-trainai-search-engine-evaluator-dutch-belgium-0e10b0ac.html</loc></url>
-  <url><loc>/jobs/rws-trainai-ai-language-evaluators-arabic-saudi-arabia-d31b6e08.html</loc></url>
-  <url><loc>/jobs/rws-trainai-ai-conversation-recording-contributor-lao-laos-1753034e.html</loc></url>
-  <url><loc>/jobs/rws-trainai-ai-conversation-recording-contributor-slovenian-slovenia-7766aab3.html</loc></url>
-  <url><loc>/jobs/rws-trainai-ai-language-evaluators-tamil-india-cf1b0380.html</loc></url>
   <url><loc>/jobs/mercor-alignment-enterprise-saas-operations-must-own-macbook-9a54939a.html</loc></url>
   <url><loc>/jobs/mercor-architecture-landscape-interior-trade-show-design-must-own-macbook-fc981b90.html</loc></url>
   <url><loc>/jobs/mercor-astrophysics-high-energy-physics-plasma-fluids-must-own-macbook-4199185e.html</loc></url>
@@ -61,6 +54,7 @@
   <url><loc>/jobs/mercor-recursive-self-improvement-rsi-ml-rl-research-eng-must-own-macbook-81f4dcbc.html</loc></url>
   <url><loc>/jobs/mercor-software-engineering-brownfield-repos-ci-cd-cloud-infra-must-own-macbook-1bcf99b5.html</loc></url>
   <url><loc>/jobs/outlier-ai-trainer-expert-roles.html</loc></url>
+  <url><loc>/jobs/dataannotation-ai-trainer-expert-roles.html</loc></url>
   <url><loc>/jobs/micro1-ai-trainer-expert-roles.html</loc></url>
   <url><loc>/jobs/ixo-ai-trainer-expert-roles.html</loc></url>
   <url><loc>/jobs/micro1-backend-engineer-82be1151.html</loc></url>
@@ -246,18 +240,23 @@
   <url><loc>/jobs/rws-trainai-ai-conversation-recording-contributor-danish-cf3b7f74.html</loc></url>
   <url><loc>/jobs/rws-trainai-ai-conversation-recording-contributor-icelandic-3f6fcbc3.html</loc></url>
   <url><loc>/jobs/rws-trainai-ai-conversation-recording-contributor-kyrgyz-85e61da2.html</loc></url>
+  <url><loc>/jobs/rws-trainai-ai-conversation-recording-contributor-lao-laos-1753034e.html</loc></url>
   <url><loc>/jobs/rws-trainai-ai-conversation-recording-contributor-maltese-e772f000.html</loc></url>
+  <url><loc>/jobs/rws-trainai-ai-conversation-recording-contributor-norwegian-nynorsk-14a0e927.html</loc></url>
+  <url><loc>/jobs/rws-trainai-ai-conversation-recording-contributor-slovenian-slovenia-7766aab3.html</loc></url>
   <url><loc>/jobs/rws-trainai-ai-conversation-recording-contributor-swedish-f8019a50.html</loc></url>
   <url><loc>/jobs/rws-trainai-ai-conversation-recording-contributor-eastern-punjabi-punjabi-india-22eabab0.html</loc></url>
   <url><loc>/jobs/rws-trainai-ai-data-quality-rater-united-states-d44e136d.html</loc></url>
   <url><loc>/jobs/rws-trainai-ai-language-evaluators-arabic-jordan-1bb236b1.html</loc></url>
   <url><loc>/jobs/rws-trainai-ai-language-evaluators-arabic-morocco-95f434a0.html</loc></url>
+  <url><loc>/jobs/rws-trainai-ai-language-evaluators-arabic-saudi-arabia-d31b6e08.html</loc></url>
   <url><loc>/jobs/rws-trainai-ai-language-evaluators-english-singapore-33f6dc06.html</loc></url>
   <url><loc>/jobs/rws-trainai-ai-language-evaluators-french-canada-2960496e.html</loc></url>
   <url><loc>/jobs/rws-trainai-ai-language-evaluators-french-morocco-68c777ca.html</loc></url>
   <url><loc>/jobs/rws-trainai-ai-language-evaluators-malay-indonesia-9a1fe709.html</loc></url>
   <url><loc>/jobs/rws-trainai-ai-language-evaluators-malay-malaysia-e617db73.html</loc></url>
   <url><loc>/jobs/rws-trainai-ai-language-evaluators-spanish-dominican-republic-3f643aba.html</loc></url>
+  <url><loc>/jobs/rws-trainai-ai-language-evaluators-tamil-india-cf1b0380.html</loc></url>
   <url><loc>/jobs/rws-trainai-ai-linguistic-evaluator-marathi-034c2270.html</loc></url>
   <url><loc>/jobs/rws-trainai-ai-linguistic-evaluator-telugu-7cae6498.html</loc></url>
   <url><loc>/jobs/rws-trainai-brazilian-portuguese-animals-pets-subject-matter-expert-sme-ea067c8a.html</loc></url>
@@ -287,6 +286,7 @@
   <url><loc>/jobs/rws-trainai-search-engine-evaluator-chinese-traditional-hong-kong-42e03ef8.html</loc></url>
   <url><loc>/jobs/rws-trainai-search-engine-evaluator-chinese-traditional-taiwan-8b1606ea.html</loc></url>
   <url><loc>/jobs/rws-trainai-search-engine-evaluator-danish-denmark-228416cb.html</loc></url>
+  <url><loc>/jobs/rws-trainai-search-engine-evaluator-dutch-belgium-0e10b0ac.html</loc></url>
   <url><loc>/jobs/rws-trainai-search-engine-evaluator-dutch-netherlands-ba316c4a.html</loc></url>
   <url><loc>/jobs/rws-trainai-search-engine-evaluator-english-australia-4cb2d7ea.html</loc></url>
   <url><loc>/jobs/rws-trainai-search-engine-evaluator-english-india-579832c5.html</loc></url>
@@ -345,6 +345,7 @@
   <url><loc>/jobs/welo-data-ads-quality-rater-icelandic-iceland-8b95ab13.html</loc></url>
   <url><loc>/jobs/welo-data-traditional-chinese-taiwan-content-reviewer-c47a78fd.html</loc></url>
   <url><loc>/jobs/welo-data-ads-quality-rater-norwegian-norway-dc7d284a.html</loc></url>
+  <url><loc>/jobs/welo-data-hydrus-voice-contributor-english-south-africa-0a5452cb.html</loc></url>
   <url><loc>/jobs/welo-data-ads-quality-rater-dutch-belgium-05686c9c.html</loc></url>
   <url><loc>/jobs/welo-data-ads-quality-rater-dutch-france-393cb405.html</loc></url>
   <url><loc>/jobs/welo-data-ads-quality-rater-cantonese-hong-kong-83f540fc.html</loc></url>
@@ -577,7 +578,6 @@
   <url><loc>/jobs/welo-data-hydrus-voice-contributor-dutch-netherlands-235994de.html</loc></url>
   <url><loc>/jobs/welo-data-hydrus-voice-contributor-english-au-09dfa507.html</loc></url>
   <url><loc>/jobs/welo-data-hydrus-voice-contributor-english-british-131b90f1.html</loc></url>
-  <url><loc>/jobs/welo-data-hydrus-voice-contributor-english-south-africa-0a5452cb.html</loc></url>
   <url><loc>/jobs/welo-data-hydrus-voice-contributor-english-us-052b13d9.html</loc></url>
   <url><loc>/jobs/welo-data-hydrus-voice-contributor-french-france-8f641272.html</loc></url>
   <url><loc>/jobs/welo-data-hydrus-voice-contributor-french-quebec-f34bf417.html</loc></url>
@@ -681,8 +681,8 @@
   <url><loc>/jobs/innodata-data-annotation-engineer-4f3e6348.html</loc></url>
   <url><loc>/jobs/innodata-data-annotator-hybrid-1d4aa957.html</loc></url>
   <url><loc>/jobs/innodata-permit-reviewer-flexible-hours-35c30c4a.html</loc></url>
-  <url><loc>/jobs/innodata-permit-reviewer-flexible-hours-1bbef85a.html</loc></url>
   <url><loc>/jobs/innodata-permit-reviewer-flexible-hours-4b036032.html</loc></url>
+  <url><loc>/jobs/innodata-permit-reviewer-flexible-hours-1bbef85a.html</loc></url>
   <url><loc>/jobs/imerit-ai-trainer-expert-roles.html</loc></url>
   <url><loc>/jobs/humxn-ai-trainer-expert-roles.html</loc></url>
   <url><loc>/jobs/sama-ai-trainer-expert-roles.html</loc></url>
