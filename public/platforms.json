@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T02:56:40.123850+00:00",
-  "count": 115,
+  "generated_at": "2026-12-20T02:27:54.100143+00:00",
+  "count": 116,
   "platforms": [
     {
       "platform_name": "Mercor",
@@ -221,8 +221,8 @@
       "platform_name": "AfterQuery",
       "slug": "afterquery",
       "careers_url": "https://www.afterquery.com/careers",
-      "referral_link": "https://experts.afterquery.com/invite/FD6D844E",
-      "apply_url": "https://experts.afterquery.com/invite/FD6D844E",
+      "referral_link": "",
+      "apply_url": "https://www.afterquery.com/careers",
       "go_url": "/go/afterquery",
       "pay_range": "",
       "categories": [
@@ -697,6 +697,26 @@
       "status": "Active",
       "link_mode": "direct_ats",
       "active_job_count": 1,
+      "priority": 25,
+      "tier": 2
+    },
+    {
+      "platform_name": "Terac",
+      "slug": "terac",
+      "careers_url": "https://www.terac.com/careers",
+      "referral_link": "",
+      "apply_url": "https://www.terac.com/careers",
+      "go_url": "/go/terac",
+      "pay_range": "",
+      "categories": [
+        "Coding",
+        "STEM",
+        "Finance",
+        "Generalist"
+      ],
+      "status": "Active",
+      "link_mode": "direct_ats",
+      "active_job_count": 9,
       "priority": 25,
       "tier": 2
     },
