@@ -254,17 +254,209 @@ function checkNewCandidates() {
 }
 
 // Alias matching the Tally -> Sheets flow name.
-function onCandidateSubmit() { checkNewCandidates(); }
+function onCandidateSubmit() { checkNewCandidates(); sendMatchesToNewCandidates(); }
 
 // ---------------------------------------------------------- Triggers
 /** Run ONCE manually after pasting this script. */
 function installTriggers() {
   ScriptApp.getProjectTriggers().forEach(function (t) {
-    if (t.getHandlerFunction() === 'checkNewCandidates') ScriptApp.deleteTrigger(t);
+    if (['checkNewCandidates','sendMatchesToNewCandidates'].indexOf(t.getHandlerFunction()) >= 0)
+      ScriptApp.deleteTrigger(t);
   });
-  ScriptApp.newTrigger('checkNewCandidates')
-    .timeBased().everyHours(1).create();
+  ScriptApp.newTrigger('checkNewCandidates').timeBased().everyMinutes(5).create();
+  ScriptApp.newTrigger('sendMatchesToNewCandidates').timeBased().everyMinutes(5).create();
   SpreadsheetApp.getActive().toast(
-    'Autopilot trigger installed: candidates checked every hour.',
+    'Autopilot triggers installed: candidates + match emails checked every 5 minutes.',
     '⚡ Autopilot', 8);
 }
+
+// ------------------------------------------------- Match & Send (merged 2026-12-22)
+var MERCOR_MAIN = 'https://t.mercor.com/p54zH';
+var MERCOR_SPARE = 'https://t.mercor.com/evA4eB';
+var MERCOR_CAP_30D = 100;   // Mercor links cap at 100 uses per rolling 30 days
+var MERCOR_WARN_AT = 90;    // swap to spare + flag at 90
+
+// Top 3 per Tally Primary Skill, for India candidates. [name, pay, india, applyUrl]
+var MATCH_TABLE = {
+  'Generalist': [
+    ['Micro1', '$20–$35/hr generalist; $60–$120+/hr expert', 'Yes', 'https://refer.micro1.ai/referral/jobs?referralCode=14ad238e-ceea-437a-b0eb-cf8ed823d882&utm_source=referral&utm_medium=share&utm_campaign=job_referral'],
+    ['Mercor', '$25–$250+/hr', 'Yes', MERCOR_MAIN],
+    ['Turing AI Trainer', 'No fixed scale; median ~$40/hr posted', 'Yes', 'https://turing.com/']
+  ],
+  'Coding': [
+    ['Micro1', '$20–$35/hr generalist; $60–$120+/hr expert', 'Yes', 'https://refer.micro1.ai/referral/jobs?referralCode=14ad238e-ceea-437a-b0eb-cf8ed823d882&utm_source=referral&utm_medium=share&utm_campaign=job_referral'],
+    ['Mercor', '$25–$250+/hr', 'Yes', MERCOR_MAIN],
+    ['Turing AI Trainer', 'No fixed scale; median ~$40/hr posted', 'Yes', 'https://turing.com/']
+  ],
+  'STEM': [
+    ['Micro1', '$20–$35/hr generalist; $60–$120+/hr expert', 'Yes', 'https://refer.micro1.ai/referral/jobs?referralCode=14ad238e-ceea-437a-b0eb-cf8ed823d882&utm_source=referral&utm_medium=share&utm_campaign=job_referral'],
+    ['Mercor', '$25–$250+/hr', 'Yes', MERCOR_MAIN],
+    ['Turing AI Trainer', 'No fixed scale; median ~$40/hr posted', 'Yes', 'https://turing.com/']
+  ],
+  'Writing': [
+    ['Mercor', '$25–$250+/hr', 'Yes', MERCOR_MAIN],
+    ['Turing AI Trainer', 'No fixed scale; median ~$40/hr posted', 'Yes', 'https://turing.com/'],
+    ['AfterQuery', '$30–$160/hr; listings $50–$100/hr', 'Yes', 'https://www.afterquery.com/']
+  ],
+  'Languages': [
+    ['Mercor', '$25–$250+/hr', 'Yes', MERCOR_MAIN],
+    ['Turing AI Trainer', 'No fixed scale; median ~$40/hr posted', 'Yes', 'https://turing.com/'],
+    ['Babel Audio', '$7–$150 per audio hour; voice acting $60–$150', 'Yes', 'https://babel.audio']
+  ],
+  'Finance': [
+    ['Micro1', '$20–$35/hr generalist; $60–$120+/hr expert', 'Yes', 'https://refer.micro1.ai/referral/jobs?referralCode=14ad238e-ceea-437a-b0eb-cf8ed823d882&utm_source=referral&utm_medium=share&utm_campaign=job_referral'],
+    ['Mercor', '$25–$250+/hr', 'Yes', MERCOR_MAIN],
+    ['Turing AI Trainer', 'No fixed scale; median ~$40/hr posted', 'Yes', 'https://turing.com/']
+  ],
+  'Medical': [
+    ['Micro1', '$20–$35/hr generalist; $60–$120+/hr expert', 'Yes', 'https://refer.micro1.ai/referral/jobs?referralCode=14ad238e-ceea-437a-b0eb-cf8ed823d882&utm_source=referral&utm_medium=share&utm_campaign=job_referral'],
+    ['Mercor', '$25–$250+/hr', 'Yes', MERCOR_MAIN],
+    ['Turing AI Trainer', 'No fixed scale; median ~$40/hr posted', 'Yes', 'https://turing.com/']
+  ]
+};
+var MATCH_FALLBACK = MATCH_TABLE['Generalist']; // unknown skill / non-India
+
+function matchesFor_(skill) {
+  return MATCH_TABLE[skill] || MATCH_FALLBACK;
+}
+
+function mercorLink_() {
+  var props = PropertiesService.getScriptProperties();
+  var uses = Number(props.getProperty('MERCOR_USES_30D') || 0);
+  return uses >= MERCOR_WARN_AT ? MERCOR_SPARE : MERCOR_MAIN;
+}
+
+function buildMatchEmail_(name, matches) {
+  var first = (name || 'there').split(' ')[0];
+  var text = 'Hi ' + first + ',\n\n' +
+    'Here are your top 3 matches from TalentBridge, based on your profile:\n\n';
+  matches.forEach(function (m, i) {
+    var url = m[3] === MERCOR_MAIN ? mercorLink_() : m[3];
+    text += (i + 1) + '. ' + m[0] + ' — ' + m[1] + '\n' +
+            '   Apply: ' + url + '\n\n';
+  });
+  text += 'Best regards,\nTalentBridge\n';
+  return text;
+}
+
+function sendMatchEmail_(name, email, matches) {
+  var props = PropertiesService.getScriptProperties();
+  var brevoKey = props.getProperty('BREVO_API_KEY');
+  var subject = 'Your top 3 AI-training matches — TalentBridge';
+  var text = buildMatchEmail_(name, matches);
+  if (brevoKey) {
+    var sender = props.getProperty('BREVO_SENDER') || 'toptrends.xaid@gmail.com';
+    var res = UrlFetchApp.fetch('https://api.brevo.com/v3/smtp/email', {
+      method: 'post', contentType: 'application/json',
+      headers: { 'api-key': brevoKey },
+      payload: JSON.stringify({
+        sender: { email: sender, name: 'TalentBridge' },
+        to: [{ email: email, name: name || '' }],
+        subject: subject, textContent: text
+      }),
+      muteHttpExceptions: true
+    });
+    if (res.getResponseCode() < 300) return true;
+    Logger.log('Brevo match email failed (' + res.getResponseCode() + '), falling back to Gmail.');
+  }
+  GmailApp.sendEmail(email, subject, text);
+  return true;
+}
+
+function logMatchRow_(candidate, matches) {
+  var ss = SpreadsheetApp.getActive();
+  var sheet = ss.getSheetByName('Matches');
+  if (!sheet) {
+    sheet = ss.insertSheet('Matches');
+    sheet.appendRow(['Date', 'Candidate Name', 'Candidate Email', 'Skill', 'Country',
+      'Match 1', 'Match 2', 'Match 3', 'Mercor Link Used', 'Mercor Uses (30d)']);
+  }
+  var props = PropertiesService.getScriptProperties();
+  var mercorUsed = matches.some(function (m) { return m[0] === 'Mercor'; });
+  var uses30d = Number(props.getProperty('MERCOR_USES_30D') || 0);
+  if (mercorUsed) {
+    uses30d++;
+    props.setProperty('MERCOR_USES_30D', String(uses30d));
+    if (uses30d >= MERCOR_WARN_AT) {
+      sheet.appendRow(['FLAG — Mercor at ' + uses30d + '/100 in 30 days; spare link now in use. Rotate links.']);
+    }
+  }
+  sheet.appendRow([Utilities.formatDate(new Date(), 'UTC', 'yyyy-MM-dd'),
+    candidate.name, candidate.email, candidate.skill, candidate.country,
+    matches[0][0], matches[1][0], matches[2][0],
+    mercorUsed ? 'yes' : 'no', mercorUsed ? uses30d : '']);
+}
+
+/**
+ * Main job: send top-3 match emails to scored candidates who have none yet.
+ * Safe to run repeatedly — a row with "Match Sent" filled is never re-sent.
+ * Run after checkNewCandidates() (same hourly trigger), or via the webhook.
+ */
+function sendMatchesToNewCandidates() {
+  var sheet = SpreadsheetApp.getActive().getSheetByName('Candidates');
+  if (!sheet) { Logger.log('No Candidates tab.'); return; }
+  var rows = sheet.getDataRange().getValues();
+  if (rows.length < 2) return;
+  var header = rows[0].map(function (h) { return String(h).trim().toLowerCase(); });
+  function findCol(names, fallback) {
+    for (var i = 0; i < names.length; i++) {
+      var idx = header.indexOf(names[i]);
+      if (idx >= 0) return idx;
+    }
+    return fallback;
+  }
+  var cName = findCol(['full name', 'name'], 1);
+  var cEmail = findCol(['email'], 2);
+  var cSkill = findCol(['primary skill', 'skill'], 3);
+  var cCountry = findCol(['country'], 4);
+  var cScore = findCol(['vetting_score', 'score', 'vetting score'], 11);
+  var cMatch = findCol(['match sent', 'matches sent'], 13);
+  if (!String(rows[0][cMatch] || '').trim()) {
+    sheet.getRange(1, cMatch + 1).setValue('Match Sent');
+  }
+  var sent = 0;
+  for (var r = 1; r < rows.length; r++) {
+    var email = String(rows[r][cEmail] || '').trim();
+    var scored = String(rows[r][cScore] || '').trim() !== '';
+    var alreadySent = String(rows[r][cMatch] || '').trim() !== '';
+    if (!email || !scored || alreadySent) continue;
+    var candidate = {
+      name: String(rows[r][cName] || ''),
+      email: email,
+      skill: String(rows[r][cSkill] || 'Generalist').trim(),
+      country: String(rows[r][cCountry] || '')
+    };
+    var matches = matchesFor_(candidate.skill);
+    try {
+      sendMatchEmail_(candidate.name, candidate.email, matches);
+      sheet.getRange(r + 1, cMatch + 1).setValue(
+        Utilities.formatDate(new Date(), 'UTC', "yyyy-MM-dd'T'HH:mm'Z'"));
+      logMatchRow_(candidate, matches);
+      sent++;
+    } catch (e) { Logger.log('Match email failed for ' + email + ': ' + e); }
+  }
+  Logger.log('Match emails sent: ' + sent);
+}
+
+/** Tally webhook entry point (see README for the one Chief step). */
+function doPost(e) {
+  try {
+    var data = JSON.parse(e.postData.contents);
+    var fields = {};
+    (data.data && data.data.fields || []).forEach(function (f) {
+      fields[f.key] = f.value;
+    });
+    var email = fields.email || fields.Email || '';
+    if (email) {
+      var sheet = SpreadsheetApp.getActive().getSheetByName('Candidates');
+      if (sheet) {
+        sheet.appendRow([new Date(), fields.name || '', email,
+          fields.skill || 'Generalist', fields.country || '', '', '', '', '', '', '', '', '']);
+      }
+    }
+  } catch (err) { Logger.log('Webhook error: ' + err); }
+  checkNewCandidates();
+  sendMatchesToNewCandidates();
+  return ContentService.createTextOutput('ok');
+}
+

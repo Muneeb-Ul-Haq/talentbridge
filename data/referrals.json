@@ -1819,23 +1819,5 @@
   "status": "Active",
   "priority": 100,
   "tier": 3
- },
- {
-  "platform_name": "Terac",
-  "careers_url": "https://www.terac.com/careers",
-  "ats_type": "ashby",
-  "ats_slug": "terac",
-  "referral_link": "",
-  "link_mode": "direct_ats",
-  "pay_range": "",
-  "categories": [
-   "Coding",
-   "STEM",
-   "Finance",
-   "Generalist"
-  ],
-  "status": "Active",
-  "priority": 25,
-  "tier": 2
  }
 ]

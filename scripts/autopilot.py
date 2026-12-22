@@ -103,7 +103,6 @@ PLATFORM_LISTINGS = {
     "Handshake": "AI Fellow / Expert roles (rolling applications)",
     "Surge AI": "Expert AI Trainer roles (rolling applications)",
     "AfterQuery": "Professional Expert roles (rolling applications)",
-    "Terac": "Expert AI Training projects (rolling applications)",
     "Sapien": "AI Trainer / Data Labeling roles (rolling applications)",
     "Toloka": "AI Trainer / Rater roles (rolling applications)",
     "Appen": "AI Data / Search Evaluation roles (rolling applications)",

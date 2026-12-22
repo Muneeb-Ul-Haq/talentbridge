@@ -1,117 +1,173 @@
-# /go/<company-slug> -> referral or careers URL (302)
-/go/mercor  https://www.mercor.com/jobs  302
-/go/outlier  https://outlier.ai  302
-/go/dataannotation  https://www.dataannotation.tech  302
-/go/micro1  https://www.micro1.ai  302
-/go/ixo  https://ixolabs.ai/jobs  302
-/go/handshake  https://joinhandshake.com/careers  302
-/go/turing  https://www.turing.com/jobs  302
-/go/alignerr  https://www.alignerr.com  302
-/go/scale-ai  https://scale.com/careers  302
-/go/surge-ai  https://surgehq.ai/careers  302
-/go/sovrano-ai  https://sovrano.ai  302
-/go/afterquery  https://www.afterquery.com/careers  302
-/go/hashlist  https://dop.hashlist.com  302
-/go/mindrift  https://mindrift.ai  302
-/go/babel-audio  https://babel.audio  302
-/go/remotasks  https://remotasks.com/careers  302
-/go/verita-ai  https://verita-ai.com/jobs  302
-/go/telus-digital  https://jobs2.telusdigital.com/  302
-/go/begun  https://begun.com  302
-/go/appen  https://appen.com/careers  302
-/go/alpheva-ai  https://alpheva.ai/jobs  302
-/go/rws-trainai  https://www.rws.com/artificial-intelligence/train-ai-data-services/trainai-community/  302
-/go/welo-data  https://jobs.lever.co/weloglobal  302
-/go/clickworker  https://clickworker.com/careers  302
-/go/anyone-ai  https://jobs.anyoneai.com  302
-/go/oneforma  https://jobs.oneforma.com/  302
-/go/lilt  https://lilt.com/careers  302
-/go/innodata  https://job-boards.greenhouse.io/innodatainc  302
-/go/vetto  https://work.vetto.ai/opportunities  302
-/go/imerit  https://imerit.net/careers  302
-/go/sama  https://sama.com/careers  302
-/go/humxn  https://humxn.io/opportunities  302
-/go/cloudfactory  https://cloudfactory.com/careers  302
-/go/auraone  https://auraone.ai/public/ai-labs/jobs?page=249  302
-/go/invisible-technologies  https://www.invisible.co/careers  302
-/go/jwuma  https://platform.corpshore.ai/  302
-/go/snorkel-ai  https://snorkel.ai/careers  302
-/go/aligned-labs  https://alignedhq.ai/opportunities  302
-/go/terac  https://www.terac.com/careers  302
-/go/datacurve  https://datacurve.ai/  302
-/go/julius-ai  https://julius.ai/home/ai-training-jobs  302
-/go/fleet  https://fleetai.com/careers  302
-/go/deccan-ai  https://deccan.ai/  302
-/go/perit-ai  https://perit.ai/careers  302
-/go/uber-ai  https://www.uber.com/us/en/ai-solutions/onboarding-tips/  302
-/go/ypai  https://freelancer.ypai.ai/jobs  302
-/go/defined-ai  https://www.neevo.ai  302
-/go/askable-labs  https://labs.askable.com  302
-/go/peroptyx  https://www.peroptyx.com/  302
-/go/raterlabs  https://www.raterlabs.appen.com/  302
-/go/shaip  https://collaborate.shaip.com/  302
-/go/metr  https://metr.org/careers  302
-/go/pareto-ai  https://pareto.ai/  302
-/go/gotranscript  https://gotranscript.com/  302
-/go/meridial  https://www.meridial.ai/projects  302
-/go/halo-by-arise  https://signup.ariseworkfromhome.com/halo  302
-/go/perle  https://perle.ai/  302
-/go/volga-partners  https://volgapartners.com  302
-/go/humansignal  https://join.humansignal.com/  302
-/go/xai  https://x.ai/careers  302
-/go/karya  https://karya.in/careers  302
-/go/toptal-expertcrowd  https://www.toptal.com/expertcrowd  302
-/go/macgence  https://macgence.com/  302
-/go/grayder  https://grayder.ai  302
-/go/halluminate  https://www.halluminate.ai/experts  302
-/go/transcribeme  https://transcribeme.com/  302
-/go/centaur-labs  https://www.diagnosus.com  302
-/go/elevenlabs  https://elevenlabs.io/careers  302
-/go/data-force  https://dataforce.transperfect.com/  302
-/go/visora  https://visora.com/  302
-/go/teemwork  https://teemwork.ai/  302
-/go/taskverse  https://taskverse.com/  302
-/go/gengo  https://gengo.ai/  302
-/go/datatang  https://datatang.com/  302
-/go/globik-ai  https://workforce.globik.ai/  302
-/go/dataocean-ai  https://dots.dataoceanai.com/  302
-/go/smartone  https://corp.smartone.ai/en/jobs/open-application-373  302
-/go/annote  https://asr.annoteapp.com/about  302
-/go/quantanite  https://quantanite.pinpointhq.com/  302
-/go/remoexperts  https://portal.rex.zone/  302
-/go/isahit  https://www.isahit.com/jobs/english-ai-specialist  302
-/go/humans-in-the-loop  https://humansintheloop.org/  302
-/go/digital-divide-data  https://digitaldividedata.com/  302
-/go/cogito-tech  https://cogitotech.com/  302
-/go/datahive  https://datahive.ai/  302
-/go/cohere  https://cohere.com/careers  302
-/go/ayadata  https://www.ayadata.ai/career/  302
-/go/smallest-ai  https://contributor.smallest.ai  302
-/go/anolytics  https://anolytics.ai/  302
-/go/rev  https://rev.ai/careers  302
-/go/sme-careers  https://sme.careers/  302
-/go/unbabel  https://unbabel.com/  302
-/go/crowdsurf  https://crowdsurfwork.com/  302
-/go/anthropic  https://anthropic.com/careers  302
-/go/murf-ai  https://murf.ai/partner-with-us/voice-actors  302
-/go/deepl  https://deepl.com/jobs  302
-/go/acolad  https://www.acolad.com/  302
-/go/argos-multilingual  https://argosmultilingual.com/careers  302
-/go/hippocratic-ai  https://hippocraticai.com/  302
-/go/patronus-ai  https://www.patronus.ai/careers/expert-finance  302
-/go/cntxt-ai  https://cntxt.tech/careers  302
-/go/datamundi  https://datamundi.ai  302
-/go/claru  https://claru.ai  302
-/go/rise-data-labs  https://experts.risedatalabs.com/  302
-/go/wellsaid-labs  https://wellsaidlabs.com/  302
-/go/label-your-data  https://labelyourdata.com/  302
-/go/lionbridge-ai  https://careers.lionbridge.com  302
-/go/respeecher  https://www.respeecher.com/voice-donors  302
-/go/far-ai  https://far.ai  302
-/go/pasiflora-ai  https://www.pasifloraai.com  302
-/go/populii  https://app.populii.ai/signup  302
-/go/glg-frontier  https://frontier.glg.com  302
-/go/ai4bharat  https://ai-4-bharat-website-new.vercel.app/  302
-/go/keywords-studios  https://www.keywordsstudios.com  302
-/go/cognizant  https://careers.cognizant.com/  302
-/go/hive-micro  https://hivemicro.com  302
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TalentBridge — Get hired to train AI</title>
+<meta name="description" content="Get matched to AI training roles that fit your skill. Join the talent pool and we match you — free for candidates.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#fff;--surface:#F7F7F8;
+  --ink:#111827;--body:#374151;--muted:#6B7280;
+  --border:#E5E7EB;--border-strong:#D1D5DB;
+  --accent:#4F46E5;--accent-hover:#4338CA;
+}
+html{scroll-behavior:smooth}
+body{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;font-size:16px;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+button{font-family:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;border-radius:0 0 8px 0;z-index:100;text-decoration:none;font-weight:600;font-size:14px}
+.skip-link:focus{left:0}
+/* ---------- header ---------- */
+header{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--border);z-index:20}
+.header-inner{max-width:1200px;margin:0 auto;padding:0 24px;min-height:64px;display:flex;align-items:center;gap:28px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;flex-shrink:0}
+.logo img{height:32px;width:auto;display:block}
+.header-actions{display:flex;align-items:center;gap:18px;margin-left:auto;flex-shrink:0}
+.signin{font-size:.95rem;font-weight:500;text-decoration:none;color:var(--body)}
+.signin:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;cursor:pointer;border:1px solid var(--ink);background:var(--ink);color:#fff;padding:10px 20px;border-radius:8px;font-weight:600;font-size:.95rem;min-height:44px;line-height:1.4;white-space:nowrap}
+.btn:hover{background:#1F2937}
+.btn-sm{min-height:40px;padding:8px 16px;font-size:.9rem}
+.btn-lg{min-height:56px;padding:14px 32px;font-size:17px;border-radius:10px}
+/* ---------- layout ---------- */
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px 64px}
+.panel{display:none}
+.panel.active{display:block}
+/* ---------- hero ---------- */
+.hero{padding:96px 0 64px;max-width:720px}
+.hero .eyebrow{font-family:"JetBrains Mono",monospace;font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+.hero h1{font-size:48px;line-height:1.08;letter-spacing:-.025em;font-weight:700;margin:16px 0 18px}
+.hero p.sub{color:var(--body);font-size:18px;line-height:1.6;max-width:560px}
+.hero .btn-lg{margin-top:32px}
+.hero .note{color:var(--muted);font-size:14px;margin-top:16px}
+@media(max-width:600px){
+  .hero{padding-top:56px}
+  .hero h1{font-size:34px}
+  .hero p.sub{font-size:17px}
+  .hero .btn-lg{width:100%}
+}
+/* ---------- join / signin ---------- */
+.join-wrap{max-width:560px;margin:64px auto 0}
+.join-card{border:1px solid var(--border);border-radius:16px;padding:32px}
+.join-card img{height:40px;margin-bottom:20px}
+.join-card h2{font-size:24px;letter-spacing:-.02em;margin-bottom:6px}
+.join-card p{color:var(--body);font-size:15px;margin-bottom:8px}
+.join-card label{display:block;font-size:14px;font-weight:600;margin:16px 0 6px}
+.join-card input{width:100%;padding:12px 14px;border:1px solid var(--border-strong);border-radius:10px;font-size:15px;font-family:inherit;min-height:48px}
+.join-card input:focus{outline:none;border-color:var(--ink)}
+.join-card .btn{width:100%;margin-top:22px;min-height:48px}
+.join-card .fine{color:var(--muted);font-size:13px;text-align:center;margin-top:14px}
+.join-card .switch{text-align:center;font-size:14px;margin-top:18px;color:var(--body)}
+.join-card .switch a{color:var(--accent);font-weight:600;text-decoration:none}
+iframe.tally{width:100%;min-height:620px;border:none;margin-top:16px}
+.success{border:1px solid var(--border);border-radius:12px;padding:24px;background:var(--surface);margin-top:20px}
+.success h3{font-size:17px;margin-bottom:6px}
+.success p{color:var(--body);font-size:15px}
+@media(max-width:600px){.join-card{padding:24px}}
+/* ---------- footer ---------- */
+footer{border-top:1px solid var(--border);margin-top:96px;padding:32px 0;color:var(--muted);font-size:14px;line-height:1.7}
+footer a{color:var(--body);text-decoration:none}
+footer a:hover{color:var(--ink);text-decoration:underline}
+.footer-disclosure{font-size:13px}
+.footer-disclosure p{margin-bottom:10px}
+.footer-links{display:flex;gap:24px;flex-wrap:wrap;margin-bottom:20px}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#getMatched">Skip to Get matched</a>
+<header>
+  <div class="header-inner">
+    <a class="logo" href="#home"><img src="logo.svg" alt="TalentBridge"></a>
+    <div class="header-actions">
+      <a class="signin" href="#signin" data-nav="signin">Sign in</a>
+      <a class="btn btn-sm" href="#join" data-nav="join">Join</a>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+<!-- HOME: hero + Get matched only -->
+<section class="panel active" id="panel-home">
+  <div class="hero">
+    <p class="eyebrow">AI training · RLHF · Expert roles</p>
+    <h1>Get hired to train AI.</h1>
+    <p class="sub">Top AI-training companies. Matched to you.</p>
+    <a class="btn btn-lg" href="#join" id="getMatched" data-nav="join">Get matched</a>
+    <p class="note">Free for candidates. No fees. One profile, matched to the roles that fit your skill.</p>
+  </div>
+</section>
+
+<!-- JOIN / GET MATCHED -->
+<section class="panel" id="panel-join">
+  <div class="join-wrap">
+    <div class="join-card">
+      <img src="logo.svg" alt="TalentBridge">
+      <h2>Join the talent pool</h2>
+      <p>One profile. Matched to the AI training roles that fit your skill — fast-tracked, not lost in the pile.</p>
+      <iframe class="tally" src="https://tally.so/r/zEKG7E?transparentBackground=1" title="Join the talent pool — Get matched" loading="lazy"></iframe>
+      <p class="fine">Free forever. No fees. <a href="https://tally.so/r/zEKG7E" target="_blank" rel="noopener">Open the form in a new tab</a> if it does not load above.</p>
+      <p class="switch">Already have a profile? <a href="#signin" data-nav="signin">Sign in</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- SIGN IN -->
+<section class="panel" id="panel-signin">
+  <div class="join-wrap">
+    <div class="join-card">
+      <img src="logo.svg" alt="TalentBridge">
+      <h2>Welcome back</h2>
+      <p>Enter your email and we will send you a sign-in link to your matched roles.</p>
+      <form id="signinForm">
+        <label for="sEmail">Email</label>
+        <input id="sEmail" name="email" type="email" required placeholder="you@example.com" autocomplete="email">
+        <button class="btn" type="submit">Email me a sign-in link</button>
+      </form>
+      <div id="signinSuccess" style="display:none"></div>
+      <p class="fine">No password needed.</p>
+      <p class="switch">New here? <a href="#join" data-nav="join">Join the talent pool</a></p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-links">
+    <a href="#join" data-nav="join">Get matched</a>
+    <a href="#signin" data-nav="signin">Sign in</a>
+  </div>
+  <div class="footer-disclosure">
+    <p><strong style="color:var(--body)">TalentBridge</strong> — an independent AI talent aggregator. We are not affiliated with, endorsed by, or officially partnered with any company listed here; all company names belong to their owners.</p>
+    <p>Some links are referral links and we may earn a commission at no extra cost to you. Job details, pay and eligibility are set by each platform and can change — confirm on the official site before applying.</p>
+  </div>
+</footer>
+</div>
+<script>
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function showTab(name){
+  if(name==="talent" || name==="jobs" || name==="platforms" || name==="how") name="home";
+  document.querySelectorAll(".panel").forEach(p=>p.classList.toggle("active", p.id==="panel-"+name));
+  document.querySelectorAll("[data-nav]").forEach(a=>a.classList.toggle("active", a.dataset.nav===name));
+  history.replaceState(null, "", "#"+name);
+  window.scrollTo({top:0});
+}
+document.querySelectorAll("[data-nav]").forEach(a=>a.addEventListener("click", e=>{ e.preventDefault(); showTab(a.dataset.nav); }));
+document.querySelector(".logo").addEventListener("click", e=>{ e.preventDefault(); showTab("home"); });
+if(["#home","#join","#signin","#talent","#jobs","#platforms","#how"].includes(location.hash)) showTab(location.hash.slice(1));
+else showTab("home");
+$("#signinForm").addEventListener("submit", e=>{
+  e.preventDefault();
+  const email=new FormData(e.target).get("email");
+  $("#signinSuccess").style.display="block";
+  $("#signinSuccess").innerHTML=`<div class="success"><h3>Check your email.</h3><p>We sent a sign-in link to ${esc(email)}. Open it to see your matched roles.</p></div>`;
+});
+</script>
+</body>
+</html>
