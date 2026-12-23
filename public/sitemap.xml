@@ -2,8 +2,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>/</loc></url>
   <url><loc>/jobs/mercor-investment-banking-expert-110-hr-distinct-from-investment-banking-experts-150-hr-ccb42197.html</loc></url>
-  <url><loc>/jobs/scale-ai-data-quality-operations-lead-gen-ai-edf3082a.html</loc></url>
-  <url><loc>/jobs/appen-researcher-evangelist-san-francisco-61adebe4.html</loc></url>
   <url><loc>/jobs/mercor-alignment-enterprise-saas-operations-must-own-macbook-9a54939a.html</loc></url>
   <url><loc>/jobs/mercor-architecture-landscape-interior-trade-show-design-must-own-macbook-fc981b90.html</loc></url>
   <url><loc>/jobs/mercor-astrophysics-high-energy-physics-plasma-fluids-must-own-macbook-4199185e.html</loc></url>
@@ -221,6 +219,7 @@
   <url><loc>/jobs/turing-wholesale-order-clerk-b9772988.html</loc></url>
   <url><loc>/jobs/turing-wholesale-sales-manager-705e4b74.html</loc></url>
   <url><loc>/jobs/alignerr-ai-trainer-expert-roles.html</loc></url>
+  <url><loc>/jobs/scale-ai-data-quality-operations-lead-gen-ai-edf3082a.html</loc></url>
   <url><loc>/jobs/sovrano-ai-ai-trainer-expert-roles.html</loc></url>
   <url><loc>/jobs/surge-ai-ai-trainer-expert-roles.html</loc></url>
   <url><loc>/jobs/surge-ai-forward-deployed-researcher-aeb5ac1c.html</loc></url>
@@ -234,6 +233,7 @@
   <url><loc>/jobs/telus-digital-ai-trainer-expert-roles.html</loc></url>
   <url><loc>/jobs/appen-ai-trainer-expert-roles.html</loc></url>
   <url><loc>/jobs/alpheva-ai-ai-trainer-expert-roles.html</loc></url>
+  <url><loc>/jobs/appen-researcher-evangelist-san-francisco-61adebe4.html</loc></url>
   <url><loc>/jobs/rws-trainai-ai-conversation-recording-contributor-assamese-674663d8.html</loc></url>
   <url><loc>/jobs/rws-trainai-ai-conversation-recording-contributor-bosnian-160fb51b.html</loc></url>
   <url><loc>/jobs/rws-trainai-ai-conversation-recording-contributor-catalan-4c96e54a.html</loc></url>
@@ -374,7 +374,6 @@
   <url><loc>/jobs/welo-data-bellatrix-korean-indonesian-lyric-translation-reviewer-2e7653a1.html</loc></url>
   <url><loc>/jobs/welo-data-ads-quality-rater-filipino-philippines-869aecbd.html</loc></url>
   <url><loc>/jobs/welo-data-ads-quality-rater-spanish-argentina-b4b79cdf.html</loc></url>
-  <url><loc>/jobs/welo-data-artemis-ai-data-rater-english-canada-4a902d60.html</loc></url>
   <url><loc>/jobs/welo-data-bellatrix-english-portuguese-br-lyric-translation-reviewer-9e955c9f.html</loc></url>
   <url><loc>/jobs/welo-data-bellatrix-spanish-portuguese-br-lyric-translation-reviewer-8f2fc96a.html</loc></url>
   <url><loc>/jobs/welo-data-ads-quality-rater-tamil-india-b5150b0a.html</loc></url>
@@ -502,15 +501,6 @@
   <url><loc>/jobs/welo-data-ads-quality-rater-urdu-india-8640cd01.html</loc></url>
   <url><loc>/jobs/welo-data-ads-quality-rater-german-austria-e3cf0a40.html</loc></url>
   <url><loc>/jobs/welo-data-ads-quality-rater-j-zyk-polski-polska-870ccbb3.html</loc></url>
-  <url><loc>/jobs/welo-data-alpheratz-project-burmese-translation-quality-reviewer-eb5e2927.html</loc></url>
-  <url><loc>/jobs/welo-data-alpheratz-project-burmese-translation-rater-bf1927c2.html</loc></url>
-  <url><loc>/jobs/welo-data-alpheratz-project-catalan-spain-translation-quality-rater-3ce1382b.html</loc></url>
-  <url><loc>/jobs/welo-data-alpheratz-project-galician-spain-translation-quality-rater-00e4ee7c.html</loc></url>
-  <url><loc>/jobs/welo-data-alpheratz-project-polish-poland-translation-quality-rater-3ae51a1c.html</loc></url>
-  <url><loc>/jobs/welo-data-alpheratz-project-swedish-sweden-translation-quality-rater-bbdb2fdf.html</loc></url>
-  <url><loc>/jobs/welo-data-alpheratz-project-valencia-spain-translation-quality-rater-ec1a2039.html</loc></url>
-  <url><loc>/jobs/welo-data-andromeda-delta-audio-transcription-adjudicator-english-us-475451f6.html</loc></url>
-  <url><loc>/jobs/welo-data-andromeda-delta-audio-transcription-rater-v2-spanish-spain-0cfe1651.html</loc></url>
   <url><loc>/jobs/welo-data-andromeda-delta-audio-transcription-reviewer-english-us-c591d511.html</loc></url>
   <url><loc>/jobs/welo-data-associate-software-localization-engineer-f8c7c72c.html</loc></url>
   <url><loc>/jobs/welo-data-bellatrix-english-turkish-lyric-translation-reviewer-13842919.html</loc></url>
@@ -635,7 +625,6 @@
   <url><loc>/jobs/welo-data-russian-linguistic-evaluator-functional-tester-66fe5323.html</loc></url>
   <url><loc>/jobs/welo-data-senior-german-patent-linguist-67673941.html</loc></url>
   <url><loc>/jobs/welo-data-senior-linguist-for-life-sciences-simplified-chinese-5f0c8200.html</loc></url>
-  <url><loc>/jobs/welo-data-senior-russian-legal-linguist-b4c3b9b8.html</loc></url>
   <url><loc>/jobs/welo-data-spanish-chile-multimedia-content-reviewer-ef6d4a52.html</loc></url>
   <url><loc>/jobs/welo-data-sterrennacht-catalan-audio-transcription-adjudicator-bdbc7ecc.html</loc></url>
   <url><loc>/jobs/welo-data-sterrennacht-catalan-audio-transcription-generalist-f41e8430.html</loc></url>
