@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T03:58:32.536783+00:00",
+  "generated_at": "2026-12-28T12:49:47.886497+00:00",
   "count": 115,
   "platforms": [
     {
@@ -411,7 +411,7 @@
       ],
       "status": "Active",
       "link_mode": "direct_ats",
-      "active_job_count": 93,
+      "active_job_count": 91,
       "priority": 15,
       "tier": 1
     },
@@ -1050,7 +1050,7 @@
       ],
       "status": "Active",
       "link_mode": "direct_ats",
-      "active_job_count": 4,
+      "active_job_count": 2,
       "priority": 37,
       "tier": 2
     },
