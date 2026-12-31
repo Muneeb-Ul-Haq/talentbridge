@@ -2,18 +2,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>/</loc></url>
   <url><loc>/jobs/mercor-investment-banking-expert-110-hr-distinct-from-investment-banking-experts-150-hr-ccb42197.html</loc></url>
-  <url><loc>/jobs/scale-ai-data-quality-operations-lead-gen-ai-edf3082a.html</loc></url>
-  <url><loc>/jobs/appen-researcher-evangelist-san-francisco-61adebe4.html</loc></url>
-  <url><loc>/jobs/rws-trainai-linguistic-ai-auditor-bengali-singapore-d0c5fb1a.html</loc></url>
-  <url><loc>/jobs/rws-trainai-linguistic-ai-auditor-french-from-canada-dd5e26c5.html</loc></url>
-  <url><loc>/jobs/rws-trainai-linguistic-ai-auditor-malay-singapore-17666829.html</loc></url>
-  <url><loc>/jobs/rws-trainai-ai-conversation-recording-contributor-danish-cf3b7f74.html</loc></url>
-  <url><loc>/jobs/rws-trainai-ai-language-evaluators-arabic-saudi-arabia-d31b6e08.html</loc></url>
-  <url><loc>/jobs/rws-trainai-ai-language-evaluators-spanish-dominican-republic-3f643aba.html</loc></url>
-  <url><loc>/jobs/rws-trainai-ai-language-evaluators-arabic-morocco-95f434a0.html</loc></url>
-  <url><loc>/jobs/rws-trainai-ai-language-evaluators-french-morocco-68c777ca.html</loc></url>
-  <url><loc>/jobs/rws-trainai-ai-language-evaluators-malay-malaysia-e617db73.html</loc></url>
-  <url><loc>/jobs/rws-trainai-ai-conversation-recording-contributor-eastern-punjabi-punjabi-india-22eabab0.html</loc></url>
   <url><loc>/jobs/mercor-alignment-enterprise-saas-operations-must-own-macbook-9a54939a.html</loc></url>
   <url><loc>/jobs/mercor-architecture-landscape-interior-trade-show-design-must-own-macbook-fc981b90.html</loc></url>
   <url><loc>/jobs/mercor-astrophysics-high-energy-physics-plasma-fluids-must-own-macbook-4199185e.html</loc></url>
@@ -231,6 +219,7 @@
   <url><loc>/jobs/turing-wholesale-order-clerk-b9772988.html</loc></url>
   <url><loc>/jobs/turing-wholesale-sales-manager-705e4b74.html</loc></url>
   <url><loc>/jobs/alignerr-ai-trainer-expert-roles.html</loc></url>
+  <url><loc>/jobs/scale-ai-data-quality-operations-lead-gen-ai-edf3082a.html</loc></url>
   <url><loc>/jobs/sovrano-ai-ai-trainer-expert-roles.html</loc></url>
   <url><loc>/jobs/surge-ai-ai-trainer-expert-roles.html</loc></url>
   <url><loc>/jobs/surge-ai-forward-deployed-researcher-aeb5ac1c.html</loc></url>
@@ -244,6 +233,15 @@
   <url><loc>/jobs/telus-digital-ai-trainer-expert-roles.html</loc></url>
   <url><loc>/jobs/appen-ai-trainer-expert-roles.html</loc></url>
   <url><loc>/jobs/alpheva-ai-ai-trainer-expert-roles.html</loc></url>
+  <url><loc>/jobs/appen-researcher-evangelist-san-francisco-61adebe4.html</loc></url>
+  <url><loc>/jobs/rws-trainai-ai-conversation-recording-contributor-danish-cf3b7f74.html</loc></url>
+  <url><loc>/jobs/rws-trainai-ai-conversation-recording-contributor-eastern-punjabi-punjabi-india-22eabab0.html</loc></url>
+  <url><loc>/jobs/rws-trainai-ai-data-quality-rater-united-states-d44e136d.html</loc></url>
+  <url><loc>/jobs/rws-trainai-ai-language-evaluators-arabic-morocco-95f434a0.html</loc></url>
+  <url><loc>/jobs/rws-trainai-ai-language-evaluators-arabic-saudi-arabia-d31b6e08.html</loc></url>
+  <url><loc>/jobs/rws-trainai-ai-language-evaluators-french-morocco-68c777ca.html</loc></url>
+  <url><loc>/jobs/rws-trainai-ai-language-evaluators-malay-malaysia-e617db73.html</loc></url>
+  <url><loc>/jobs/rws-trainai-ai-language-evaluators-spanish-dominican-republic-3f643aba.html</loc></url>
   <url><loc>/jobs/rws-trainai-brazilian-portuguese-fandoms-subject-matter-expert-sme-9c410edc.html</loc></url>
   <url><loc>/jobs/rws-trainai-brazilian-portuguese-fashion-style-subject-matter-expert-sme-6e55e562.html</loc></url>
   <url><loc>/jobs/rws-trainai-brazilian-portuguese-games-puzzles-subject-matter-expert-sme-c72f2dc9.html</loc></url>
@@ -251,7 +249,10 @@
   <url><loc>/jobs/rws-trainai-brazilian-portuguese-home-garden-subject-matter-expert-sme-2b1c5ca6.html</loc></url>
   <url><loc>/jobs/rws-trainai-brazilian-portuguese-politics-subject-matter-expert-sme-08a5c054.html</loc></url>
   <url><loc>/jobs/rws-trainai-brazilian-portuguese-sports-subject-matter-expert-sme-f0e5a04c.html</loc></url>
+  <url><loc>/jobs/rws-trainai-linguistic-ai-auditor-bengali-singapore-d0c5fb1a.html</loc></url>
   <url><loc>/jobs/rws-trainai-linguistic-ai-auditor-chinese-simplified-singapore-13b03352.html</loc></url>
+  <url><loc>/jobs/rws-trainai-linguistic-ai-auditor-french-from-canada-dd5e26c5.html</loc></url>
+  <url><loc>/jobs/rws-trainai-linguistic-ai-auditor-malay-singapore-17666829.html</loc></url>
   <url><loc>/jobs/rws-trainai-linguistic-ai-auditor-tamil-singapore-97e2daf1.html</loc></url>
   <url><loc>/jobs/rws-trainai-multilingual-ai-data-annotator-evaluator-egyptian-arabic-c2920bec.html</loc></url>
   <url><loc>/jobs/rws-trainai-multilingual-ai-data-annotator-evaluator-french-c7df24f9.html</loc></url>
@@ -598,14 +599,9 @@
   <url><loc>/jobs/innodata-ai-quality-analyst-flexible-hours-e63b4101.html</loc></url>
   <url><loc>/jobs/vetto-ai-trainer-expert-roles.html</loc></url>
   <url><loc>/jobs/innodata-cbrne-ai-safety-evaluator-8ec6dda7.html</loc></url>
-  <url><loc>/jobs/innodata-content-evaluator-bilingual-french-and-english-flexible-hours-4280b7fe.html</loc></url>
-  <url><loc>/jobs/innodata-content-evaluator-bilingual-vietnamese-and-english-flexible-hours-59972a81.html</loc></url>
-  <url><loc>/jobs/innodata-data-annotation-engineer-4f3e6348.html</loc></url>
   <url><loc>/jobs/innodata-data-annotator-hybrid-1d4aa957.html</loc></url>
-  <url><loc>/jobs/innodata-language-specialist-transcription-flexible-hours-79e87820.html</loc></url>
-  <url><loc>/jobs/innodata-language-specialist-transcription-flexible-hours-00a1d318.html</loc></url>
-  <url><loc>/jobs/innodata-permit-reviewer-flexible-hours-4b036032.html</loc></url>
   <url><loc>/jobs/innodata-permit-reviewer-flexible-hours-35c30c4a.html</loc></url>
+  <url><loc>/jobs/innodata-permit-reviewer-flexible-hours-4b036032.html</loc></url>
   <url><loc>/jobs/innodata-permit-reviewer-flexible-hours-1bbef85a.html</loc></url>
   <url><loc>/jobs/imerit-ai-trainer-expert-roles.html</loc></url>
   <url><loc>/jobs/humxn-ai-trainer-expert-roles.html</loc></url>
